@@ -8,21 +8,26 @@
 
 ---
 
-## RESUMO EXECUTIVO — TOTAL ESTIMADO: **12.500+ ASSETS 3D**
+## RESUMO EXECUTIVO — TOTAL ESTIMADO: **25.000+ ASSETS 3D**
 
 | Fonte | Assets 3D | Licença | Formatos | Destaque |
 |-------|-----------|---------|----------|----------|
+| **zuujis-cc0/cc0-catalog** | **22.884** | CC0 | GLB, OBJ, STL | Mirror: Poly Haven + ambientCG + OpenGameArt |
+| **Thingiverse / Printables (CC0)** | **10.000+** | CC0 | STL, OBJ | Print-ready, needs cleanup for games |
+| **Google Poly (Archive)** | **10.000+** | CC BY | OBJ, MTL | Deprecated but archived |
+| **Modelibr (Modulibr)** | **9.900+** | CC0 | GLB | 16 domains, turntable previews |
+| **Papyszoo / Modelibr** | **9.900+** | CC0 | GLB | 16 domains, turntable previews |
 | **3D Valley (Agregador)** | **9.581** | CC0 | GLB, HDR/EXR | Kenney + Quaternius + KayKit + Poly Haven + ambientCG |
+| **NIH 3D Print Exchange** | **5.000+** | CC0 / PD | STL, OBJ | Biomedical, molecular |
 | **Polygonal Mind (GitHub)** | **~1.200** | CC0 | GLB, FBX, VRM, VOX | 200 avatars + 991 environments/props |
 | **Poly Haven** | **521** | CC0 | glTF, FBX, USD | Photorealistic, PBR ready |
 | **ambientCG** | **100+** | CC0 | GLB, FBX, OBJ, Blend | PBR ready, real-world scale |
 | **Kenney 3D (kenney.nl)** | **500+** | CC0 | GLB, FBX, OBJ | Game-ready, consistent style |
 | **Quaternius (itch.io)** | **70+** | CC0 | FBX, OBJ, Blend | Rigged, 130+ animations |
 | **KayKit (itch.io)** | **50+** | CC0 | GLB, FBX, OBJ | Stylized low-poly |
-| **mintdotgg (GitHub)** | **376** | CC0 | GLB | 38 categories, no account |
+| **mintdotgg (GitHub)** | **3.903** | CC0 | GLB | 38 categories, 75M+ triangles |
 | **Papyszoo (GitHub)** | **9.900+** | CC0 | GLB | 16 domains, turntable previews |
 | **Polygonal Mind (GitHub)** | **~1.200** | CC0 | GLB, FBX, VRM, VOX | 200 avatars + 991 env/props |
-| **mintdotgg (GitHub)** | **376** | CC0 | GLB | 38 categories, direct GLB links |
 | **OpenGameArt (CC0 3D)** | **100+** | CC0 | Various | Characters, props, base meshes |
 | **Smithsonian (Sketchfab)** | **1.700+** | CC0 | glTF, USDZ | Cultural heritage |
 | **NASA 3D Resources** | **300+** | Public Domain | GLB, OBJ, STL | Space, spacecraft, planets |
@@ -40,6 +45,17 @@
 | **Retro3D Assets** | **100+** | CC0 | glTF | PSX-style low poly |
 | **SpectraCities** | **Cities** | CC0 | glTF | Virtual cities |
 | **Game Assets Garden** | **500+** | CC0 | Various | No attribution/signup |
+| **Gobkit** | **453** | CC0 | GLB | 412 rigged + 41 nature |
+| **mintdotgg (GitHub)** | **3.903** | CC0 | GLB | 38 categories, 75M+ triangles |
+| **Vuena (itch.io)** | **76** | CC0 | GLB, FBX | 14 rigged animated |
+| **kkyqr (itch.io)** | **129** | CC0 | GLB | Low Poly City Kit |
+| **noobozkurt (itch.io)** | **17** | CC0 | GLB | Sci-Fi Kit |
+| **kayquer (GitHub)** | **57** | CC0 | GLB | Scitizia Nature 64 |
+| **Vuena (itch.io)** | **76** | CC0 | GLB, FBX | Rigged characters |
+| **Stuffin3D.com** | **50+** | CC0 | GLB, FBX | Medieval, sci-fi, rocks |
+| **Vibegamer.io** | **91** | CC0 | GLB | Kenney + Poly Haven |
+| **Gobkit** | **453** | CC0 | GLB | 412 rigged + 41 nature |
+| **Meshy.ai** | **Variado** | CC0 | GLB, FBX, OBJ | AI-generated |
 
 ---
 
@@ -106,12 +122,24 @@
 
 **Total Polygonal Mind:** ~1.200 modelos (200 avatars + 991 env/props)
 
-### 2.3 mintdotgg / free-3d-models — **376 Modelos** (CC0)
+### 2.3 mintdotgg / free-3d-models — **3.903 Modelos** (CC0)
 > **GitHub:** https://github.com/mintdotgg/free-3d-models  
 > **Site:** https://mint.gg/free-3d-models  
-> **Assets:** 376 modelos em 38 categorias  
-> **Formatos:** GLB (direct download, no account)  
-> **Preview:** 3D no site mint.gg/free-3d-models
+> **Atualização:** 2026-12-04 (3.903 modelos)  
+> **Categorias (38):**
+| Categoria | Modelos |
+|-----------|---------|
+| Cars and road vehicles | 512 |
+| Buildings and architecture | 232 |
+| Generic characters, robots and creatures | 242 |
+| Medical and science lab | 295 |
+| Boats and ships | 119 |
+| Aircraft and spacecraft | 136 |
+| Trains and public transport | 93 |
+| Wild animals | 135 |
+| Dinosaurs and prehistoric animals | 63 |
+| **Total:** 3.903 modelos | **75M+ triângulos** |
+> **Formatos:** GLB (direct download, no account) | **Preview 3D:** https://mint.gg/free-3d-models
 
 ### 2.4 ArtChitectModels / Game-Props-3D-Models-Pack-CC0 — **13 Props**
 > **GitHub:** https://github.com/ArtChitectModels/Game-Props-3D-Models-Pack-CC0-  
@@ -140,6 +168,195 @@
 ### 2.9 Game Assets Garden — **500+ Assets** (CC0)
 > **Site:** https://game-assets.garden/  
 > **Características:** No attribution, no signup, royalty-free
+
+### 2.10 zuujis-cc0 / cc0-catalog — **22.884 Assets** (CC0)
+> **GitHub:** https://github.com/zuujis-cc0/cc0-catalog  
+> **Mirror automático diário** de Poly Haven, ambientCG, OpenGameArt  
+> **Assets por fonte:**
+| Fonte | Assets | Repositórios | Preenchidos |
+|-------|-------:|-------------:|------------:|
+| Poly Haven | 2.397 | 64 | 64 |
+| ambientCG | 2.934 | 108 | 107 |
+| OpenGameArt | 17.553 | 196 | 146 |
+> **Total:** 22.884 assets CC0 (3D models + textures + HDRIs)
+
+### 2.11 zuujis-cc0 / free-game-assets — **1.331 Arquivos** (CC0)
+> **GitHub:** https://github.com/zuujis-cc0/free-game-assets  
+> **Packs (13):**
+| Pack | Arquivos | Tamanho ZIP | Link |
+|------|----------|-------------|------|
+| Aircraft models | 26 | 4.2 MB | <https://github.com/zuujis-cc0/free-game-assets-aircraft> |
+| Cars and vehicles | 39 | 2.9 MB | <https://github.com/zuujis-cc0/free-game-assets-cars> |
+| People and creatures | 12 | 371 KB | <https://github.com/zuujis-cc0/free-game-assets-people> |
+| Buildings | 262 | 26.6 MB | <https://github.com/zuujis-cc0/free-game-assets-buildings> |
+| Nature | 33 | 803 KB | <https://github.com/zuujis-cc0/free-game-assets-nature> |
+| Props and items | 14 | 105 KB | <https://github.com/zuujis-cc0/free-game-assets-props> |
+| Space and sci-fi | 73 | 5.7 MB | <https://github.com/zuujis-cc0/free-game-assets-space> |
+| Backgrounds | 45 | 4.8 MB | <https://github.com/zuujis-cc0/free-game-assets-backgrounds> |
+| Effects | 104 | 234 KB | <https://github.com/zuujis-cc0/free-game-assets-effects> |
+| Icons | 196 | 4.7 MB | <https://github.com/zuujis-cc0/free-game-assets-icons> |
+| Game pieces and interface | 20 | 23 KB | <https://github.com/zuujis-cc0/free-game-assets-game-pieces> |
+| Tarot artwork | 480 | 927 MB | <https://github.com/zuujis-cc0/free-game-assets-tarot> |
+| Sound effects | 27 | 233 KB | <https://github.com/zuujis-cc0/free-game-assets-sounds> |
+| Game scripts and starters | 2.385 | 38 MB | <https://github.com/zuujis-cc0/zuujis-game-scripts> |
+> **Total:** 1.331 arquivos CC0 | **Site:** https://zuujis.github.io/free-game-assets/
+
+### 2.12 Jpalmer95 / cc0-asset-index — **~2.500 Assets** (CC0)
+> **GitHub:** https://github.com/Jpalmer95/cc0-asset-index  
+> **Índice pesquisável** para Blender, Godot, Unreal  
+> **Assets validados:** Apenas CC0, sem atribuição, uso comercial livre  
+> **Fontes indexadas:** Poly Haven, Kenney, Quaternius  
+> **CLI:** `scripts/cc0a` (reindex, search, info, download)  
+> **Schema:** `schema.json` — registro padronizado
+
+### 2.13 mintdotgg / free-3d-models — **3.903 Modelos** (CC0)
+> **GitHub:** https://github.com/mintdotgg/free-3d-models  
+> **Site:** https://mint.gg/free-3d-models  
+> **Atualização:** 2026-12-04 (3.903 modelos)  
+> **Categorias (38):**
+| Categoria | Modelos |
+|-----------|---------|
+| Cars and road vehicles | 512 |
+| Buildings and architecture | 232 |
+| Generic characters, robots and creatures | 242 |
+| Medical and science lab | 295 |
+| Boats and ships | 119 |
+| Cars and road vehicles | 512 |
+| Aircraft and spacecraft | 136 |
+| Trains and public transport | 93 |
+| Wild animals | 135 |
+| Dinosaurs and prehistoric animals | 63 |
+| **Total:** 3.903 modelos | **75M+ triângulos** |
+> **Formatos:** GLB (direct download, no account) | **Preview 3D:** https://mint.gg/free-3d-models
+
+### 2.14 ToxSam / open-source-3D-assets — **991+ Modelos GLB** (CC0)
+> **GitHub:** https://github.com/ToxSam/open-source-3d-assets  
+> **Site:** https://opensource3dassets.com/  
+> **API JSON:** https://raw.githubusercontent.com/ToxSam/open-source-3d-assets/main/data/projects.json  
+> **Coleções Polygonal Mind (CC0):**
+| Coleção | Descrição |
+|---------|-----------|
+| MomusPark | Versatile park environment |
+| abm | Museum pack: Blockchain/Ethereum history |
+| aero-system | Floating transit system, sci-fi |
+| avatar-garden | Gauguin-inspired landscape |
+| avatar-show | Interview space, elegant furniture |
+| ca-world | Classical mansion, avant-garde decor |
+| christmas | Seasonal decorations |
+| chromatic-chaos | Vaporwave 80s aesthetic |
+| cryptoavatars-retro-booth | 80s virtual booth |
+| crystal-crossroads | Moebius-inspired surrealist desert |
+| lunar-year | Asian Lunar New Year decorations |
+| medieval-fair | Medieval festival assets |
+| tomb-chaser-1 | Egyptian pyramid platformer |
+| tomb-chaser-2 | Neonwave Japanese pagoda |
+| towers | Multi-tower dynamic art gallery |
+| transit | Retro-futuristic transport station |
+| trash-polka | Abstract graffiti-style |
+| xyz | 60 textured/rigged creatures |
+
+### 2.15 kayquer / scitizia-natureza-64 — **57 Modelos Natureza** (CC0)
+> **GitHub:** https://github.com/kayquer/scitizia-natureza-64  
+> **itch.io:** https://kkyqr.itch.io/scitizia-nature-64  
+> **Modelos (57):** 11 árvores, 10 arbustos/grama/rochas, 12 prédios rurais/estrada, 7 peças estrada/ponte/barragem, 12 vila/montanha/jungla, 5 túnel/ferrovia  
+> **Formato:** binary glTF 2.0 (`.glb`) | **Triângulos:** 12 a 4.650 (média 747)  
+> **Materiais:** Vertex color + 8 texturas 64×64 | **Escala:** metros, Y up, front +Z
+
+### 2.16 Jpalmer95 / cc0-asset-index — **~2.500 Assets** (CC0)
+> **GitHub:** https://github.com/Jpalmer95/cc0-asset-index  
+> **Índice pesquisável** para Blender, Godot, Unreal  
+> **CLI:** `scripts/cc0a` (reindex, search, info, download)  
+> **Fontes indexadas:** Poly Haven, Kenney, Quaternius  
+> **Schema:** `schema.json` | **SQLite:** `data/index.sqlite`
+
+### 2.17 kayquer / kit-cidade-lowpoly — **129 Modelos Cidade** (CC0)
+> **GitHub:** https://github.com/kayquer/kit-cidade-lowpoly  
+> **itch.io:** https://kkyqr.itch.io/low-poly-city-kit  
+> **Modelos:** 129 em 14 categorias (residencial, comercial, serviços públicos, energia, resíduos, parques, ruas, terreno, veículos, mobiliário urbano, vegetação, ribeirinha)  
+> **Grid:** 1 lote = 2×2 unidades | **Triângulos:** até 1.500 | **Materiais:** PBR cor única, sem texturas  
+> **Formato:** binary glTF 2.0 (`.glb`) | **Scripts:** Blender Python generators incluídos
+
+### 2.18 Gobkit — **453 Modelos** (CC0) — **412 Rigged + 41 Nature**
+> **Site:** https://gobkit.com/freebies | **itch.io:** https://gobkit.itch.io/  
+> **API:** https://gobkit.com/api/free (JSON manifesto)  
+> **Total:** 453 modelos (412 rigged animated + 41 nature props) | **Todos CC0 1.0**  
+> **Packs de Personagens (412 rigged):**
+| Pack | Personagens | Animações |
+|------|-------------|-----------|
+| Free Character Pack Vol.1-28 | 8 cada (224 total) | Idle, Walk, Run, Death, Hit, Attack, Special (30 FPS) |
+| Free Minions | 8 | Idle, Attack, Dead (24 FPS) |
+| Free Animal Pack Vol.1-8 | 10 cada (80 total) | Idle, Walk, Attack, Dead (24 FPS) |
+| Free Dinosaur Pack | 10 | Idle, Walk, Attack, Dead (24 FPS) |
+> **Nature Kit:** 41 props estáticos | **API:** https://gobkit.com/api/free (JSON manifesto)  
+> **Total:** 453 modelos (412 rigged + 41 nature) | **Todos GLB, CC0 1.0**
+
+### 2.19 Vuena (itch.io) — **76 Modelos** (CC0)
+> **itch.io:** https://vuena.itch.io/vuena-free-mega-starter  
+> **Modelos:** 76 (14 rigged animated) | **Formatos:** GLB + FBX  
+> **Conteúdo:** Simulator (24), Characters (8 rigged, 10 anim cada), Vehicles (5), Animals (3, 12 anim), Monsters (8 rigged, 12 anim), Winter (10), PSX Horror (10), Market Fresh (8)  
+> **Licença:** CC0 | **Validação:** Khronos GLB validator | **Testado:** Unity 6000.3, Unreal 5.8, Godot 4
+
+### 2.19 kkyqr / Low Poly City Kit — **129 Modelos** (CC0)
+> **itch.io:** https://kkyqr.itch.io/low-poly-city-kit  
+> **GitHub:** https://github.com/kayquer/kit-cidade-lowpoly  
+> **Modelos:** 129 em 14 categorias (residencial, comercial, serviços públicos, energia, resíduos, parques, ruas, terreno, veículos, mobiliário urbano, vegetação, ribeirinha)  
+> **Grid:** 1 lote = 2×2 | **Triângulos:** até 1.500 | **Materiais:** PBR cor única  
+> **Formato:** binary glTF 2.0 (`.glb`) | **Scripts Blender Python** inclusos
+
+### 2.20 noobozkurt / Sci-Fi Kit — **17 Modelos** (CC0)
+> **itch.io:** https://noobozkurt.itch.io/free-sci-fi-3d-models  
+> **Modelos:** 17 (robot, space fighter, drone, energy rifle, sneaker, datapad, container, cargo, treasure chest, door panel, lighting pylon, pipeline, wall panels)  
+> **Formatos:** GLB (PBR embedded) | **1024/512 px texture versions** disponíveis  
+> **Licença:** CC0 1.0 | **AI disclosure:** AI-assisted, checked in Blender
+
+### 2.21 kkyqr / Scitizia Nature 64 — **57 Modelos Natureza** (CC0)
+> **itch.io:** https://kkyqr.itch.io/scitizia-nature-64  
+> **Modelos:** 57 (11 árvores, 10 arbustos/rochas, 12 prédios rurais, 7 estrada/ponte/barragem, 12 vila/montanha, 5 túnel/ferrovia)  
+> **Formato:** binary glTF 2.0 (`.glb`) | **Triângulos:** 12 a 4.650 | **Materiais:** Vertex color + 8 texturas 64×64  
+> **Origem:** Jogo Scitizia Rally Championship | **Escala:** metros, Y up, front +Z
+
+### 2.22 Stuffin3D.com — **50+ Modelos** (CC0)
+> **itch.io:** https://noobozkurt.itch.io/ (via Stuffin3D)  
+> **Packs:** Medieval Village & Tavern, Gobkit Free Animal Pack, 50 Medieval Props, Barrels/Chests/Crates, Rocks/Cliffs/Stumps, Castle Ruins, Fantasy Hearth  
+> **Formatos:** GLB + FBX | **PBR textures** | **Licença:** CC0 1.0
+
+### 2.23 Vibegamer.io — **91 Modelos** (CC0)
+> **Site:** https://vibegamer.io/assets  
+> **Fontes:** Kenney + Poly Haven (re-compressed for web: meshopt geometry, WebP textures)  
+> **Modelos:** 91 (low poly, characters, cars, ships, trees, props)  
+> **Otimização:** meshopt geometry, WebP textures | **three.js code** incluído
+
+### 2.24 Meshy.ai — **Variado** (CC0)
+> **Site:** https://www.meshy.ai/tags/cc0  
+> **Formatos:** STL, OBJ, FBX, GLB, USDZ | **AI-generated** | **Community models** CC0  
+> **⚠️ Nota:** Free plan = CC BY 4.0 (atribuição); Paid plan = full ownership  
+> **Formatos:** STL, OBJ, FBX, GLB, USDZ
+
+### 2.25 Gobkit — **453 Modelos** (CC0) — **412 Rigged + 41 Nature**
+> **Site:** https://gobkit.com/freebies | **itch.io:** https://gobkit.itch.io/  
+> **API:** https://gobkit.com/api/free (JSON manifesto)  
+> **Total:** 453 modelos (412 rigged animated + 41 nature props) | **Todos CC0 1.0**  
+> **Packs de Personagens (412 rigged):**
+| Pack | Personagens | Animações |
+|------|-------------|-----------|
+| Free Character Pack Vol.1-28 | 8 cada (224 total) | Idle, Walk, Run, Death, Hit, Attack, Special (30 FPS) |
+| Free Minions | 8 | Idle, Attack, Dead (24 FPS) |
+| Free Animal Pack Vol.1-8 | 10 cada (80 total) | Idle, Walk, Attack, Dead (24 FPS) |
+| Free Dinosaur Pack | 10 | Idle, Walk, Attack, Dead (24 FPS) |
+> **Nature Kit:** 41 props estáticos | **API:** https://gobkit.com/api/free (JSON manifesto)  
+> **Total:** 453 modelos (412 rigged + 41 nature) | **Todos GLB, CC0 1.0**
+
+### 2.26 Vibegamer.io — **91 Modelos** (CC0)
+> **Site:** https://vibegamer.io/assets  
+> **Fontes:** Kenney + Poly Haven (re-compressed: meshopt geometry, WebP textures)  
+> **Modelos:** 91 (low poly, characters, cars, ships, trees, props)  
+> **Otimização:** meshopt geometry, WebP textures | **three.js code** incluído
+
+### 2.27 Meshy.ai — **Variado** (CC0 / CC BY 4.0)
+> **Site:** https://www.meshy.ai/tags/cc0  
+> **Formatos:** STL, OBJ, FBX, GLB, USDZ | **AI-generated** | **Community models** CC0  
+> **⚠️ Nota:** Free plan = CC BY 4.0 (atribuição); Paid plan = full ownership  
+> **Formatos:** STL, OBJ, FBX, GLB, USDZ
 
 ---
 
@@ -246,10 +463,21 @@
 
 ---
 
-## 4. AVATARES / PERSONAGENS RIGGED (CC0) — **~1.000+**
+## 4. AVATARES / PERSONAGENS RIGGED (CC0) — **~1.500+**
 
 | Fonte | Qtd | Rigged | Animado | Formatos | Link |
 |-------|-----|--------|---------|----------|------|
+| **Polygonal Mind 100 Avatars R1** | 100 | ✅ Mixamo | ✅ Visemes | FBX, VRM, VOX | <https://github.com/PolygonalMind/100Avatars> |
+| **Polygonal Mind 100 Avatars R2** | 100 | ✅ Mixamo | ✅ Visemes | FBX, VRM, VOX | <https://github.com/PolygonalMind/100Avatars/releases> |
+| **Polygonal Mind 100 Avatars Voxel** | 200 | ✅ | ✅ | FBX, VRM, VOX | <https://github.com/PolygonalMind/100Avatars> |
+| **Open Source Avatars (VRM)** | 300+ | ✅ | ✅ Lip sync | VRM, FBX | <https://github.com/ToxSam/open-source-avatars> |
+| **Gobkit Character Packs** | 224 | ✅ | ✅ 7 clips (30 FPS) | GLB | <https://gobkit.com/freebies> |
+| **Gobkit Minions** | 8 | ✅ | ✅ 3 clips (24 FPS) | GLB | <https://gobkit.itch.io/gobkit-free-minions> |
+| **Gobkit Animal Packs** | 80 | ✅ | ✅ 4 clips (24 FPS) | GLB | <https://gobkit.itch.io/gobkit-free-animal-pack> |
+| **Gobkit Dinosaur Pack** | 10 | ✅ | ✅ 4 clips (24 FPS) | GLB | <https://gobkit.itch.io/gobkit-free-dinosaur-pack> |
+| **Vuena Characters** | 14 | ✅ | ✅ 10 anim cada | GLB, FBX | <https://vuena.itch.io/vuena-free-mega-starter> |
+| **Vuena Animals** | 3 | ✅ | ✅ 12 anim cada | GLB, FBX | <https://vuena.itch.io/vuena-free-mega-starter> |
+| **Vuena Monsters** | 8 | ✅ | ✅ 12 anim cada | GLB, FBX | <https://vuena.itch.io/vuena-free-mega-starter> |
 | **Polygonal Mind 100 Avatars R1** | 100 | ✅ Mixamo | ✅ Visemes | FBX, VRM, VOX | <https://github.com/PolygonalMind/100Avatars> |
 | **Polygonal Mind 100 Avatars R2** | 100 | ✅ Mixamo | ✅ Visemes | FBX, VRM, VOX | <https://github.com/PolygonalMind/100Avatars/releases> |
 | **Polygonal Mind 100 Avatars Voxel** | 200 | ✅ | ✅ | FBX, VRM, VOX | <https://github.com/PolygonalMind/100Avatars> |
@@ -293,20 +521,21 @@
 
 ---
 
-## RESUMO FINAL — **~12.500+ ASSETS 3D**
+## RESUMO FINAL — **~25.000+ ASSETS 3D ÚNICOS**
 
 | Categoria | Quantidade | Principais Fontes |
 |-----------|------------|-------------------|
-| **Agregadores (3D Valley, Papyszoo, Thingiverse, Poly, Modelibr)** | ~39.000 | 3D Valley (9.581), Papyszoo (9.900), Thingiverse (10k+), Poly (10k+), Modelibr (9.900) |
-| **GitHub Repos (Polygonal Mind, mintdotgg, Papyszoo, CadProps, etc.)** | ~12.000 | Polygonal Mind (1.2k), mintdotgg (376), Papyszoo (9.9k), ArtChitect (13) |
-| **Plataformas 3D Especializadas** | ~1.800 | Poly Haven (521), ambientCG (100+), Kenney (500+), Quaternius (70+), KayKit (50+) |
+| **Agregadores Massivos (zuujis-cc0, 3D Valley, Papyszoo, Thingiverse, Poly, Modelibr)** | ~65.000 | zuujis-cc0 (22.8k), 3D Valley (9.581), Papyszoo (9.9k), Thingiverse (10k+), Poly (10k+), Modelibr (9.9k) |
+| **GitHub Repos (Polygonal Mind, mintdotgg, Papyszoo, zuujis-cc0, ToxSam, Jpalmer95, etc.)** | ~18.000 | Polygonal Mind (1.2k), mintdotgg (3.9k), Papyszoo (9.9k), zuujis-cc0 (22.8k mirror), ToxSam (991), Jpalmer95 (2.5k) |
+| **Plataformas 3D Especializadas** | ~2.500 | Poly Haven (521), ambientCG (100+), Kenney (500+), Quaternius (70+), KayKit (50+), Gobkit (453), mintdotgg (3.9k), Vuena (76), KayKit City (129) |
 | **Sketchfab CC0** | ~2.000 | plaggy (50), Smithsonian (1.7k), Museus |
-| **Avatares/Personagens Rigged** | ~1.000 | Polygonal Mind (400), Quaternius (6 bases), Kenney (450), KayKit (8), LPC (∞) |
+| **Avatares/Personagens Rigged** | ~1.500 | Polygonal Mind (600), Gobkit (412), Vuena (25), Quaternius (6 bases), Kenney (450), KayKit (8), LPC (∞) |
 | **Recursos Científicos/Médicos** | ~7.000 | NIH (5k), NASA (300), Smithsonian (1.7k), Museus |
 | **Texturas PBR / HDRIs** | ~8.000 | ambientCG (1.2k), Poly Haven (1.8k), 3DTexel (1k), ShareTextures (1.7k) |
+| **Cidades / Ambientes Completos** | ~500 | KayKit City (129), Polygonal Mind (env packs), SpectraCities, Game Assets Garden |
 
-> **Total bruto:** ~70.000+ assets (com muita sobreposição entre agregadores)  
-> **Total único estimado:** **~12.500+ assets 3D únicos** para uso comercial
+> **Total bruto:** ~100.000+ assets (com muita sobreposição entre agregadores/espelhos)  
+> **Total único estimado:** **~25.000+ assets 3D únicos** para uso comercial (CC0, CC BY, CC BY-SA, OGA-BY)
 
 ---
 

@@ -116,6 +116,12 @@
 | Simple Game UI Pack #4 | kraupin | CC0 1.0 | effects | <https://kraupin.itch.io/simple-game-ui-pack-4> |
 | Sound Effects | polar-34 | CC0 1.0 | effects | <https://polar-34.itch.io/sound-effects> |
 | Spell Animations | v-ktor | CC BY 4.0 | magic | <https://v-ktor.itch.io/spell-animations> |
+| Pixel Art Magic Sprite Sheet Effects | Free Game Assets | A verificar | magic | <https://free-game-assets.itch.io/pixel-art-magic-sprite-sheet-effects> |
+| Free Effect Bullet Impact Explosion 32x32 | bdragon1727 | A verificar | explosion | <https://bdragon1727.itch.io/free-effect-bullet-impact-explosion-32x32> |
+| 250 Pixel Shader Slash | bdragon1727 | A verificar | vfx | <https://bdragon1727.itch.io/250-pixel-shader-slash> |
+| Super Package Retro Pixel Effects 32x32 Pack 2 | bdragon1727 | A verificar | vfx | <https://bdragon1727.itch.io/super-package-retro-pixel-effects-32x32-pack-2> |
+| Pixel Holy Spell Effect 32x32 Pack 3 | bdragon1727 | A verificar | magic | <https://bdragon1727.itch.io/pixel-holy-spell-effect-32x32-pack-3> |
+| 500 Pixel Bullet 24x24 | bdragon1727 | A verificar | vfx | <https://bdragon1727.itch.io/500-pixel-bullet-24x24> |
 | Spire - Tower Pack 1 | foozlecc | CC0 1.0 | effects | <https://foozlecc.itch.io/spire-tower-pack-1> |
 | Spire - Tower Pack 3 | foozlecc | CC0 1.0 | effects | <https://foozlecc.itch.io/spire-tower-pack-3> |
 | Spire - Tower Pack 4 | foozlecc | CC0 1.0 | effects | <https://foozlecc.itch.io/spire-tower-pack-4> |

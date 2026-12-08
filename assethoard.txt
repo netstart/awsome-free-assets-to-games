@@ -1,0 +1,221 @@
+﻿AssetHoard
+
+RoadmapReleases
+
+Blog
+
+Blog categories Guides Engines, formats, licences and free assets Artist spotlight Meet the artists behind the assets Indie life The business and reality of going indie AssetHoard news Announcements, new features and how we built them
+
+Resources
+
+Resources Tools Free browser utilities for game devs Free game assets Curated CC0 packs to drop into any project
+
+Docs
+
+DownloadBuy
+
+← All Posts
+
+January 20, 2026 Guides
+
+# The 15 Best Free HD Game Asset Sites in 2026
+
+Last updated April 2026
+
+Asset hunting is one of the great time sinks of indie game development. You sit down to build a level and somehow lose the morning to forum threads, broken Patreon links, and downloads that turn out to be 32x32 placeholders in disguise.
+
+The good news is that 2026 is a genuinely excellent year to be doing this. Plenty of artists, studios, and one-person operations now release HD, professional-quality work for free, often under licences that let you ship commercially without attribution.
+
+Here are 15 sites worth bookmarking, grouped by what they're best at.
+
+We've also gathered the best CC0 picks from across these sites into a single free game assets directory you can filter by type, style, and source, then jump straight to the source. It's a good starting point before you go spelunking through the full catalogues below.
+
+## The All-Rounders
+
+These sites cover multiple asset types and should be your first stops.
+
+### itch.io
+
+The indie darling of game distribution also happens to be one of the best places to find free assets. Head to itch.io/game-assets/free and you'll find everything from pixel art character sprites to complete game kits with 3D models, audio, and animations bundled together.
+
+The curation is decent, the community is active, and you can filter by asset type, art style, and licence. Many creators release their work under CC0 (public domain), meaning you can use it commercially without attribution.
+
+Best for: 2D sprites, pixel art, complete game kits, audio packs
+
+### OpenGameArt.org
+
+The granddaddy of free game assets. OpenGameArt has been around for over a decade and hosts a massive collection of 2D art, 3D models, music, and sound effects—all under open licences like CC0, CC-BY, or GPL.
+
+The search tools are... functional, let's say. But the depth of the library makes up for it. You'll find everything from retro pixel art to orchestral soundtracks.
+
+Best for: Large variety, open-source projects, finding hidden gems
+
+### Unity Asset Store (free section)
+
+Unity's free asset filter sits inside a paid marketplace, which makes it easy to overlook, but the free catalogue is enormous. Big publishers regularly release free packs to seed adoption of their commercial ones, and Unity itself publishes high-quality demo assets and starter kits.
+
+Worth a periodic browse rather than a one-off visit. Licences vary across publishers, so check each pack before shipping.
+
+Best for: Unity-ready 2D and 3D packs, demo content, professional publishers
+
+## 2D Assets
+
+### CraftPix
+
+CraftPix.net offers free 2D game assets including tilesets, character sprites, backgrounds, icons, and GUI elements. Their "Game Kits" are particularly useful—complete sets with everything you need for a particular genre or theme.
+
+The freebies are a subset of their paid catalogue, so quality is generally solid. Assets work well with engines like Unity, Godot, and Construct.
+
+Best for: 2D platformers, RPGs, mobile games
+
+### Chequered Ink
+
+A smaller studio that releases pixel art assets alongside their commercial games and fonts. You'll find character sprite packs, inventory icons, platformer tilesets, and UI graphics—all free for commercial use.
+
+Check their free game assets section for regular updates.
+
+Best for: Pixel art, retro-styled games
+
+## 3D Models
+
+### Quaternius
+
+If you're making a 3D game with a stylised low-poly look, Quaternius is essential. This Argentinian artist has released thousands of models—characters, animals, vehicles, environments, weapons—all under CC0.
+
+The signature "Quaternius style" is instantly recognisable: clean geometry, bright colours, charming animations. Assets come rigged and animated, ready to drop into Unity, Unreal, or Godot.
+
+Best for: Low-poly 3D games, stylised aesthetics, animated characters
+
+### Poly Haven
+
+Poly Haven started as HDRI Haven and has grown into a comprehensive library of 3D models, HDRIs, and textures—all CC0. The models tend toward realistic props and environmental pieces rather than stylised game assets, but they're high quality and instantly usable.
+
+No sign-up required. Just download what you need.
+
+Best for: Realistic 3D assets, environment art, lighting reference
+
+### Sketchfab
+
+Sketchfab is primarily a 3D model marketplace, but there's a substantial collection of free downloads. Filter by "Downloadable" and check the licence for each asset—many are CC0 or CC-BY.
+
+The built-in 3D viewer lets you inspect models before downloading, which saves time.
+
+Best for: Browsing and previewing 3D models, varied styles
+
+### Mixamo
+
+Mixamo is Adobe's free library of rigged characters and motion-captured animations. Sign in with an Adobe ID, pick a character, and apply any animation in the library. Everything is free for commercial use, with no royalties or attribution required.
+
+The animation set covers walks, runs, combat, idles, and more abstract dance and gesture clips. There is also auto-rigging for custom characters you bring in yourself, which saves a serious amount of time if rigging is not your strong suit.
+
+Best for: Rigged 3D characters, motion-capture animations, prototyping movement
+
+## Textures and Materials
+
+### ambientCG
+
+Formerly CC0Textures, ambientCG offers over 2,000 PBR materials, HDRIs, and 3D models—all completely free under CC0. Materials come with all the maps you need: albedo, normal, roughness, metallic, height, and ambient occlusion.
+
+Assets are available in resolutions up to 8K (or even 16K for some), and Substance Designer source files are available for Patreon supporters.
+
+Best for: PBR textures, realistic materials, HDRIs
+
+### CGBookcase
+
+Another solid CC0 texture source. CGBookcase has a smaller library than ambientCG, but the quality is excellent and the site includes tutorials on creating your own PBR textures.
+
+Best for: High-quality PBR textures, learning texture creation
+
+## Audio: Music and Sound Effects
+
+### Freesound
+
+Freesound.org is a collaborative database of Creative Commons licensed sounds. With over 600,000 audio samples, it's massive—though quality and licensing vary by upload. Filter by CC0 if you want no-strings-attached usage.
+
+The search can be finicky, but the depth of the library is unmatched for specific sound effects.
+
+Best for: Specific sound effects, ambient audio, foley
+
+### Sonniss GDC Audio Bundles
+
+Every year for GDC, Sonniss releases a free bundle of professional game audio. The archive now contains years' worth of these bundles—we're talking gigabytes of royalty-free sound effects you can use commercially with no attribution required.
+
+These aren't amateur recordings. They're from professional sound libraries, and they're genuinely excellent.
+
+Best for: High-quality sound effects, bulk downloads
+
+### Pixabay
+
+Yes, the stock photo site. Pixabay also has a growing library of royalty-free sound effects and music. Everything is CC0-equivalent, so you can use it commercially without attribution.
+
+The search and filtering are better than most audio sites.
+
+Best for: Quick sound effect searches, background music
+
+## Also Worth a Look
+
+### Kenney
+
+This one-person operation has released over 40,000 assets, all CC0, all free, no sign-up required. The art style is clean, colourful, and consistent across packs, so you can mix and match assets without your game looking like a ransom note.
+
+The kenney.nl site offers 2D assets, 3D models, UI elements, fonts, and audio.
+
+Best for: Consistent art style, rapid prototyping, UI elements
+
+## A Note on Licences
+
+Before you ship anything, double-check the licence on every asset you use. The main ones you'll encounter:
+
+- CC0 / Public Domain: Use however you want. No attribution required. Commercial use allowed.
+
+- CC-BY: Free to use, but you must credit the creator.
+
+- CC-BY-SA: Free to use with attribution, and derivative works must use the same licence.
+
+- GPL/LGPL: Common for code; can have implications for your project if not careful.
+
+When in doubt, read the licence. It takes 30 seconds and can save you headaches later.
+
+## Keeping it all organised
+
+Here's the thing about free assets: you'll download more than you use. Way more. That sprite pack catches your eye, then a tileset, then some sound effects, then a character pack "just in case"—and suddenly you've got thousands of files scattered across your downloads folder, external drives, and cloud storage.
+
+Finding that one animation you remember downloading six months ago becomes an archaeological expedition.
+
+Once you have a library worth searching, AssetHoard is a game asset manager built for exactly this problem. Import your downloaded packs, preview files without opening another app, and drag assets directly into Unity or Godot. It supports 80+ formats including .unitypackage, .aseprite, .fbx, .gltf, .wav, and more—all searchable and previewable in one place.
+
+One-time purchase, local-first, no subscription. Your files stay on your machine.
+
+## The Bottom Line
+
+You don't need to spend money to make a good-looking game. The resources above represent thousands of hours of work that creators have generously made available to the community—often under licences that let you use them commercially without restriction.
+
+The challenge isn't finding free assets. It's finding the right assets, keeping them organised, and actually using them before you forget they exist.
+
+Now stop reading and go make something.
+
+The AssetHoard Team
+
+Previous Welcome to AssetHoard: Your Digital Dragon's Treasure Cave Next When 120,000 Files Meet Tauri: A Story of IPC, Rust, and Hard-Won Performance
+
+AssetHoard
+
+The asset manager for indie game devs and artists
+
+Product
+
+Buy AssetHoard Local-first Eagle vs AssetHoard Documentation Quick Start Guide Roadmap Release Notes Forgot License?
+
+Platforms
+
+Godot Unity Unreal GameMaker
+
+Community
+
+Free game assets Discord Mastodon Bluesky YouTube Game jam sponsorship Creator program Subscribe to updates
+
+Company
+
+About Contact Press Kit Privacy Policy Terms of Service
+
+© 2026 AssetHoard. All rights reserved. Made in Melbourne 🇦🇺

@@ -1,0 +1,498 @@
+﻿Skip to content
+
+## Navigation Menu
+
+Sign in
+
+Appearance settings
+
+-
+
+Platform
+
+-
+
+AI CODE CREATION
+
+- GitHub CopilotWrite better code with AI
+
+- GitHub Copilot appDirect agents from issue to merge
+
+- MCP RegistryIntegrate external tools
+
+-
+
+DEVELOPER WORKFLOWS
+
+- ActionsAutomate any workflow
+
+- CodespacesInstant dev environments
+
+- IssuesPlan and track work
+
+- Code ReviewManage code changes
+
+- Code QualityEnforce quality at merge
+
+-
+
+APPLICATION SECURITY
+
+- GitHub Advanced SecurityFind and fix vulnerabilities
+
+- Code securitySecure your code as you build
+
+- Secret protectionStop leaks before they start
+
+-
+
+EXPLORE
+
+- Why GitHub
+
+- Documentation
+
+- Blog
+
+- Changelog
+
+- Marketplace
+
+View all features
+
+-
+
+Solutions
+
+-
+
+BY COMPANY SIZE
+
+- Enterprises
+
+- Small and medium teams
+
+- Startups
+
+- Nonprofits
+
+-
+
+BY USE CASE
+
+- App Modernization
+
+- DevSecOps
+
+- DevOps
+
+- CI/CD
+
+- View all use cases
+
+-
+
+BY INDUSTRY
+
+- Healthcare
+
+- Financial services
+
+- Manufacturing
+
+- Government
+
+- See all industries
+
+View all solutions
+
+-
+
+Resources
+
+-
+
+EXPLORE BY TOPIC
+
+- AI
+
+- Software Development
+
+- DevOps
+
+- Security
+
+- View all topics
+
+-
+
+EXPLORE BY TYPE
+
+- Customer stories
+
+- Events & webinars
+
+- Ebooks & reports
+
+- Business insights
+
+- GitHub Skills
+
+-
+
+SUPPORT & SERVICES
+
+- Documentation
+
+- Customer support
+
+- Community forum
+
+- Trust center
+
+- Partners
+
+View all resources
+
+-
+
+Open Source
+
+-
+
+COMMUNITY
+
+- GitHub SponsorsFund open source developers
+
+-
+
+PROGRAMS
+
+- Security Lab
+
+- Maintainer Community
+
+- GitHub Stars
+
+- Archive Program
+
+-
+
+REPOSITORIES
+
+- Topics
+
+- Trending
+
+- Collections
+
+-
+
+Enterprise
+
+-
+
+ENTERPRISE SOLUTIONS
+
+- Enterprise platformAI-powered developer platform
+
+-
+
+AVAILABLE ADD-ONS
+
+- GitHub Advanced SecurityEnterprise-grade security features
+
+- Copilot for BusinessEnterprise-grade AI features
+
+- Premium SupportEnterprise-grade 24/7 support
+
+- Pricing
+
+Search/
+
+Sign in
+
+Sign up
+
+Appearance settings
+
+You signed in with another tab or window. Reload to refresh your session.
+You signed out in another tab or window. Reload to refresh your session.
+You switched accounts on another tab or window. Reload to refresh your session.
+
+Dismiss alert
+
+{{ message }}
+
+- madjin
+
+- awesome-cc0
+
+## Repository navigation
+
+-
+
+- Code
+
+- Issues4 (4)
+
+- Pull requests4 (4)
+
+- Actions
+
+- Projects
+
+- Security and quality
+
+- Insights
+
+More items
+
+awesome-cc0
+
+Public
+
+- NotificationsYou must be signed in to change notification settings
+
+- Fork18 (18)
+
+- Star531 (531)You must be signed in to star a repository
+
+## About
+
+awesome list of free to use public domain CC0 licensed assets from across the internet
+
+### Resources
+
+Readme
+
+CC0-1.0 license
+
+Activity
+
+### Stars
+
+531 stars
+
+### Watchers
+
+9 watching
+
+### Forks
+
+18 forks
+
+Report repository
+
+main
+
+BranchesTags
+
+Go to file
+
+Code
+
+Open more actions menu
+
+## Latest commit
+
+## History
+
+10 Commits
+
+10 Commits
+
+## Folders and files
+
+NameName
+
+Last commit message
+
+Last commit date
+
+LICENSE
+
+LICENSE
+
+README.md
+
+README.md
+
+View all files
+
+## Repository files navigation
+
+-
+
+- README
+
+- CC0-1.0 license
+
+More items
+
+# awesome-cc0
+
+awesome list of free to use public domain CC0 licensed assets from across the internet
+
+CC0 = No copyright, 100% free to use for any purpose even commercially. Learn more
+
+## 3D models
+
+- The Base Mesh - 900+ 3D models that are CC0
+
+- Base Meshes - Base meshes converted to glTF with HTML asset pallet
+
+- 300 CC0 Avatars - 300 CC0 VRM + FBX avatars
+
+- Smithsonian Open Access - public domain 3D models from Smithsonian Museum
+
+- Polyhaven - 100% CC0 textures, HDRIs, and 3D models
+
+- Retro3D assets - PSX style low poly models
+
+- Sketchfab CC0 - CC0 assets on Sketchfab.com
+
+- SpectraCities - Virtual cities that build real cities
+
+- Polygonal Mind releases - CC0-licensed projects from indie studio Polygonal Mind
+
+- itch.io CC0 - Tons of different game assets under CC0 license
+
+- Kenney.nl - Over 40k CC0 assets for game dev
+
+- Quaternius - Lots of CC0 asset packs for game dev
+
+- Blend Swap - Search for blender files that have CC0 license
+
+- 3D Models CC0 - Free 3D Models
+
+- Game Assets Garden - Royalty-free, no attribution or signup required game assets
+
+## Textures
+
+- ambientcg - 1500+ free PBR materials
+
+- LilySurfaceScraper - Awesome blender plugin for using CC0 materials
+
+- Awesome Bump - generate normal, height, specular or ambient occlusion textures from a single image
+
+- Texture Ninja - 5000+ CC0 textures
+
+- Wikimedia commons - Over 90M free files
+
+- Openclipart - Since 2004, over 170k free to use clipart
+
+## Sound
+
+- freesound - Note: You have to search specifically for CC0
+
+- Free Music Archive - Search 5400+ public domain songs on FMA
+
+- Musopen Search royalty free music, sheet music, and textbooks
+
+## ETC
+
+- JangaFX VDB Volumes - Volumetric simulations made with EmberGen exported as VDBs
+
+- Itch.io - 1688 results for game assets under CC0 license
+
+- Internet Archive Public Domain - Over 7M works of text, images, audio, movies up till 1927
+
+- Project Gutenberg - Library of over 70,000 free eBooks
+
+- Openverse - Explore more than 700 million creative works, filter by license
+
+- Thingiverse CC0 filter - CC0 assets, mainly for 3D printing
+
+## Resources
+
+- Creative commons search portal - Find CC0 content across multiple sources
+
+- Awesome Blender - curated list of awesome Blender addons, tools, tutorials
+
+- The Public Domain Review - Guide to finding public domain works online
+
+## To-do
+
+- Add descriptions
+
+- Add more categories
+
+- Sound
+
+- Images
+
+- Add more effort
+
+## Contributing
+
+Make suggestions here: #1 or simply make a pull request, thanks!
+
+## About
+
+awesome list of free to use public domain CC0 licensed assets from across the internet
+
+### Resources
+
+Readme
+
+CC0-1.0 license
+
+Activity
+
+### Stars
+
+531 stars
+
+### Watchers
+
+9 watching
+
+### Forks
+
+18 forks
+
+Report repository
+
+## Releases
+
+## Packages
+
+## Contributors
+
+## Footer
+
+&copy 2026 GitHub, Inc.
+
+### Footer navigation
+
+-
+Terms
+
+-
+Privacy
+
+-
+Security
+
+-
+Status
+
+-
+Community
+
+-
+Docs
+
+-
+Contact
+
+-
+
+Manage cookies
+
+-
+
+Do not share my personal information
+
+You can’t perform that action at this time.

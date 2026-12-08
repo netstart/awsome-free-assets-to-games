@@ -1,0 +1,209 @@
+﻿All Regions
+
+Argentina
+
+Australia
+
+Austria
+
+Belgium (fr)
+
+Belgium (nl)
+
+Brazil
+
+Bulgaria
+
+Canada (en)
+
+Canada (fr)
+
+Catalonia
+
+Chile
+
+China
+
+Colombia
+
+Croatia
+
+Czech Republic
+
+Denmark
+
+Estonia
+
+Finland
+
+France
+
+Germany
+
+Greece
+
+Hong Kong
+
+Hungary
+
+Iceland
+
+India (en)
+
+Indonesia (en)
+
+Ireland
+
+Israel (en)
+
+Italy
+
+Japan
+
+Korea
+
+Latvia
+
+Lithuania
+
+Malaysia (en)
+
+Mexico
+
+Netherlands
+
+New Zealand
+
+Norway
+
+Pakistan (en)
+
+Peru
+
+Philippines (en)
+
+Poland
+
+Portugal
+
+Romania
+
+Russia
+
+Saudi Arabia
+
+Singapore
+
+Slovakia
+
+Slovenia
+
+South Africa
+
+Spain (ca)
+
+Spain (es)
+
+Sweden
+
+Switzerland (de)
+
+Switzerland (fr)
+
+Taiwan
+
+Thailand (en)
+
+Turkey
+
+US (English)
+
+US (Spanish)
+
+Ukraine
+
+United Kingdom
+
+Vietnam (en)
+
+Any Time
+
+Past Day
+
+Past Week
+
+Past Month
+
+Past Year
+
+##
+Free Game Assets: 15 Best Libraries in 2026 - egmatic.com
+
+egmatic.com/blog/free-game-asset-libraries
+
+A complete 2D game can be built from free assets in 2026. Kenney supplies coherent CC0 packs, itch.io brings the scale, OpenGameArt adds community depth, CraftPix covers polished free 2D, game-icons.net fills the icon grid, Google Fonts handles type. Twelve visual and font libraries plus the three audio stops at the end cover every asset slot a small 2D project has, and most of what they host ...
+
+##
+Top free game assets with assets under Creative Commons Zero ... - itch.io
+
+itch.io/game-assets/assets-cc0/free
+
+Find game assets with assets under Creative Commons Zero v1.0 Universal like Godot Skies, Universal Animation Library, Seamless Sky Backgrounds, Cloudy Skyboxes, KayKit - Character Pack : Adventurers on itch.io, the indie game hosting marketplace
+
+##
+Free Game Assets (2026): 5 Sources and Their Licences
+
+www.lilachbullock.com/where-to-get-free-game-assets/
+
+The short version: Kenney, OpenGameArt, itch.io, the Unity Asset Store and Fab are where to get free game assets in 2026. Kenney is the safest start because every asset on its asset pages is CC0, so you can use it in a commercial game with no credit required.
+
+##
+The 15 Best Free HD Game Asset Sites in 2026 - AssetHoard
+
+assethoard.com/blog/where-to-find-free-game-assets-2026
+
+The granddaddy of free game assets. OpenGameArt has been around for over a decade and hosts a massive collection of 2D art, 3D models, music, and sound effects—all under open licences like CC0, CC-BY, or GPL.
+
+##
+Where to Find Free Game Assets in 2026 (20+ Sources)
+
+app.cinevva.com/guides/game-assets-guide
+
+20+ sources for free game assets in 2026 - 3D models, textures, audio, sprites, animations, and shaders, with licenses explained and what each site is best for.
+
+##
+Free HTML5 Game Assets 2026: The Honest Source List
+
+pixelgamecraft.com/blog/free-html5-game-assets/
+
+The 2026 free-asset landscape is genuinely good: Kenney alone covers most casual-game needs in CC0, and itch.io/OpenGameArt/Freesound fill the long tail — if you read the licenses.
+
+##
+Best Free 2D Sprites, Pixel Art and Tilesets for Games (2026)
+
+app.cinevva.com/guides/free-2d-sprites-tilesets
+
+The best free 2D sprites, pixel art and tilesets in 2026: CC0 sources like Kenney, OpenGameArt, itch.io creators and AI generators, with licenses explained.
+
+##
+Free CC0 game assets - curated catalogue - AssetHoard
+
+assethoard.com/free-game-assets
+
+Free CC0 game assets A curated catalogue of free CC0 assets from Quaternius, itch.io and more. Filter by source, style and category, then jump straight to the source. No account, no attribution required. Want your assets promoted here? Contact us.
+
+##
+Free Game Assets — Sprites, 3D Models, Textures & More
+
+www.hackingtons.com/free-game-art
+
+Curated list of the best free game assets and free game art. Sprites, pixel art, tilesets, 3D models, textures, UI kits — all free for Unity, Godot & Unreal projects.
+
+##
+20 Best Free Game Assets Every Developer Should Know About
+
+www.gamineai.com/blog/20-best-free-game-assets-every-developer-should-know-about
+
+Free game assets for 2D, 3D, UI, and audio. Kenney, OpenGameArt, itch.io, and more so you can prototype and ship on a budget.
+
+Feedback

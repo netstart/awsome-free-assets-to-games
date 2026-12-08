@@ -1,0 +1,209 @@
+﻿All Regions
+
+Argentina
+
+Australia
+
+Austria
+
+Belgium (fr)
+
+Belgium (nl)
+
+Brazil
+
+Bulgaria
+
+Canada (en)
+
+Canada (fr)
+
+Catalonia
+
+Chile
+
+China
+
+Colombia
+
+Croatia
+
+Czech Republic
+
+Denmark
+
+Estonia
+
+Finland
+
+France
+
+Germany
+
+Greece
+
+Hong Kong
+
+Hungary
+
+Iceland
+
+India (en)
+
+Indonesia (en)
+
+Ireland
+
+Israel (en)
+
+Italy
+
+Japan
+
+Korea
+
+Latvia
+
+Lithuania
+
+Malaysia (en)
+
+Mexico
+
+Netherlands
+
+New Zealand
+
+Norway
+
+Pakistan (en)
+
+Peru
+
+Philippines (en)
+
+Poland
+
+Portugal
+
+Romania
+
+Russia
+
+Saudi Arabia
+
+Singapore
+
+Slovakia
+
+Slovenia
+
+South Africa
+
+Spain (ca)
+
+Spain (es)
+
+Sweden
+
+Switzerland (de)
+
+Switzerland (fr)
+
+Taiwan
+
+Thailand (en)
+
+Turkey
+
+US (English)
+
+US (Spanish)
+
+Ukraine
+
+United Kingdom
+
+Vietnam (en)
+
+Any Time
+
+Past Day
+
+Past Week
+
+Past Month
+
+Past Year
+
+##
+CC0 resources | OpenGameArt.org
+
+opengameart.org/content/cc0-resources
+
+CC0 licensed assets OpenGameArt.org can automatically generate a single credits file for all of the art in this collection. Please note that, while we tried our best, this file is in no way guaranteed to be accurate, and properly attributing the work you distribute with your project remains your responsibility. You'll want to load up this file in a text editor, check to make sure everything ...
+
+##
+Assets · Kenney
+
+kenney.nl/assets
+
+Get Kenney Game Assets All-in-1 to download everything at once, plus free updates!
+
+##
+Free Game Assets: 15 Best Libraries in 2026 - egmatic.com
+
+egmatic.com/blog/free-game-asset-libraries
+
+A complete 2D game can be built from free assets in 2026. Kenney supplies coherent CC0 packs, itch.io brings the scale, OpenGameArt adds community depth, CraftPix covers polished free 2D, game-icons.net fills the icon grid, Google Fonts handles type. Twelve visual and font libraries plus the three audio stops at the end cover every asset slot a small 2D project has, and most of what they host ...
+
+##
+Best Free 2D Sprites, Pixel Art and Tilesets for Games (2026)
+
+app.cinevva.com/guides/free-2d-sprites-tilesets
+
+The best free 2D sprites, pixel art and tilesets in 2026: CC0 sources like Kenney, OpenGameArt, itch.io creators and AI generators, with licenses explained.
+
+##
+Free Game Assets — Sprites, 3D Models, Textures & More
+
+www.hackingtons.com/free-game-art
+
+Curated list of the best free game assets and free game art. Sprites, pixel art, tilesets, 3D models, textures, UI kits — all free for Unity, Godot & Unreal projects.
+
+##
+OpenGameArt.org
+
+opengameart.org
+
+The assets don't need to be the same as your stuff on OGA, but they must be shared under one of the free licenses accepted on OGA (or be compatible with such licenses): CC0, OGA-BY, CC-BY, CC-BY-SA, WTFPL, Public Domain, et cetera.
+
+##
+The 15 Best Free HD Game Asset Sites in 2026 - AssetHoard
+
+assethoard.com/blog/where-to-find-free-game-assets-2026
+
+Hand-picked HD game asset sites for 2026. 2D sprites, 3D models, PBR textures, audio. Mostly CC0, no sign-up, free for commercial use.
+
+##
+Where to Find Free Game Assets in 2026 (20+ Sources)
+
+app.cinevva.com/guides/game-assets-guide
+
+20+ sources for free game assets in 2026 - 3D models, textures, audio, sprites, animations, and shaders, with licenses explained and what each site is best for.
+
+##
+20 Best Free Game Assets Every Developer Should Know About
+
+www.gamineai.com/blog/20-best-free-game-assets-every-developer-should-know-about
+
+Whether you are prototyping a new idea or shipping a small indie game, free assets can save time and keep costs down. The catch is knowing where to look and which sources are reliable. This list covers 20 go-to places for free game assets: sprites, 3D models, UI kits, sound effects, and music. Most are CC0 or permissive licenses so you can use them in personal and commercial projects. Use this ...
+
+##
+Free CC0 game assets - curated catalogue - AssetHoard
+
+assethoard.com/free-game-assets
+
+Find free CC0 game assets that fit your project: sprites, tilesets, 3D models, UI, audio and PBR textures, filterable and licence-checked, with direct links.
+
+Feedback

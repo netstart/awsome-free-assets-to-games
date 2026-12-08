@@ -1,0 +1,303 @@
+﻿- Ask
+
+- All
+
+- Images
+
+- News
+
+- Videos
+
+- Maps
+
+- Goggles
+
+More
+
+AssetHoard
+
+assethoard.com › blog › where-to-find-free-game-assets-2026
+
+The 15 Best Free HD Game Asset Sites in 2026 - AssetHoard
+
+January 20, 2026 - Head to itch.io/game-assets/free and you'll find everything from pixel art character sprites to complete game kits with 3D models, audio, and animations bundled together. The curation is decent, the community is active, and you can filter by ...
+
+Cinevva
+
+app.cinevva.com › home › guides › where to find free game assets in 2026 (20+ sources)
+
+Where to Find Free Game Assets in 2026 (20+ Sources) | Cinevva
+
+September 13, 2026 - The best places to find free game assets in 2026 are Poly Haven, Kenney, and Quaternius for CC0 3D models and textures, Freesound and the Sonniss GDC bundle for sound, Kenney and itch.io for sprites, and the Quaternius animation library or Mixamo ...
+
+Discussions
+
+Kenney's Assets (Free and Creative Commons CC0) - Assets - Godot Forum
+
+For those who don’t know, Kenney has been making free game assets for years and at this point has thousands of them, which are all free to use even in commercial projects. He has 2D and 3D assets for various genres, as well as UI, fonts, and even some sound effects. More on forum.godotengine.org
+
+forum.godotengine.org
+
+12
+
+December 11, 2023
+
+Over 10,000 Free (CC0) Game Assets
+
+Bookmarked. These are great! More on reddit.com
+
+r/gameassets
+
+15
+
+207
+
+March 9, 2022
+
+Free!(CC0) Stylised 3D Gameassets, Medieval Scenery Hex/Square tiles and buildings.
+
+Fantastic work, you are really talented kay! More on reddit.com
+
+r/gamedev
+
+6
+
+99
+
+August 13, 2021
+
+[SPRITE] [CC0] 50+ Cute 2D game assets, characters, and enemies! All Free!
+
+41.5k members in the gameassets community. Share free game assets including sprites, audio and 3D models! More on reddit.com
+
+r/gameassets
+
+1
+
+28
+
+August 30, 2015
+
+Show more
+
+People also ask
+
+Which free game asset sites are CC0?
+
+Poly Haven, Kenney, Quaternius, KayKit, and AmbientCG publish everything under CC0, so nothing from them needs attribution even in a commercial game. Freesound is about 52% CC0 as of September 2026 and OpenGameArt, Sketchfab, and BlenderKit each have a CC0 filter, so you can restrict those to CC0 re
+
+app.cinevva.com
+
+app.cinevva.com › home › guides › where to find free game assets in 2026 (20+ sources)
+
+Where to Find Free Game Assets in 2026 (20+ Sources) | Cinevva
+
+Are free game assets okay to use in commercial games?
+
+Most are, but it depends on the license. CC0 assets (Poly Haven, Kenney, Quaternius, AmbientCG) are public domain and free for commercial use with no attribution. CC-BY requires crediting the creator. CC-BY-NC and Editorial-Only assets cannot be used in commercial games. The License Guide section ab
+
+app.cinevva.com
+
+app.cinevva.com › home › guides › where to find free game assets in 2026 (20+ sources)
+
+Where to Find Free Game Assets in 2026 (20+ Sources) | Cinevva
+
+What are game assets?
+
+Game assets are all the content that goes into a video game — sprites, tilesets, 3D models, textures, UI elements, icons, fonts, sound effects, and music. Free game assets are assets released under licenses (like CC0 or CC-BY) that let you use them in your own projects at no cost.
+
+hackingtons.com
+
+hackingtons.com › free tools › free game assets
+
+Free Game Assets — Sprites, 3D Models, Textures & More | Hackingtons
+
+Videos
+
+reddit.com
+
+r/godot on Reddit: Hello, i published a new free CC0 asset pack!
+
+March 23, 2025
+
+04:00
+
+YouTube
+
+4 Free Game Asset Sites for Game Devs | Besides itch.io - YouTube
+
+June 24, 2025
+
+15:10
+
+YouTube
+
+How to Get High-Quality Free Assets for Game Dev - YouTube
+
+March 18, 2025
+
+View all
+
+View all
+
+AssetHoard
+
+assethoard.com › free-game-assets
+
+Free CC0 game assets - curated catalogue - AssetHoard
+
+A filterable directory of free CC0 sprites, tilesets, 3D models, audio and PBR textures, every licence checked.
+
+AssetHoard
+
+assethoard.com › blog › top-free-2d-game-assets-2026
+
+Top Free 2D Game Assets in 2026 - AssetHoard
+
+September 13, 2026 - Kenney - thousands of assets covering 2D sprites, tiles, and UI, plus 3D and audio, all released as CC0. Public domain, no attribution, commercial use fine.
+
+Hackingtons
+
+hackingtons.com › free tools › free game assets
+
+Free Game Assets — Sprites, 3D Models, Textures & More | Hackingtons
+
+Free sprites and free pixel art for 2D games — character sprites, sprite sheets, animations, and backgrounds. These sites cover every style from retro pixel art to hand-painted. ... Over 40,000 assets — all CC0 (public domain), all free, no sign-up required.
+
+Egmatic
+
+egmatic.com › blog › free-game-asset-libraries
+
+Free Game Assets: 15 Best Libraries in 2026
+
+2 weeks ago - Coherent commercial-style 2D: Kenney for structure, CraftPix freebies for genre polish, game-icons.net for the skill grid, Google Fonts for type. Maximum choice with patience for checking licenses: itch.io and OpenGameArt. A need for icons in menus, props in 3D, or music at midnight: Material ...
+
+GitHub
+
+github.com › madjin › awesome-cc0
+
+GitHub - madjin/awesome-cc0: awesome list of free to use public domain CC0 licensed assets from across the internet · GitHub
+
+CC0 = No copyright, 100% free to use for any purpose even commercially.
+
+Find elsewhere
+
+Google Bing Mojeek
+
+Cinevva
+
+app.cinevva.com › home › guides › best free 3d model sites for games (2026)
+
+Best Free 3D Model Sites for Games (2026) | Cinevva
+
+September 13, 2026 - The best free 3D model sites for games in 2026, from CC0 sources like Kenney, Quaternius, and Poly Haven to Sketchfab and the Google Poly successors, with licenses explained.
+
+GamineAI
+
+gamineai.com › home › blog › 20 best free game assets every developer should know about
+
+20 Best Free Game Assets Every Developer Should Know About
+
+March 14, 2026 - This list covers 20 go-to places for free game assets: sprites, 3D models, UI kits, sound effects, and music. Most are CC0 or permissive licenses so you can use them in personal and commercial projects. Use this as a bookmark list. Mix and match from different sources to keep your game from looking like every other asset-flip; a consistent art direction matters more than where the art came from. Kenney offers a huge library of 2D and 3D assets under CC0 (public domain).
+
+GamineAI
+
+gamineai.com › home › blog › top 15 free game development asset packs for 2026
+
+Top 15 Free Game Development Asset Packs for 2026
+
+March 14, 2026 - Great for: 2D projects where you want one coherent style without commissioning art yet. Poly Haven offers CC0 3D models, textures, and HDRIs.
+
+Spritesheetgenerator
+
+spritesheetgenerator.online › home › blog › where to find free game assets in 2026
+
+Where to Find Free Game Assets in 2026
+
+June 10, 2026 - ... The best free game asset sources in 2026: Kenney.nl for polished packs, OpenGameArt for variety, itch.io for curated indie art, CraftPix for styled characters, and game-icons.net for UI icons.
+
+Cinevva
+
+app.cinevva.com › home › free game assets: 3d models, textures & sounds
+
+Free Game Assets: 3D Models, Textures & Sounds | Cinevva
+
+Find free game assets: 3D models, PBR textures, sound effects, sprites and HDRIs. Browse CC0 GLB downloads and compare asset libraries in one search.
+
+itch.io
+
+itch.io › game-assets › assets-cc0
+
+Top game assets with assets under Creative Commons Zero v1.0 Universal - itch.io
+
+Find game assets with assets under Creative Commons Zero v1.0 Universal like Godot Skies, Universal Animation Library, Seamless Sky Backgrounds, Cloudy Skyboxes, Kenney Game Assets All-in-1 on itch.io, the indie game hosting marketplace
+
+Free Game Dev Assets
+
+tmhsdigital.github.io › Free-Game-Dev-Assets
+
+Free Game Dev Assets
+
+1 month ago - Site grant is "free for all uses" with no separate commercial carve-out and no attribution requirement on the pages loaded on 2026-08-24. Raw academic capture… ... CC0 humanoid clips for KayKit characters (also retargetable onto other humanoids). Split by Rig_Medium and Rig_Large. Mixamo alternative for stylized kits. 161 animations across general, movement, melee, ranged, sim, … ... MIT code to animate children’s-style human figure drawings (FAIR paper implementation). Useful creative/2D pipeline — not a drop-in 3D mocap pack.
+
+SoonLab
+
+soonlab.ai › blog › free-game-asset-websites
+
+Best Free Game Asset Websites for Indie Developers
+
+September 16, 2026 - Kenney is a favorite among indie developers because its assets are practical and easy to combine. The site includes 2D art, UI, icons, audio, fonts, 3D models, and complete packs that work well for prototypes, educational projects, game jams, and small commercial games.
+
+Godot Forum
+
+forum.godotengine.org › resources › assets
+
+Kenney's Assets (Free and Creative Commons CC0) - Assets - Godot Forum
+
+December 11, 2023 - For those who don’t know, Kenney has been making free game assets for years and at this point has thousands of them, which are all free to use even in commercial projects. He has 2D and 3D assets for various genres, as well as UI, fonts, and even some sound effects.
+
+Gameasset
+
+gameasset.net
+
+gameasset.net — Free CC0 game assets
+
+CC0 Every asset is public domain — use it anywhere, commercial or personal, with no attribution and no restrictions. Live Animations 10,783 motions Browse → Soon 3D Models 80,000+ meshes Coming soon Soon Textures Seamless PBR Coming soon Soon Materials Drop-in shaders Coming soon Soon Audio SFX & loops Coming soon Soon Scripts Systems & tools Coming soon
+
+Eagle
+
+en.eagle.cool › blog › post › free-game-assets
+
+47+ Best Websites to Download Free Game Assets: 2D, 3D, and more | Eagle Blog
+
+July 21, 2025 - Assets from ambientCG are available under the Creative Commons CC0 Public Domain License and may be used for commercial purposes, even if that means redistributing them as files.
+
+Cursogame
+
+cursogame.dev › home › blog › onde encontrar assets gratuitos para jogos (e usar sem dor de cabeça jurídica)
+
+Onde Encontrar Assets Gratuitos para Jogos (e Usar Sem Dor de Cabeça Jurídica) - CursoGame.dev - Blog de Desenvolvimento de Jogos
+
+June 26, 2026 - Leia a página de licença deles uma vez e pronto. Poly Haven (polyhaven.com) é provavelmente o melhor acervo CC0 da internet: HDRIs, texturas PBR e modelos 3D em qualidade de produção, tudo domínio público, sem cadastro.
+
+Hyper3D
+
+hyper3d.ai › blog › game development › free 3d game assets: top sites & ai tools (2026)
+
+Free 3D Game Assets: Top Sites & AI Tools (2026) | Hyper3D
+
+June 25, 2026 - Quaternius is known for providing a large collection of low-poly 3D models that are completely free to use under the CC0 license. This means you can use them for any project, personal or commercial, without needing to give credit.
+
+Next
+
+###### Resources
+
+Brave Search Premium Brave Search Help Transparency Report Report a security issue Status
+
+###### Products
+
+Brave Browser Brave Search Brave Wallet Brave Talk Brave Firewall + VPN Brave Playlist Brave News Brave Rewards Brave Search API Brave Ads
+
+###### Policies
+
+Privacy Policy Terms of Use

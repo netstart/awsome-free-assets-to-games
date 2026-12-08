@@ -1,0 +1,815 @@
+﻿🎮FreeGameSprites
+
+Gallery📰 News🧙Characters👾Enemies⚔️Weapons🧪Items🗺️Tilesets🌲Environment🖼️Backgrounds🎛️UI✨Effects🏠Buildings🪑Furniture
+
+🌐 English
+
+## Game asset packs
+
+### Free Anime Character Sprites: Full-Body Portraits
+
+40 assets · PNG · ZIP 7.45 MiB · CC0
+
+### Free Cyberpunk Pixel Art: Alley Tiles, Props and Sprites
+
+30 assets · PNG · ZIP 0.13 MiB · CC0
+
+### Free Dungeon Tileset and Props
+
+30 assets · PNG · ZIP 0.13 MiB · CC0
+
+### Free Forest Tileset: Terrain, Trees and Campsite Props
+
+30 assets · PNG · ZIP 0.14 MiB · CC0
+
+### Free Gothic Pixel Art: Cathedral Tiles, Props and Figures
+
+30 assets · PNG · ZIP 0.13 MiB · CC0
+
+### Free RPG Character Sprites: 40 Pixel Art Heroes
+
+40 assets · PNG · ZIP 2.45 MiB · CC0
+
+### Free Medieval Village Tileset and Buildings
+
+35 assets · PNG · ZIP 0.18 MiB · CC0
+
+# Legacy themes and demos
+
+Browse the existing theme collections and their scene demos. Their individual download pages remain available.
+
+## 🐟 Fishing Village Pack
+
+~40 assets · Coastal Fishing Village
+
+View pack →
+
+Wood PlanksBark CracksFractal FoliageOffset TilesVoronoi Stone
+
+## 🏪 Market Bazaar Pack
+
+~20 assets · Market & Bazaar
+
+View pack →
+
+Cloth FoldsWoven PatternMetal SpecularWood GrainCeramic
+
+## 👑 Castle Throne Room Pack
+
+~30 assets · Castle & Royalty
+
+View pack →
+
+Voronoi StoneMarbleWood GrainRoyal FabricGold Trim
+
+## 🏜️ Desert Oasis Pack
+
+~30 assets · Desert & Oasis
+
+View pack →
+
+Sand NoiseSandstonePalm BarkTent ClothCracked Earth
+
+## 🚀 Space Station Pack
+
+~30 assets · Sci-Fi Space Station
+
+View pack →
+
+Metal GratingNeon GlowScreen DisplayWire BundleHull Plate
+
+## 🏴‍☠️ Pirate Cove Pack
+
+~30 assets · Pirate & Caribbean
+
+View pack →
+
+Wood PlanksRope FiberVoronoi StoneSandSail Cloth
+
+## 👻 Haunted Graveyard Pack
+
+~30 assets · Horror & Gothic
+
+View pack →
+
+Rotten WoodMossy StoneGhost GlowIron RustDead Foliage
+
+## 🌾 Farm & Ranch Pack
+
+~35 assets · Farm & Country
+
+View pack →
+
+Wood GrainWheat TextureHay StrawSoil NoiseGrass
+
+## ❄️ Snow Mountain Pack
+
+~30 assets · Winter & Snow
+
+View pack →
+
+Snow SurfaceIce CrystalPine BarkFrozen WaterFrost Pattern
+
+## 🐠 Underwater Reef Pack
+
+~30 assets · Underwater & Ocean
+
+View pack →
+
+Coral GrowthSand RippleWater CausticBioluminescenceBarnacle
+
+## 💎 Crystal Mine Pack
+
+~30 assets · Mine & Underground
+
+View pack →
+
+Dark RockCrystal FacetOre VeinLava GlowMine Rail
+
+## ⛩️ Japanese Garden Pack
+
+~30 assets · Japanese & Zen
+
+View pack →
+
+Zen GravelBamboo StalkSakura PetalTatami WeaveShoji Paper
+
+## 🌋 Volcanic Island Pack
+
+~30 assets · Volcanic & Fire
+
+View pack →
+
+Lava FlowObsidian GlassAsh NoiseMagma GlowCharred Bark
+
+## 🍺 Medieval Tavern Pack
+
+~30 assets · Tavern & Inn Interior
+
+View pack →
+
+Wood PlanksStone FloorFabric WeaveFire GlowIron Pot
+
+## 🐸 Swamp Marsh Pack
+
+~30 assets · Swamp & Marsh
+
+View pack →
+
+Murky WaterMud NoiseDead WoodMoss GrowthPoison Glow
+
+## ☁️ Sky Kingdom Pack
+
+~30 assets · Sky & Cloud Kingdom
+
+View pack →
+
+Cloud PuffMarble PolishCrystal FacetRainbow GradientGold Trim
+
+## 🏛️ Egyptian Temple Pack
+
+~30 assets · Ancient Egyptian
+
+View pack →
+
+Sandstone BlockHieroglyph CarvingGold LeafLapis LazuliPapyrus
+
+## 🍄 Mushroom Forest Pack
+
+~30 assets · Mushroom & Fairy
+
+View pack →
+
+Mushroom CapSpore GlowMyceliumFairy DustEnchanted Moss
+
+## ⚔️ Viking Settlement Pack
+
+~30 assets · Viking & Norse
+
+View pack →
+
+Norse WoodFur TextureRunestone CarvingIron BandTurf Roof
+
+## ⚙️ Steampunk Workshop Pack
+
+~30 assets · Steampunk & Industrial
+
+View pack →
+
+Brass GearCopper PipeSteam CloudRiveted MetalLeather Strap
+
+## 📚 Enchanted Library Pack
+
+~30 assets · Magic Library & Study
+
+View pack →
+
+Dark Wood PolishParchmentMagic RuneEnchanted GlowCandle Light
+
+## 🍬 Candy World Pack
+
+~30 assets · Candy & Sweet Fantasy
+
+View pack →
+
+Candy StripeChocolate GrainWafer GridFrosting SwirlGummy Translucent
+
+## 🤠 Wild West Town Pack
+
+~30 assets · Wild West & Frontier
+
+View pack →
+
+Weathered PlankDesert SandSun-bleached WoodRust IronDry Leather
+
+## 👽 Alien Planet Pack
+
+~30 assets · Alien & Extraterrestrial
+
+View pack →
+
+Bio-LuminescenceCrystal FacetAlien MetalToxic BubbleSpore Glow
+
+## 🏯 Chinese Palace Pack
+
+~30 assets · Chinese Imperial Palace
+
+View pack →
+
+Red LacquerJade PolishGold TrimRoof TileMarble Inlay
+
+## ☢️ Toxic Wasteland Pack
+
+~30 assets · Post-Apocalyptic Wasteland
+
+View pack →
+
+Cracked EarthRust CorrosionToxic GlowRubble ConcreteIrradiated Soil
+
+## 🗿 Aztec Jungle Pack
+
+~30 assets · Aztec & Jungle Ruins
+
+View pack →
+
+Mossy StoneObsidian GlassJade InlayJungle CanopyGold Relief
+
+## 🧚 Fairy Meadow Pack
+
+~30 assets · Fairy & Whimsical Fantasy
+
+View pack →
+
+Petal ScatterSparkle MistRainbow ShimmerClover WeaveCrystal Facet
+
+## ⚒️ Dwarven Forge Pack
+
+~30 assets · Dwarven Underground Forge
+
+View pack →
+
+Carved StoneMolten MetalIron GrateRune GlowMagma Flow
+
+## 🏖️ Tropical Beach Pack
+
+~30 assets · Tropical Beach & Resort
+
+View pack →
+
+Golden SandTurquoise WaveBamboo WeaveCoral GrowthPalm Bark
+
+## 🎪 Circus Carnival Pack
+
+~30 assets · Circus & Carnival
+
+View pack →
+
+Striped CanvasSawdust FloorCarnival PaintBalloon RubberTent Pole
+
+## 🚂 Railroad Station Pack
+
+~30 assets · Railroad & Steam Train
+
+View pack →
+
+Iron RailBrick StationSteam CloudCoal CinderWood Platform
+
+## 🧙‍♀️ Witch's Hut Pack
+
+~30 assets · Witch & Dark Magic
+
+View pack →
+
+Dark WoodPotion GlowCobweb SilkMushroom CapPentagram Rune
+
+## 🤖 Robot Factory Pack
+
+~30 assets · Robot & Factory
+
+View pack →
+
+Diamond PlateCircuit BoardHazard StripeChrome MetalLED Glow
+
+## 🦁 African Savanna Pack
+
+~30 assets · African Savanna & Safari
+
+View pack →
+
+Dry GrassRed EarthAcacia BarkAnimal HideSunset Glow
+
+## ⚰️ Gothic Cemetery Pack
+
+~26 assets · Gothic Horror & Cemetery
+
+View pack →
+
+Weathered StoneIronDead WoodMarbleMoss
+
+## 🥷 Ninja Village Pack
+
+~23 assets · Feudal Japan & Stealth
+
+View pack →
+
+## 💎 Crystal Cave Pack
+
+~23 assets · Underground Crystal Cavern
+
+View pack →
+
+## 🏛️ Ancient Ruins Pack
+
+~23 assets · Lost Civilization Ruins
+
+View pack →
+
+## 🕳️ Sewer Pack
+
+~23 assets · Underground Sewer System
+
+View pack →
+
+## ⛓️ Prison Pack
+
+~23 assets · Medieval Dungeon Prison
+
+View pack →
+
+## ⚓ Harbor Pack
+
+~23 assets · Coastal Harbor & Docks
+
+View pack →
+
+## 🧊 Ice Cave Pack
+
+~23 assets · Frozen Ice Cavern
+
+View pack →
+
+## 🏝️ Floating Island Pack
+
+~23 assets · Sky Floating Islands
+
+View pack →
+
+## ⚙️ Clockwork Pack
+
+~23 assets · Mechanical Clockwork
+
+View pack →
+
+## 🌸 Enchanted Garden Pack
+
+~23 assets · Magical Botanical Garden
+
+View pack →
+
+## 🐲 Dragon's Lair Pack
+
+~23 assets · Dragon Cave & Hoard
+
+View pack →
+
+## 🧙 Wizard Tower Pack
+
+~23 assets · Arcane Wizard Tower
+
+View pack →
+
+## 🪸 Coral Reef Pack
+
+~23 assets · Tropical Coral Reef
+
+View pack →
+
+## 🦕 Prehistoric Pack
+
+~23 assets · Dinosaur & Caveman Era
+
+View pack →
+
+## 🏛️ Greek Temple Pack
+
+~23 assets · Ancient Greek Olympus
+
+View pack →
+
+## 🪔 Arabian Night Pack
+
+~23 assets · Arabian Nights & Desert Palace
+
+View pack →
+
+## 🌸 Cherry Blossom Pack
+
+~23 assets · Japanese Spring Festival
+
+View pack →
+
+## 🍂 Autumn Forest Pack
+
+~23 assets · Fall Foliage Forest
+
+View pack →
+
+## 👑 Royal Palace Pack
+
+~23 assets · Medieval Royal Palace
+
+View pack →
+
+## 🏚️ Slum District Pack
+
+~23 assets · Urban Slum & Back Alleys
+
+View pack →
+
+## 🎖️ Military Base Pack
+
+~23 assets · Modern Military Compound
+
+View pack →
+
+## 🧸 Toy Box Pack
+
+~23 assets · Children's Toy World
+
+View pack →
+
+## 🍰 Bakery & Kitchen Pack
+
+~23 assets · Fantasy Bakery Kitchen
+
+View pack →
+
+## 🌿 Greenhouse Pack
+
+~23 assets · Overgrown Greenhouse
+
+View pack →
+
+## 🔭 Observatory Pack
+
+~23 assets · Hilltop Observatory
+
+View pack →
+
+## 🚢 Shipwreck Pack
+
+~23 assets · Beached Shipwreck
+
+View pack →
+
+## 🗿 Jungle Temple Pack
+
+~23 assets · Lost Jungle Temple
+
+View pack →
+
+## 💀 Necropolis Pack
+
+~23 assets · Ancient City of the Dead
+
+View pack →
+
+## ✨ Enchanted Lake Pack
+
+~23 assets · Magical Moonlit Lake
+
+View pack →
+
+## 🏙️ Underground City Pack
+
+~23 assets · Subterranean Dwarf City
+
+View pack →
+
+## 🏚️ Haunted Mansion Pack
+
+~23 assets · Haunted Victorian Mansion
+
+View pack →
+
+## 🛸 Space Station Pack
+
+~23 assets · Orbital Space Station
+
+View pack →
+
+## ⚡ Norse Mythology Pack
+
+~23 assets · Asgard & Norse Legend
+
+View pack →
+
+## 🎋 Bamboo Grove Pack
+
+~23 assets · Tranquil Bamboo Forest
+
+View pack →
+
+## 🌻 Spring Meadow Pack
+
+~23 assets · Sunny Spring Meadow
+
+View pack →
+
+## 🌋 Volcano Interior Pack
+
+~23 assets · Inside Active Volcano
+
+View pack →
+
+## ❄️ Frozen Lake Pack
+
+~23 assets · Frozen Winter Lake
+
+View pack →
+
+## ⛪ Cathedral Pack
+
+~23 assets · Gothic Grand Cathedral
+
+View pack →
+
+## 🍄 Mushroom Kingdom Pack
+
+~23 assets · Giant Mushroom Wonderland
+
+View pack →
+
+## 🛒 Market Street Pack
+
+~23 assets · Bustling Market Street
+
+View pack →
+
+## 🌑 Dark Forest Pack
+
+~23 assets · Cursed Dark Forest
+
+View pack →
+
+## 🏜️ Desert Oasis Pack
+
+~23 assets · Hidden Desert Oasis
+
+View pack →
+
+## 🎈 Airship Pack
+
+~23 assets · Steampunk Airship
+
+View pack →
+
+## 🍇 Vineyard Pack
+
+~23 assets · Countryside Vineyard
+
+View pack →
+
+## 🐠 Aquarium Pack
+
+~23 assets · Grand Aquarium
+
+View pack →
+
+## 🚂 Train Station Pack
+
+~23 assets · Victorian Train Station
+
+View pack →
+
+## 🏖️ Beach Resort Pack
+
+~23 assets · Tropical Beach Resort
+
+View pack →
+
+## ⚗️ Alchemist Lab Pack
+
+~23 assets · Medieval Alchemist Laboratory
+
+View pack →
+
+## 🏟️ Colosseum Pack
+
+~23 assets · Roman Gladiator Arena
+
+View pack →
+
+## 🗼 Lighthouse Pack
+
+~23 assets · Coastal Lighthouse & Cliffs
+
+View pack →
+
+## 🏫 Chibi School Pack
+
+~23 assets · Cute Chibi School Life
+
+View pack →
+
+## 🕵️ Noir Detective Pack
+
+~23 assets · 1940s Film Noir Mystery
+
+View pack →
+
+## 🌃 Neon City Pack
+
+~16 assets · Neon-Lit Night City
+
+View pack →
+
+## 🎨 Watercolor Meadow Pack
+
+~16 assets · Watercolor Painted Meadow
+
+View pack →
+
+## 👾 8-Bit Dungeon Pack
+
+~16 assets · Classic 8-Bit NES Dungeon
+
+View pack →
+
+## 🟢 Game Boy Forest Pack
+
+~12 assets · Game Boy Green Monochrome
+
+View pack →
+
+## 🪟 Stained Glass Pack
+
+~23 assets · Medieval Stained Glass
+
+View pack →
+
+## 🪵 Woodcut Village Pack
+
+~23 assets · Medieval Woodcut Print
+
+View pack →
+
+## 🧱 Voxel Castle Pack
+
+~23 assets · Isometric Voxel Castle
+
+View pack →
+
+## ✂️ Paper Cutout Pack
+
+~16 assets · Paper Craft Cutout World
+
+View pack →
+
+## 🏛️ Roman Mosaic Pack
+
+~18 assets · Ancient Roman Mosaic
+
+View pack →
+
+## 📐 Blueprint Factory Pack
+
+~18 assets · Technical Blueprint Factory
+
+View pack →
+
+## 🧵 Embroidery Garden Pack
+
+~6 assets · Cross-Stitch Embroidery
+
+View pack →
+
+## 🎭 Shadow Puppet Pack
+
+~21 assets · Indonesian Shadow Puppet
+
+View pack →
+
+## 💥 Comic Superhero Pack
+
+~15 assets · Pop Art Comic Book
+
+View pack →
+
+## 🌊 Ukiyo-e Harbor Pack
+
+~19 assets · Japanese Ukiyo-e Woodblock
+
+View pack →
+
+## 🔺 Low-Poly Wilderness Pack
+
+~10 assets · Flat Low-Polygon Wilderness
+
+View pack →
+
+## 🌙 Pixel Noir Pack
+
+~18 assets · Dark Pixel Art Noir
+
+View pack →
+
+## 🍬 Candy Pop Pack
+
+~20 assets · Sweet Candy Pop Art
+
+View pack →
+
+## 🎭 Tribal Mask Pack
+
+~15 assets · African Tribal Art
+
+View pack →
+
+## 🔮 Tarot Mystic Pack
+
+~13 assets · Mystical Tarot Card Art
+
+View pack →
+
+## 🎨 Graffiti Urban Pack
+
+~21 assets · Street Graffiti Art
+
+View pack →
+
+## 🏺 Terracotta Desert Pack
+
+~20 assets · Ancient Terracotta Desert
+
+View pack →
+
+## 🫧 Glass Terrarium Pack
+
+~19 assets · Miniature Glass Terrarium
+
+View pack →
+
+## ⭐ Soviet Poster Pack
+
+~17 assets · Constructivist Propaganda Art
+
+View pack →
+
+## ☁️ Pastel Dreamland Pack
+
+~15 assets · Soft Pastel Dream World
+
+View pack →
+
+## ☢️ Rust Apocalypse Pack
+
+~12 assets · Rusty Post-Apocalyptic
+
+View pack →
+
+## 🦢 Origami Forest Pack
+
+~16 assets · Paper Origami Nature
+
+View pack →
+
+## 🌟 Bioluminescent Pack
+
+~9 assets · Deep Ocean Bioluminescence
+
+View pack →
+
+## 🖌️ Pixel Impressionist Pack
+
+~18 assets · Impressionist Painting Style
+
+View pack →
+
+🎮FreeGameSprites
+
+GalleryStyles📰 NewsAboutPrivacy Policy
+
+All assets are CC0 — free for any use.
+
+Friends:FreeSVGLab

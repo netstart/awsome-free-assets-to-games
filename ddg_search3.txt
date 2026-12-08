@@ -1,0 +1,209 @@
+﻿All Regions
+
+Argentina
+
+Australia
+
+Austria
+
+Belgium (fr)
+
+Belgium (nl)
+
+Brazil
+
+Bulgaria
+
+Canada (en)
+
+Canada (fr)
+
+Catalonia
+
+Chile
+
+China
+
+Colombia
+
+Croatia
+
+Czech Republic
+
+Denmark
+
+Estonia
+
+Finland
+
+France
+
+Germany
+
+Greece
+
+Hong Kong
+
+Hungary
+
+Iceland
+
+India (en)
+
+Indonesia (en)
+
+Ireland
+
+Israel (en)
+
+Italy
+
+Japan
+
+Korea
+
+Latvia
+
+Lithuania
+
+Malaysia (en)
+
+Mexico
+
+Netherlands
+
+New Zealand
+
+Norway
+
+Pakistan (en)
+
+Peru
+
+Philippines (en)
+
+Poland
+
+Portugal
+
+Romania
+
+Russia
+
+Saudi Arabia
+
+Singapore
+
+Slovakia
+
+Slovenia
+
+South Africa
+
+Spain (ca)
+
+Spain (es)
+
+Sweden
+
+Switzerland (de)
+
+Switzerland (fr)
+
+Taiwan
+
+Thailand (en)
+
+Turkey
+
+US (English)
+
+US (Spanish)
+
+Ukraine
+
+United Kingdom
+
+Vietnam (en)
+
+Any Time
+
+Past Day
+
+Past Week
+
+Past Month
+
+Past Year
+
+##
+Free HTML5 Game Assets 2026: The Honest Source List
+
+pixelgamecraft.com/blog/free-html5-game-assets/
+
+Where to get free HTML5 game assets in 2026 — sprites, sound effects, music — with honest license notes. CC0 vs CC-BY vs CC-BY-NC matters, and here's what each means for a commercial game.
+
+##
+The 15 Best Free HD Game Asset Sites in 2026 - AssetHoard
+
+assethoard.com/blog/where-to-find-free-game-assets-2026
+
+Hand-picked HD game asset sites for 2026. 2D sprites, 3D models, PBR textures, audio. Mostly CC0, no sign-up, free for commercial use.
+
+##
+Where to Find Free Game Assets in 2026 (20+ Sources)
+
+app.cinevva.com/guides/game-assets-guide
+
+20+ sources for free game assets in 2026 - 3D models, textures, audio, sprites, animations, and shaders, with licenses explained and what each site is best for.
+
+##
+Free Game Assets: 15 Best Libraries in 2026 - egmatic.com
+
+egmatic.com/blog/free-game-asset-libraries
+
+The game-assets section of itch.io listed 53,641 free packs in late August 2026, which makes it the largest single shelf on this list. The filters do the real work: category (sprites, tilesets, characters, fonts, icons, UI, music, sound effects), resolution (16x16, 32x32), style (pixel art, 1-bit, low-poly, voxel), and license, including a ...
+
+##
+Top 20 Free SFX and Music Libraries for Game Developers (2026 Edition)
+
+www.gamineai.com/blog/top-20-free-sfx-music-libraries-game-developers-2026-edition
+
+Free SFX and music for games in 2026 - 20 libraries, license tips, and where to get hits, UI, ambience, and loops without surprise takedowns.
+
+##
+Free game assets - Aaron Friesen
+
+frie.dev/blog/2026/07/12/free-game-assets.html
+
+Published 12 Jul 2026 Table of Contents Multiple Asset Types 2D Assets Icons Tilesets Character Portraits 3D Models and Textures Godot VFX/Shaders Audio Music Instruments and Samples Dungeon Synth Sound Effects Fonts
+
+##
+Best Free Game Asset Websites for Indie Developers
+
+www.soonlab.ai/blog/free-game-asset-websites/
+
+Find the best free game asset websites for indie developers, including sprites, music, sound effects, UI, backgrounds, textures, and 3D assets, plus licensing tips.
+
+##
+Free CC0 game assets - curated catalogue - AssetHoard
+
+assethoard.com/free-game-assets
+
+Find free CC0 game assets that fit your project: sprites, tilesets, 3D models, UI, audio and PBR textures, filterable and licence-checked, with direct links.
+
+##
+Top 15 Free Game Development Asset Packs for 2026
+
+www.gamineai.com/blog/top-15-free-game-development-asset-packs-2026
+
+A curated list of 15 free game development asset packs for 2026 so you can prototype and ship without blowing the art budget.
+
+##
+Free Sound Effects and Music for Games (2026) | Cinevva
+
+app.cinevva.com/guides/free-sound-effects-music
+
+Where to find free sound effects and music for games in 2026, from CC0 sources like Kenney and Freesound to Incompetech and Pixabay, with licenses and attribution explained.
+
+Feedback

@@ -1,0 +1,1300 @@
+﻿Skip to catalog
+
+Free Game Dev Assets
+
+Catalog
+Stacks
+Starters
+Guides
+GitHub
+Sponsor
+
+# 417 free assets and tools.
+Every licence read at the source.
+
+2D, 3D, audio, fonts, shaders and tools, with commercial use and
+attribution spelled out per entry.
+
+Browse catalog
+Jump to safe starters
+
+415 of 415 licences re-read in the last 180 days. Every check, oldest first. New in the last 30 days: 100. BitNuker Fantasy Environments Sampler, BitNuker Workshop Sampler, PulseLite UI SFX (free sample), Advanced Locomotion System Community, City Sample and 95 more.
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+## Starter stacks
+
+One pick per need for a kind of game, and what the whole set owes.
+
+- Make a 2D pixel platformerA side-scrolling pixel-art platformer you intend to sell.
+
+- Make a 2D top-down pixel gameA top-down pixel-art adventure or RPG with menus, controller prompts and a terminal-style font, to sell.
+
+- Make a 3D low-poly arena game in GodotA 3D low-poly arena game with rigged, animated characters and impact sounds, built in Godot 4, to sell.
+
+- Make a 3D third-person game in Unreal Engine 5A third-person action-adventure with dialogue, quests and save games, built in Unreal Engine 5, to sell.
+
+- Make a first-person destruction gameA first-person game about breaking things, with debris materials, industrial props and ambience, to sell.
+
+- Make a mobile puzzle gameA casual match-3 or board-style puzzle game for phones, to sell.
+
+## Safe starting points
+
+High-signal CC0 / clearly permissive sources for early production.
+
+Need
+Source
+Licence
+
+Modular low-poly 3D / UI
+Kenney
+CC0 &middot commercial OK
+
+Rigged low-poly characters
+Quaternius
+CC0 &middot commercial OK
+
+Atlas-optimized kits
+KayKit (Kay Lousberg)
+CC0 &middot commercial OK
+
+Seamless PBR materials
+ambientCG
+CC0 &middot commercial OK
+
+HDRIs / calibrated env
+Poly Haven
+CC0 &middot commercial OK
+
+Second CC0 HDRI publisher
+Open HDRI
+CC0 &middot commercial OK
+
+Extra PBR + SBSAR
+TextureCan
+CC0 &middot commercial OK
+
+UI icons (brand-free)
+Lucide Icons
+ISC &middot commercial OK
+
+Hand-drawn 2D vectors
+Glitch (CC0 asset release)
+CC0 &middot commercial OK
+
+Input prompts (Deck / Switch 2 / Quest)
+Kenney Input Prompts
+CC0 &middot commercial OK
+
+Pro SFX dumps
+Sonniss #GameAudioGDC Bundle
+custom &middot commercial OK
+
+Attribution music
+Incompetech (Kevin MacLeod)
+CC-BY-4.0 &middot commercial OK
+
+Pixel / terminal font
+Departure Mono
+SIL OFL &middot commercial OK
+
+Localization fonts
+Noto Sans (incl. CJK)
+SIL OFL &middot commercial OK
+
+No-attribution music stingers
+Kenney Music Jingles
+CC0 &middot commercial OK
+
+No-attribution music loops
+Abstraction Music Loop Bundle
+CC0 &middot commercial OK
+
+Generate your own retro SFX
+jsfxr
+Unlicense &middot commercial OK
+
+Extra CC0 PBR (photoscans)
+cgbookcase
+CC0 &middot commercial OK
+
+CC0 16-bit platformer kit
+SunnyLand (ansimuz)
+CC0 &middot commercial OK
+
+## Catalog
+
+417 sources &middot 374 active &middot 380 commercial-ok &middot 16 per-file &middot 2 deprecated
+
+What the labels mean
+
+activeLicence spot-checked at the source; the entry carries dated evidence.
+
+needs-reviewUseful, but a real question is open. Verify before you ship.
+
+deprecatedKept for history only. Hidden unless you turn it on.
+
+commercial OKThe source grants commercial use.
+
+per-file reviewAn aggregator. Some files qualify, some do not. Check each one.
+
+commercial ?The source does not say plainly. Treat as unresolved.
+
+verified dateWhen someone last read the licence at the source. Older than a year is worth re-checking yourself.
+
+camera viewOnly 2D and UI entries record one; 3D sources are left out when a view is chosen.
+
+Fuller guidance is in the guides.
+
+Search catalog
+
+/
+
+Filters
+
+All 4153D 77Environment 202D 60Characters 30Audio 33Animation 18Video 13Shaders & VFX 18Fonts 25Tools 121
+
+Active
+
+Needs review
+
+Deprecated
+
+Commercial OK
+
+No attribution
+
+Camera view
+
+Any (2D only when set)
+Top-down, straight down
+3/4 top-down, walls visible
+Side-scroller
+Flat UI
+
+Licence
+
+Any
+
+Engine
+
+Any
+
+Format
+
+Any
+
+Sort
+
+Name, best match first
+Licence, least owed first
+Recently verified
+Recently added
+
+415 of 417 entries shown
+
+Camera view keeps only the 2D and UI entries that record one
+(top-down, 3/4, side-scroller or flat UI). 3D and character sources
+carry no view and are left out while one is chosen.
+
+Commercial OK also keeps per-file review sources: aggregators where
+some files allow commercial use and some do not. Check the licence
+of each file you take.
+
+### Your shortlist (0)
+
+Kept in this browser only. The CREDITS file lists what these entries owe: credit lines, notices to keep, files to check one by one, and open questions.
+
+Download CREDITS.md
+Download CREDITS.txt
+Clear shortlist
+
+This browser is not saving site data, so the shortlist lasts only until you leave the page.
+
+### 3D, 77 entries
+
+#### 3dmodelscc0 City Environment Pack
+
+active &middot commercial OK &middot CC0
+
+Eleven city props (ATM, dumpster, bench, street light, traffic cone, and similar). Listing body is CC0. Original 3DModelsCC0 site is described as shut down. This entry is this pack only.
+
+3dGLB
+verified 2026-10-23 (1d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+#### 3dmodelscc0 Guns and Explosives Pack
+
+active &middot commercial OK &middot CC0
+
+Nineteen firearms and explosives (AK-47, M4A1, grenades, mines, and similar). Listing body is CC0. This entry is this pack only. Distinct from 3dmodelscc0-melee-weapons.
+
+3dGLB
+verified 2026-10-23 (1d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+#### 3dmodelscc0 Melee Weapons Pack
+
+active &middot commercial OK &middot CC0
+
+One CC0 melee-weapons zip from the 3dmodelscc0 itch account. Original 3DModelsCC0 site is described on the listing as shut down. This entry is this pack only. City and guns have sibling cards. Do not inherit CC0 onto …
+
+3dglTFGLB
+verified 2026-10-23 (1d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+#### 3DTexel
+
+active &middot commercial OK &middot CC0
+
+Handmade CC0 library of about 1,650 assets: roughly 1,080 seamless PBR materials in 4K (some up to 8K), about 240 of them stylized or hand-painted, plus 49 HDRIs (up to 16K), 286 decals, 130 IES light profiles, 61 3D …
+
+3dTIFFTGAEXR
+verified 2026-09-29 (25d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+3DTextures.me3D · CC0
+
+#### 3DTextures.me
+
+active &middot commercial OK &middot CC0
+
+Seamless PBR materials aimed at Blender, Unreal, Unity, and Godot. The F.A.Q. / Textures License page applies CC0 and states the textures no longer belong to the author, including commercial use, with no credit requir…
+
+3dPNGSBSAR
+verified 2026-08-24 (61d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+#### ambientCG
+
+active &middot commercial OK &middot CC0
+
+1500+ seamless CC0 PBR materials. Standard first stop for environment texturing.
+
+3dPNGEXRSBSAR
+verified 2026-08-24 (61d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+Show all 77 in 3D
+
+### Environment, 20 entries
+
+Actueel Hoogtebestand Nederland (AHN)Environment · unknown
+
+#### Actueel Hoogtebestand Nederland (AHN)
+
+needs-review &middot commercial ? &middot unknown
+
+Dutch national height map built from airborne lidar, with raster grids (0.5 m and 5 m) and point clouds, downloadable per map sheet through PDOK. Excellent for flat polder and urban terrain. Marked needs-review: the A…
+
+environmentGeoTIFFLAZ
+verified 2026-10-04 (20d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+City SampleEnvironment · custom
+
+#### City Sample
+
+needs-review &middot commercial OK &middot custom
+
+Epic's free sample project showing how the city from The Matrix Awakens: An Unreal Engine 5 Experience was built: a full city with buildings, drivable vehicles and MetaHuman-based crowds, demonstrating World Partition…
+
+environmentUnreal
+verified 2026-10-13 (11d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+Copernicus DEM GLO-30Environment · custom
+
+#### Copernicus DEM GLO-30
+
+active &middot commercial OK &middot custom
+
+Radar DSM ~30 m (TanDEM-X / WorldDEM lineage) via CDSE. Full, Free & Open licence for WorldDEM-30: free reproduction, distribution, public communication, and adaptation worldwide. Prefer over FABDEM (NC — high-risk).
+
+environmentGeoTIFFCOGDTED
+verified 2026-08-25 (60d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+Electric Dreams EnvEnvironment · custom
+
+#### Electric Dreams Env
+
+active &middot commercial OK &middot custom UE only
+
+Epic's free sample project from the Electric Dreams demo shown at GDC 2023 alongside Unreal Engine 5.2. It is a jungle environment built from a handful of Quixel Megascans assets and populated with the Procedural Cont…
+
+environmentUnreal
+verified 2026-10-13 (11d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+ESA WorldCoverEnvironment · CC-BY-4.0
+
+#### ESA WorldCover
+
+active &middot commercial OK &middot CC-BY-4.0
+
+10 m global land-cover maps (2020/2021) + annual Sentinel composites. Good for biome masks, foliage density, and procedural biome painting — not a heightmap.
+
+environmentGeoTIFF
+verified 2026-08-24 (61d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+ETOPO 2022 (NOAA)Environment · CC0
+
+#### ETOPO 2022 (NOAA)
+
+active &middot commercial OK &middot CC0
+
+NOAA global relief model integrating topo + bathy (15″ / 30″ / 60″; ice-surface and bedrock). Handy single grid for planet views and tsunami-style water sims. Not for navigation.
+
+environmentGeoTIFFnetCDF
+verified 2026-08-24 (61d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+Show all 20 in Environment
+
+### 2D, 60 entries
+
+#### 0x72 16×16 Dungeon Tileset
+
+active &middot commercial OK &middot CC0
+
+Classic CC0 16×16 dungeon tiles (Robert / 0x72). Explicit commercial + modify + redistribute OK; credit appreciated, not required. Author also points to Dungeon Tileset II as a newer sibling.
+
+2dPNG16x163/4 view
+verified 2026-07-19 (97d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+#### 0x72 Dungeon Tileset II
+
+active &middot commercial OK &middot CC0
+
+Robert / 0x72’s newer 16×16 dungeon set (recolored vs vol. I). Characters, walls, props — CC0 commercial + modify OK.
+
+2dPNG16x163/4 view
+verified 2026-08-15 (70d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+#### Bit Bonanza
+
+active &middot commercial OK &middot CC0
+
+VEXED’s CC0 10×10 1-bit fantasy items and entities (food, weapons, critters). Micro-grid pack — do not mix with 16×16 tilesets without scaling.
+
+2dPNG10x10flat UI
+verified 2026-08-15 (70d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+BitNuker Fantasy Environments Sampler2D · custom
+
+#### BitNuker Fantasy Environments Sampler
+
+needs-review &middot commercial OK &middot custom
+
+Free 19-file pixel art environment sampler for fantasy games: four seamless ground tiles (fairy meadow, glowshroom floor, rune stone, lava crust), a seamless magic water tile, three runestone path pieces, an enchanted…
+
+2dPNG
+verified 2026-10-23 (1d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+BitNuker Workshop Sampler2D · custom
+
+#### BitNuker Workshop Sampler
+
+active &middot commercial OK &middot custom
+
+Free 12-sprite pixel art sampler for cozy workshop and crafting games: cabinet table saw, sliding compound mitre saw, benchtop band saw and drill press, stationary belt sander, double-wheel bench grinder, cordless cir…
+
+2dPNG3/4 view
+verified 2026-10-22 (2d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+#### Bootstrap Icons
+
+active &middot commercial OK &middot MIT
+
+2000+ MIT SVG/web-font icons — denser fill/outline set than Lucide/Heroicons for menus, settings, and HUD chrome.
+
+2dSVGWOFFWOFF2flat UI
+verified 2026-08-24 (61d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+Show all 60 in 2D
+
+### Characters, 30 entries
+
+#### Barnabe Wild Low-poly Rigged Character
+
+active &middot commercial OK &middot CC0
+
+Single CC0 low-poly humanoid with IK helpers and an editable texture — quick PS1-style player/NPC stand-in.
+
+charactersBlendFBX
+verified 2026-08-24 (61d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+#### Blender Studio Critter
+
+active &middot commercial OK &middot CC-BY-4.0
+
+Creature rig from Blender Studio (Singularity). Closes the non-Quaternius creature-rig gap. Same CC-BY-4.0 grant as Rain. Login required to download. Requires Blender 5.0+.
+
+charactersBlend
+verified 2026-08-29 (56d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+#### Blender Studio Critter Evolved
+
+active &middot commercial OK &middot CC-BY-4.0
+
+Evolved Critter rig from Blender Studio (Singularity). Used for the final shot of that open movie. Same CC-BY-4.0 grant as Critter. Login required to download. Requires Blender 5.0+.
+
+charactersBlend
+verified 2026-08-29 (56d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+Blender Studio Human Base MeshesCharacters · CC0
+
+#### Blender Studio Human Base Meshes
+
+active &middot commercial OK &middot CC0
+
+Production topology humanoid scaffolds from Blender Studio. The verified card on the demo-files listing is Human Base Meshes v1.4.1 (Asset Bundles section, 49 MB, CC0). That listing mixes CC0 and CC-BY cards on one pa…
+
+charactersBlendglTFFBX
+verified 2026-08-24 (61d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+#### Blender Studio One
+
+active &middot commercial OK &middot CC-BY-4.0
+
+Stylized humanoid rig from Blender Studio (Singularity). Umbrella / friend-shaped lad. Same CC-BY-4.0 grant as Rain. Login required to download. Requires Blender 5.0+.
+
+charactersBlend
+verified 2026-08-29 (56d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+#### Blender Studio Rain
+
+active &middot commercial OK &middot CC-BY-4.0
+
+Production humanoid character rig from Blender Studio (Rain v3 on the live card). Non-Quaternius CC-BY-4.0 humanoid. Free download on the character page (64.4 MB on 2026-08-29). Publisher Demeter Dzadik / Blender Studio.
+
+charactersBlend
+verified 2026-08-29 (56d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+Show all 30 in Characters
+
+### Audio, 33 entries
+
+#### 5 Chiptunes (Action), SubspaceAudio
+
+active &middot commercial OK &middot CC0
+
+Five looping chiptune tracks by Juhani Junkala (SubspaceAudio), CC0: Title Screen, Level 1, Level 2, Level 3 and Ending. A complete small soundtrack for a retro platformer or shooter, and the catalog's first chiptune …
+
+audioWAV
+verified 2026-09-23 (31d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+#### Abstraction Music Loop Bundle
+
+active &middot commercial OK &middot CC0
+
+200+ loops from Tallbeard / Abstraction. itch LICENSE field is CC-0 (public domain). Author text names shipping a game you sell, including ads, microtransactions, or direct sales. Credit is optional as "Abstraction". …
+
+audioMP3OGG
+verified 2026-08-29 (56d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+#### Adventure Kid Reverb IRs (AKRT)
+
+active &middot commercial OK &middot CC-BY-4.0
+
+Spring and space convolution IRs from Adventure Kid Research and Technology. This page is CC-BY-4.0. Credit if you redistribute the IRs. Not featured: games are not named, and the author says the grant is this page only.
+
+audioWAV
+verified 2026-08-29 (56d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+#### BigSoundBank
+
+active &middot commercial OK &middot CC0
+
+3,500+ field/foley SFX library (La Sonothèque). Files marked Free and Royalty Free are offered under a CC0 1.0 / public-domain dedication — commercial OK, no permission needed. Credit/donation appreciated, not required.
+
+audioWAVMP3
+verified 2026-08-24 (61d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+#### BudgetPixel Sound Effects
+
+active &middot commercial OK &middot CC-BY-4.0
+
+A library of about 2,600 AI-generated sound effects (UI clicks, impacts, whooshes, ambiences and foley) from BudgetPixel, an AI image, video and audio generation platform. Every sound downloads as WAV or MP3 without a…
+
+audioWAVMP3
+verified 2026-10-04 (20d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+ccMixterAudio · varies
+
+#### ccMixter
+
+needs-review &middot per-file review &middot varies
+
+Remix community and CC music archive (stems, a cappellas, finished tracks). There is no site-wide commercial grant. The attribution page splits CC BY ("used free commercially") and CC BY-NC (personal use only) and lis…
+
+audioMP3WAV
+verified 2026-10-04 (20d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+#### Congusbongus Footsteps on Surfaces
+
+active &middot commercial OK &middot CC-BY-3.0
+
+Footsteps with many variations per surface: boots on concrete, grass (or dirt and leaves), gravel, metal, polished floor, water and wood, plus a dog, bones and a mech step. CC BY 3.0, and each surface is derived from …
+
+audioOGG
+verified 2026-09-24 (30d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+Convology XT (Free Factory)Audio · custom
+
+#### Convology XT (Free Factory)
+
+needs-review &middot commercial ? &middot custom
+
+Free convolution reverb plugin + 74 factory vintage IR samples (Impulse Record). No time limit / iLok. Product page sells the full 2,965-file library separately — clear plugin free tier, no public EULA stating whether…
+
+audioVSTAUAAX
+verified 2026-10-04 (20d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+Show all 33 in Audio
+
+### Animation, 18 entries
+
+ACCAD Open Motion ProjectAnimation · CC-BY-3.0
+
+#### ACCAD Open Motion Project
+
+active &middot commercial OK &middot CC-BY-3.0
+
+Ohio State ACCAD free mocap samples (walk/run/gestures/dance/breakdance, etc.) in BVH/C3D/FBX. Strong locomotion source when CMU isn’t enough — expect cleanup/retarget before engine use.
+
+animationBVHC3DFBX
+verified 2026-08-24 (61d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+Blender Studio Ellie Pose LibraryAnimation · CC-BY
+
+#### Blender Studio Ellie Pose Library
+
+active &middot commercial OK &middot CC-BY
+
+Humanoid pose library from Blender Studio. The verified card on the demo-files listing is Ellie Pose Library v2.0.0 (Asset Bundles section, 24 MB, CC-BY). That listing mixes CC0 and CC-BY cards on one page; this entry…
+
+animationBlend
+verified 2026-08-24 (61d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+CMU Graphics Lab Motion Capture DatabaseAnimation · custom
+
+#### CMU Graphics Lab Motion Capture Database
+
+active &middot commercial OK &middot custom
+
+Free human motion clips from Carnegie Mellon Graphics Lab. Site grant is "free for all uses" with no separate commercial carve-out and no attribution requirement on the pages loaded on 2026-08-24. Raw academic capture…
+
+animationBVH
+verified 2026-10-23 (1d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+Game Animation Sample (GASP)Animation · custom
+
+#### Game Animation Sample (GASP)
+
+needs-review &middot commercial OK &middot custom
+
+Epic's free Unreal Engine sample project for a third-person animation system built on Motion Matching. It ships a capsule-driven locomotion set (walk, run, jump, fall), a simple traversal system (ledges, vaulting) and…
+
+animationUnreal
+verified 2026-10-13 (11d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+#### KayKit Character Animations
+
+active &middot commercial OK &middot CC0
+
+CC0 humanoid clips for KayKit characters (also retargetable onto other humanoids). Split by Rig_Medium and Rig_Large. Mixamo alternative for stylized kits. 161 animations across general, movement, melee, ranged, sim, …
+
+animationFBXglTF
+verified 2026-08-24 (61d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+Meta Animated DrawingsAnimation · MIT
+
+#### Meta Animated Drawings
+
+active &middot commercial OK &middot MIT archived
+
+MIT code to animate children’s-style human figure drawings (FAIR paper implementation). Useful creative/2D pipeline — not a drop-in 3D mocap pack. Repo archived Sep 2025 (read-only); still usable as-is.
+
+animationPython
+verified 2026-07-19 (97d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+Show all 18 in Animation
+
+### Video, 13 entries
+
+Big Buck BunnyVideo · CC-BY-3.0
+
+#### Big Buck Bunny
+
+active &middot commercial OK &middot CC-BY-3.0
+
+The Blender Foundation's Peach open movie, a ten-minute 3D animated short. The whole project, film and data, is under Creative Commons Attribution 3.0, so clips can be reused commercially with credit. Useful as ready-…
+
+videoMP4
+verified 2026-10-04 (20d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+ClipstillVideo · custom
+
+#### Clipstill
+
+needs-review &middot commercial ? &middot custom
+
+Free looping cinemagraphs, made by Clipstill as derivative works of CC0 source video, which suit menu and title-screen backgrounds. Free downloads come under Clipstill's Standard License with a required credit. Games …
+
+videoMP4GIF
+verified 2026-10-04 (20d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+CoverrVideo · custom
+
+#### Coverr
+
+active &middot commercial OK &middot custom
+
+Free stock video, plus some music. The Coverr licence is an irrevocable, worldwide copyright licence to use and modify clips for free, commercially, with no credit. It also bans using clips to train AI, not only scrap…
+
+videoMP4
+verified 2026-09-23 (31d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+#### Dareful
+
+active &middot commercial OK &middot CC-BY-4.0
+
+Free 4K and HD stock footage, mostly nature, landscape and aerial shots, all by one photographer (Joel Holland, founder of VideoBlocks). Everything on the site is under Creative Commons Attribution 4.0, so it is comme…
+
+videoMP4
+verified 2026-09-26 (28d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+DestockdVideo · varies
+
+#### Destockd
+
+needs-review &middot per-file review &middot varies
+
+CLIP-indexed shot search over FedFlix films on the Internet Archive. About 41,000 MP4 clips, no account, no watermark. Each shot links to the source film on archive.org and, when available, its NARA catalog record. Bu…
+
+videoMP4
+verified 2026-10-04 (20d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+Mixkit Stock VideoVideo · custom
+
+#### Mixkit Stock Video
+
+needs-review &middot commercial OK &middot custom
+
+Envato's free stock video, under the Mixkit Stock Video Free License. Commercial use, distribution and modification are allowed with no credit. Stays needs-review for one reason: the licence lists where clips may be u…
+
+videoMP4
+verified 2026-10-04 (20d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+NASA Image and Video LibraryVideo · custom
+
+#### NASA Image and Video Library
+
+needs-review &middot commercial ? &middot custom
+
+Searchable NASA stills, video, and audio (launch audio, mission clips, press kits). This is not a CC0 SFX pack. US government NASA media is generally not copyrighted in the United States, with three traps that keep th…
+
+videoJPGMP4WAV
+verified 2026-10-04 (20d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+Pexels VideosVideo · custom
+
+#### Pexels Videos
+
+active &middot commercial OK &middot custom
+
+Large free stock video library from Pexels, a Canva brand. The Pexels License lets you use and modify clips for free with no credit, and names apps among its use cases. Good for menu backgrounds, in-world TV screens, …
+
+videoMP4
+verified 2026-09-23 (31d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+Show all 13 in Video
+
+### Shaders & VFX, 18 entries
+
+#### 3DTexel decals (human CC0)
+
+active &middot commercial OK &middot CC0
+
+Handcrafted 4K decals (graffiti, cracks, impacts). This entry is the human CC0 library only. The same site sells premium assets and runs AI generators under a different license. Not featured.
+
+shaders-vfxPNG
+verified 2026-08-29 (56d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+Boujie Water ShaderShaders & VFX · MIT
+
+#### Boujie Water Shader
+
+active &middot commercial OK &middot MIT
+
+Godot 4.x ocean / Gerstner-style water addon (Chrisknyfe/boujie_water_shader). MIT — fine for commercial closed-source games; keep the copyright notice with redistributed copies.
+
+shaders-vfxgdshadergodot-addon
+verified 2026-07-19 (97d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+Effekseer sample effectsShaders & VFX · CC0
+
+#### Effekseer sample effects
+
+active &middot commercial OK &middot CC0
+
+User-contributed particle effects for the Effekseer tool. Sample page says they are free to use in games or movies and that these listed effects are CC-0. The Effekseer tool is MIT. That is a different grant.
+
+shaders-vfxefk
+verified 2026-08-29 (56d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+GDQuest Godot ShadersShaders & VFX · MIT
+
+#### GDQuest Godot Shaders
+
+active &middot commercial OK &middot MIT
+
+Large MIT library of 2D/3D Godot shaders with demos (from GDQuest Shader Secrets / demos repo). Shader/code = MIT (commercial OK). Bundled art textures/models = CC-BY-NC-SA 4.0 — do not ship those art files in commerc…
+
+shaders-vfxgdshaderGodot
+verified 2026-07-19 (97d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+Godot Demo ProjectsShaders & VFX · MIT
+
+#### Godot Demo Projects
+
+active &middot commercial OK &middot MIT
+
+Official Godot Engine demonstration/template projects (2D/3D, particles, compute, GUI, etc.). MIT — mine for particle setups, shader patterns, and FX scenes; strip what you don’t need.
+
+shaders-vfxgdshaderGodot
+verified 2026-07-19 (97d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+Godot PSX Style DemoShaders & VFX · MIT
+
+#### Godot PSX Style Demo
+
+active &middot commercial OK &middot MIT inactive
+
+MIT Godot 4 shader set recreating PS1 quirks: vertex snap, affine mapping, color depth + dither, chrome, billboards, and draw-distance fog. Ship the shaders/ folder; keep the MIT notice.
+
+shaders-vfxgdshaderGodot
+verified 2026-07-27 (89d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+Show all 18 in Shaders & VFX
+
+### Fonts, 25 entries
+
+AmiriFonts · SIL OFL
+
+#### Amiri
+
+active &middot commercial OK &middot SIL OFL
+
+Khaled Hosny / Alif Type Naskh book face. Arabic (and related) coverage that is not "use Noto for everything." SIL OFL 1.1. Embed in games OK.
+
+fontsTTFOTF
+verified 2026-08-29 (56d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+Ark Pixel FontFonts · SIL OFL
+
+#### Ark Pixel Font
+
+active &middot commercial OK &middot SIL OFL
+
+TakWolf pan-CJK gothic pixel face (10 / 12 / 16px, monospaced and proportional, language-specific glyphs). Second pixel CJK option besides DotGothic16. SIL OFL 1.1 on the font; MIT is build tools only.
+
+fontsOTFTTF
+verified 2026-08-29 (56d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+Atkinson HyperlegibleFonts · SIL OFL
+
+#### Atkinson Hyperlegible
+
+active &middot commercial OK &middot SIL OFL
+
+Braille Institute’s low-vision–first UI sans — maximized letter distinction (B/8, O/0, I/l/1). Strong default for menus, subtitles, and a11y-first builds. Family also includes Next + Mono variants.
+
+fontsOTFTTF
+verified 2026-08-24 (61d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+Departure MonoFonts · SIL OFL
+
+#### Departure Mono
+
+active &middot commercial OK &middot SIL OFL
+
+Helena Zhang’s monospaced pixel face under SIL OFL 1.1. Strong fit for terminals, low-res HUDs, and retro UI. Site/code is MIT; the font is OFL — use the font license when shipping.
+
+fontsOTFTTF
+verified 2026-08-24 (61d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+DotGothic16Fonts · SIL OFL
+
+#### DotGothic16
+
+active &middot commercial OK &middot SIL OFL
+
+Fontworks’ 16px-grid gothic pixel face — JP-capable HUD/title type that Press Start / Silkscreen don’t cover. SIL OFL 1.1; embed in games OK.
+
+fontsTTF
+verified 2026-08-15 (70d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+FontshareFonts · varies
+
+#### Fontshare
+
+active &middot commercial OK &middot varies
+
+Indian Type Foundry's free-font site. Quality display and UI faces (Satoshi, General Sans, and others) plus a set of SIL OFL families also available elsewhere. This is not an OFL aggregator. The public API on 2026-10-…
+
+fontsOTFTTFWOFF
+verified 2026-10-04 (20d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+FontsourceFonts · varies
+
+#### Fontsource
+
+active &middot per-file review &middot varies
+
+NPM packaging of self-hostable open-source fonts (2000+ families). Closes the "Google Fonts CSS API in a shipped game / offline build" problem: version-locked files, no runtime Google request. The bundler is MIT. The …
+
+fontsTTFWOFFWOFF2
+verified 2026-08-24 (61d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+GGBotNet Fonts CC0 (All-in-1)Fonts · CC0
+
+#### GGBotNet Fonts CC0 (All-in-1)
+
+active &middot commercial OK &middot CC0
+
+Forty-five GGBotNet faces in one zip under CC0 1.0. Distinct from the same account's SIL OFL collection. Do not inherit ggbotnet-psx-cars onto fonts, and do not inherit this zip onto OFL faces.
+
+fontsTTFOTFWOFF
+verified 2026-08-29 (56d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+Show all 25 in Fonts
+
+### Tools, 121 entries
+
+AccuRig (Reallusion)Tools · custom
+
+#### AccuRig (Reallusion)
+
+active &middot commercial OK &middot custom
+
+Free stand-alone auto-rigger for bipeds (and some creature proportions). Export FBX/USD for Unity, Unreal, Blender, etc. Best when the mesh is 100% your own.
+
+toolsFBXUSD
+verified 2026-10-04 (20d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+Advanced Locomotion System CommunityTools · MIT
+
+#### Advanced Locomotion System Community
+
+active &middot commercial OK &middot MIT
+
+Community C++ port of Advanced Locomotion System V4 for Unreal Engine: a third-person character locomotion framework with stances, gaits, rotation modes, mantling, ragdoll and footstep handling, rebuilt as a replicate…
+
+toolsunreal-pluginC++
+verified 2026-10-13 (11d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+AudacityTools · GPL-3.0
+
+#### Audacity
+
+active &middot commercial OK &middot GPL-3.0
+
+Muse Group's audio editor (3.7.8 on 2026-08-24). GitHub LICENSE.txt: the app is GPLv3; many files are GPLv2-or-later; docs are CC-BY 3.0. FAQ: it "will always remain free". Windows/macOS installers push MuseHub; "Down…
+
+toolsWAVFLACOGG
+verified 2026-08-24 (61d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+Basis UniversalTools · Apache-2.0
+
+#### Basis Universal
+
+active &middot commercial OK &middot Apache-2.0
+
+Apache 2.0 GPU texture transcoder / supercompression (often paired with KTX2). Standard for shipping compressed textures across devices.
+
+toolsbasisktx2
+verified 2026-08-24 (61d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+BeehaveTools · MIT
+
+#### Beehave
+
+active &middot commercial OK &middot MIT
+
+Behavior tree addon for Godot 4 that gives enemy and NPC logic a visible structure instead of a growing pile of state booleans. Trees are built as node hierarchies in the scene tree, so composites, decorators, and lea…
+
+toolsgodot-addon
+verified 2026-08-24 (61d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+BeepBoxTools · MIT
+
+#### BeepBox
+
+active &middot commercial OK &middot MIT
+
+Browser-based chiptune sequencer. A song is stored in the page URL, so sharing a link shares the song. An offline version is offered for download, and the source is MIT.
+
+toolsWAVMP3MIDI
+verified 2026-09-26 (28d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+BfxrTools · MIT
+
+#### Bfxr
+
+active &middot commercial OK &middot MIT
+
+increpare's browser sfxr descendant (current app is Bfxr2 in JavaScript). More parameters than jsfxr, plus a port of obiwannabe's footstep generator. Use it when ChipTone's CC0 output grant is what you wanted and jsfx…
+
+toolsWAV
+verified 2026-08-24 (61d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+BlenderTools · GPL-2.0-or-later
+
+#### Blender
+
+active &middot commercial OK &middot GPL-2.0-or-later
+
+Free 3D DCC (model, UV, rig, animate, simulate). Listed here because GTA-format add-ons such as Sollumz require Blender 4.0+, and the catalog had no blender.org tool entry. Software is GNU GPL. Artwork you make in it …
+
+toolsBlendglTFFBX
+verified 2026-08-25 (60d ago)
+
+Open source
+Entry and evidence
+Add to shortlist
+
+Show all 121 in Tools
+
+No entries match these filters.
+Clear all filters
+to see the whole catalog.
+
+## Guides
+
+Read before shipping a commercial build.
+
+- Licensesdocs/licenses.md
+
+- Use the data (JSON, CSV, feeds)docs/data.md
+
+- For publishersdocs/for-publishers.md
+
+- Provenancedocs/provenance.md
+
+- High riskdocs/high-risk.md
+
+- AI assetsdocs/ai-assets.md
+
+- Games vs video licensingdocs/game-vs-video-licensing.md
+
+- Unreal Engine licensingdocs/unreal.md
+
+- Fonts and embeddingdocs/fonts.md
+
+- Geodata attributiondocs/geodata.md
+
+- Godot budget stackdocs/godot-budget-stack.md
+
+- FiveM / GTA-formatdocs/fivem.md
+
+Catalog metadata is CC0. Linked assets keep their own licences. This is
+the catalog's reading of each licence, not legal advice: re-check the
+live source before shipping.
+
+Preview images belong to their publishers and are shown under each entry's licence.
+
+Contribute on GitHub
+·
+add entries from catalog/TEMPLATE.md
+·
+Licence freshness
+·
+data.json
+·
+CSV
+·
+feed
+·
+Use the data
+
+Sponsor
+
+Built 2026-10-24 from 417 catalog entries.
+
+↑ Search

@@ -1,0 +1,801 @@
+﻿---
+description: Where to find free game assets? In this article, we found the 47 best free game assets to download for your game development, including 2d, 3d, art and more!
+title: "47+ Best Websites to Download Free Game Assets: 2D, 3D, and more | Eagle Blog"
+image: https://r2-web.eagle.cool/blog/post/free-game-assets/en/cover.webp
+---
+
+Building a game is like creating a masterpiece, there are so many free game assets websites but little guidance, and most of the time we are little on budget, how to find the best free game assets and  [inspirations](https://en.eagle.cool/blog/post/best-websites-designers-love-for-finding-design-inspirations) for your project?
+
+Whether is high quality 2D,  [3D model](https://en.eagle.cool/blog/post/best-websites-to-download-free-3d-model-with-high-quality), texture or pixel art, Eagle we have all organize it all for you, the following game assets are mostly free to use for your project, make sure you understand all their term of license and give correct attribution to the author!
+
+---
+
+## **[Eagle App](https://en.eagle.cool/) - **Organize & Browse your Game Assets
+
+Image from Eagle App user JeFawk's Spaghettorium, Game Developers 
+
+Before you dive in looking for more free game assets, check out Eagle App! Eagle App is an App for designers who works with any kinds of digital materials, it lets you create a media and asset library, then organize and browse it easily using filters, categories and even with colors! 
+
+It supports over 81+ formats including textures, materials, 3d objects,  [photos](https://en.eagle.cool/blog/post/photo-management-software),  [fonts](https://en.eagle.cool/blog/post/font-management-software), RAW files and more! Eagle has many great UI especially helpful for  [concept artist](https://en.eagle.cool/blog/post/how-to-organize-concept-art-reference), game designers and developers to store and grab assets, and bring them into your game design software with a quick click and drag. It also serves designers as a  [bank for inspiration](https://en.eagle.cool/blog/post/best-websites-designers-love-for-finding-design-inspirations) in and out of game assets. 
+
+- **Website:**   https://en.eagle.cool/
+
+---
+
+ 
+
+## Best Free Game Asset Website
+
+### 1. [DOTOWN](https://dotown.maeda-design-room.net/)
+
+![](https://r2-web.eagle.cool/blog/post/free-game-assets/en/5ce5ed1b-5613-4d7f-9147-356fc7cb11ae.webp)
+
+Image from DOTOWN
+
+Want to create some Nintendo-style pixel art in your game design? DOTOWN is a pixel art resources website created by Nintendo former designer Takashi Maeda and has uploaded over 700 different pixel images, including images of different themes such as festivities, people, animals and buildings. All the images are open for commercial use.
+
+It also provides usage instructions clearly and examples on the sites in case you are not sure how to use them, although it is all in Japanese google translate can help you with that!
+
+**[Usage instructions](https://dotown.maeda-design-room.net/term-of-use/):**
+
+- All the images are open for commercial use, It can be used in various media such as commercial websites, advertisements, games, and icons.
+- Redistribution into any form of media is prohibited and the development of goods mainly using DOTOWN materials is prohibited.
+- No attribution is required but would be appreciated.
+
+---
+
+### 2. [Kenney](https://kenney.nl/assets)
+
+![](https://r2-web.eagle.cool/blog/post/free-game-assets/en/8f13dd36-c549-4045-b7cb-08515c7ea882.webp)
+
+Image from Kenny
+
+Kenny is a game development company based in Netherlands, it creates free to use game art, games and game development software. It offers users thousands upon thousands of game assets resources, includes 2d, 3d, audio, and UI which are completely free to use in any project by anyone!
+
+**Usage instructions:**
+
+- All game assets on this website are public domain CC0 licensed, which can be used for commercial with no attribution. Please refer to the game asset page for full details.
+
+---
+
+### 3. [OpenGameArt](https://opengameart.org/)
+
+![](https://r2-web.eagle.cool/blog/post/free-game-assets/en/f1203703-c85a-4b1d-a255-237b29bd72c2.webp)
+
+Image from OpenGameArt
+
+OpenGameArt is a well-known game assets website, it provides a solid variety of high quality, freely licensed art, so that free/open source game developers can use it in their games. You can easily find various types of game assets such as 2D Art, 3D Art,  [Concept Art](https://en.eagle.cool/blog/post/how-to-organize-concept-art-reference), Texture, Music, Sound Effect, Documents.
+
+**Usage instructions:**
+
+Usage rights may vary depends on different game assets, you can use the filter on the side to check the license and usage rights on each assets page.
+
+---
+
+### 4. [CraftPix](https://craftpix.net/freebies/)
+
+![](https://r2-web.eagle.cool/blog/post/free-game-assets/en/439ea556-cbf3-4407-9789-93f136d19e2e.webp)
+
+Image from CraftPix
+
+Craftpix is a game asset online store, which provides graphics for creating video games. If you are creating your own games, you can find variety of high quality 2D game assets Free and Premium such as GUI (graphical user interface), Tilesets (sets of textures and sprites for game levels), Character Sprites (characters in different variations, i.e. running, jumping, etc.), and Game Backgrounds suited to every fancy.
+
+All the graphics you can integrate into such popular game engines as Construct 2, Unity, GameSalad, Unreal Engine, etc.
+
+**Usage instructions:**
+
+- It can be used in personal and commercial projects, no attribution or link back to this site is required, however any credit will be highly appreciated.
+- You are allow to sell and distribute games with the assets you download from CraftPix.
+- You can modify the resources according to your requirements and include them into works such as game projects, elements for websites, applications, printed materials and others.
+- Resell game assets is prohibited.
+
+---
+
+### 5. [itch.io](https://itch.io/game-assets/free)
+
+![](https://r2-web.eagle.cool/blog/post/free-game-assets/en/7fe1dd45-bdbc-4ebb-8649-9342f3fee211.webp)
+
+Image from itch.io
+
+itch.io is made to give game developers a marketplace where they get to control how their content anyone can quickly upload their game and then customize the game’s page. You can find games to play with here, you can also find many free game assets regarding different genre and styles, if you want you can even sell your own game design here!
+
+**Usage instructions: **Usage rights may vary depends on different models and designers. Therefore, before you download the files double-check the license and usage rights on each product page.
+
+---
+
+### 6. [Unity Assets Store](https://assetstore.unity.com/?q=free&orderBy=1)
+
+![](https://r2-web.eagle.cool/blog/post/free-game-assets/en/6c2f1425-a1fc-478c-b7e2-a053537dddec.webp)
+
+Image from Unity Asset Store
+
+Unity Asset Store is a game assets store marketplace provided by the well-known game engine Unity. Almost all the materials and resources you need when developing a game can be found here, such as 2D and 3D model, characters, background scenes, SDKs, templates, tools, music effects, VFX, even tutorials and more. They also offers some free game assets for you to speed up the development process! All materials look stylish and are easy to manipulate, which is great if you aren’t going to update to a powerful  [gaming laptop](https://fixthephoto.com/best-gaming-laptop-under-2000.html) in the near future.
+
+**Usage instructions:** Usage rights may vary depends on different assets and designers. Therefore, before you download the files double-check the license and usage rights on each product page.
+
+---
+
+### 7. [Reddit Free Game Asset Forum](https://www.reddit.com/r/gameassets/)
+
+![](https://r2-web.eagle.cool/blog/post/free-game-assets/en/fcdcaf97-0b02-40d8-b525-60d0f7120c19.webp)
+
+Image from Reddit
+
+If you have not heard of Reddit then you must be living under a rock, it is one of the biggest forum for english speaker especially Americans to discuss about different topics. It provides the most authentic and interesting conversations you can ever find, not to mention free game assets!
+
+You can find game assets like sounds, sprites, music, 3D,  [icons](https://www.hubspot.com/brand-kit-generator/icon-maker), voxel, AI generated, textures and more, dive in the community and find out about it yourself!
+
+**Usage instructions:** Usage rights may vary depends on different assets and designers. Therefore, before you download the files double-check the license and usage rights on each product page.
+
+---
+
+### 8. [Gamefresco](http://www.gamefresco.com/)
+
+![](https://r2-web.eagle.cool/blog/post/free-game-assets/en/0aca9e83-74d9-4c0f-a42d-f2e1722d9771.webp)
+
+Image from Gamefresco
+
+Gamefresco is an artist generated game asset sharing platform that offers a fresh new way to discover, collect and share game assets from game artists everywhere. Create your own collection of game assets from various artists to envision your game before it is built. Speed up your game development time and get game assets quickly to prototype your games. Gamefresco is an exciting way to bring your game worlds to life.
+
+For artists, Gamefresco is the perfect platform for game artist to showcase their work, build a game profile to showcase your game worlds and get more exposure to your profile.
+
+**Usage instructions:** Gamefresco license allows users to use any game asset download from Gamefresco to be used for commercial and non-commercial purposes. No permission or attribution needed.
+
+---
+
+### 9. [Game Art 2D](https://www.gameart2d.com/)
+
+![](https://r2-web.eagle.cool/blog/post/free-game-assets/en/d0e36aa7-5c54-4c47-b839-ad5f4ec97335.webp)
+
+Image from GameArt2D
+
+GameArt2D.com is a one stop 2D game assets store to buy various royalty free 2D game art assets. It contains more than 100 game assets, from platformer, tileset, side scrolling, character sprite sheets, game GUI packs, space shooter assets, game backgrounds, and many more. You can also find collection of free 2D game assets here.
+
+**Usage instructions:** Usage rights may vary depends on different assets and designers. Therefore, before you download the files double-check the license and usage rights on each product page.
+
+---
+
+### 10. [GameDev Market](https://www.gamedevmarket.net/search-results/?term=free&src=nav?ally=8tGxYwUz)
+
+![](https://r2-web.eagle.cool/blog/post/free-game-assets/en/bb2dbefe-0c75-4231-ac4c-6e4bdca7755f.webp)
+
+Image from GameDev
+
+Do you feel like it’s difficult to keep up with the different licenses to the point where you weren’t sure if you could even release our games or not?
+
+GameDev Market is a marketplace for high quality, affordable game assets handcrafted by talented creators around the world and made by game developers based in the UK to solve the problem with really simple licensing, regardless of experience, budget or engine choice. Find out more in their free game assets section to make the best use of it!
+
+**Usage instructions:** Usage rights may vary depends on different assets and designers. Therefore, before you download the files double-check the license and usage rights on each product page.
+
+---
+
+### 11. [Glitch the Game](https://www.glitchthegame.com/public-domain-game-art/)
+
+![](https://r2-web.eagle.cool/blog/post/free-game-assets/en/f179944d-fdbe-4eaa-a786-a96c70146b9c.webp)
+
+Image from Glitch the Game
+
+The collaborative, web-based, massively multiplayer game Glitch began its initial private testing in 2009, opened to the public in 2010, and was shut down in 2012. It was played by more than 150,000 people and was widely hailed for its original and highly creative visual style.
+
+The entire library of over 10,000+ individual art assets & animations art assets, along with client code and (very sparse!) documentation from the game, has been made freely available, dedicated to the public domain. All of it can be downloaded and used by anyone, for any purpose. (But: use it for good.)
+
+Glitch is Dead, Long Live Glitch!
+
+**Usage instructions:**
+
+- All files are provided by Tiny Speck under the Creative Commons CC0 1.0 Universal License.
+- There is no obligation to link or credit the works, but if you do, please link to glitchthegame.com
+
+---
+
+#### [Eagle App](https://en.eagle.cool/) - Preview all your 3D Assets
+
+Image from Rolando Barry ([using Eagle as my 3D design library](https://en.eagle.cool/blog/post/how-to-organize-media-library))
+
+---
+
+ 
+
+### 12. [Unreal Engine Marketplace](https://www.unrealengine.com/marketplace/en-US/free)
+
+![](https://r2-web.eagle.cool/blog/post/free-game-assets/en/34643aef-a45e-432c-b7d6-a0eb457a6451.webp)
+
+Image from Unreal Engine Marketplace
+
+Unreal Engine is a 3D computer graphics game engine developed by Epic Games, it provides a marketplace for game developers to explore game assets, if you are using unreal engine for your game then this place will be a jackpot!
+
+With it’s filter you can find the suitable versions and platform for your game, it even have a dedicated free area for you to explore.
+
+**Usage instructions:** Usage rights may vary depends on different assets and designers. Therefore, before you download the files double-check the license and usage rights on each product page.
+
+---
+
+### 13. [Quaternius](https://quaternius.com/index.html)
+
+![](https://r2-web.eagle.cool/blog/post/free-game-assets/en/33c467de-7598-49bb-b24d-aed0bd3e85c3.webp)
+
+Image from Quaternius
+
+Quaternius is made by talented 3D Artist at Robi Studios located in Córdoba, Argentina.
+
+It contains more than 500+ assets like characters, nature, animated, FPS, buildings, medieval, space and vehicles some of them you are able to download in FBX, OBJ, glTF and Blend formats!
+
+**Usage instructions:** Usage rights may vary depends on different assets and designers. Therefore, before you download the files double-check the license and usage rights on each product page.
+
+---
+
+### 14. [Super Game Assets](https://www.supergameasset.com/free-game-assets)
+
+![](https://r2-web.eagle.cool/blog/post/free-game-assets/en/23ecdc19-0699-4563-b98b-6cbd183198b3.webp)
+
+Image from Super Game Assets
+
+Super Game Asset Store provides time saving game resources for game developers small and big, browse a selection of free asset, including game icons, game sprites, isometric buildings, game portraits, and game maps.
+
+Their team have developed the assets that applies to isometric games, 2D platform games, room based social games, mobile games and many more! Come visit these game assets loved by other developer to jump start your game idea faster and smarter!
+
+**Usage instructions:** Usage rights may vary depends on different assets and designers. Therefore, before you download the files double-check the license and usage rights on each product page.
+
+---
+
+### 15. [Textures](https://www.textures.com/library)
+
+![](https://r2-web.eagle.cool/blog/post/free-game-assets/en/64afd598-ca6e-4c13-a766-bf7b2be42094.webp)
+
+Image from Textures
+
+Textures.com is a website that offers digital pictures of all sorts of materials. Their library currently has 140,857 images, and continues to grow every week, including pictures of fabrics, wood, metal, bricks, plastic, and many more.
+
+These images are called textures and can be used for graphic design, visual effects, in computer games and any other situation where you need a nice pattern or background image. You can download up to 15 images for free every day.
+
+**Usage instructions:**
+
+- FREE 15 credits per day, you can download small and medium sized images.
+- Usage rights may vary depends on different assets and designers. Therefore, before you download the files double-check the license and usage rights on each product page.
+- You are allowed to use photos for many kinds of projects and even sell them in combination with 3D models. However, you are not allowed to resell or give away our photos as 'textures', texture packs, materials, clipart or any other product that competes with their website.
+
+---
+
+### 16. [Unlucky Studio](https://unluckystudio.com/)
+
+![](https://r2-web.eagle.cool/blog/post/free-game-assets/en/6406f7c3-2402-4243-aeb6-43ed281da788.webp)
+
+Image from unlucky studio
+
+Unlucky Studio is create by Sujit Kumar Yadav, author of Game Maker for Beginners and a game developer from India.
+
+He shares free game art and assets, game development, learn game art on his website, all of them are from his own unique experiences with step by step guidance.
+
+**Usage instructions:** Usage rights may vary depends on different assets. Therefore, before you download the files double-check the license and usage rights on each product page.
+
+---
+
+### 17. [Game Art Partners](https://gameartpartners.com/royalty-free-gui/)
+
+![](https://r2-web.eagle.cool/blog/post/free-game-assets/en/e2c058aa-0f6f-471d-bf9f-9eeae06e4edb.webp)
+
+Image from Game Art Partners
+
+Game Art Partners is also a market place for selling your game design assets, you can earn up to 70%-95% the original after deducting platform fee, it also provides free game art such as characters, GUI, platform levels, weapons, vehicles, FX, pixel art and audios.
+
+**Usage instructions:**
+
+- Free game assets can be copy and redistribute the material in any medium or format, you can remix, transform, and build upon the material for any purpose, even commercially.
+- You may not sell the free game assets by itself, but you may use the art in an app that you publish either commercial or free.
+- However, attribution may vary depends on different free game assets and designers. Therefore, before you download the files double-check the attribution requirements on each assets page.
+
+---
+
+### 18. [RenderMan](https://renderman.pixar.com/community_resources)
+
+![](https://r2-web.eagle.cool/blog/post/free-game-assets/en/bf3d7c9e-3aa0-407f-a836-6958e29ab38c.webp)
+
+Image from RenderMan
+
+Want to create your game art like Pixar? RenderMan is proprietary photorealistic 3D rendering software produced by Pixar Animation Studios. Pixar uses RenderMan to render their in-house 3D animated movie productions.
+
+In the resources page of RenderMan it provides many free assets with original documents for you to use in your design it has texture, materials, scene and more!
+
+If you are interested knowing more how their design works, on their page they offers tutorials, forums and even challenges, the who knows many be your art can appear in one of the Pixar movie one day?
+
+**Usage instructions:** Usage rights may vary depends on different assets. Therefore, before you download the files double-check the license and usage rights on each product page.
+
+---
+
+### 19. [Game-icons.net](https://game-icons.net/)
+
+![](https://r2-web.eagle.cool/blog/post/free-game-assets/en/a7d592a5-29a2-40d5-8a3b-cab03ccb45b7.webp)
+
+Image from Gameicons
+
+Game-icons.net is an online repository providing heaps of cool game related graphics. It is made by delapouite and other helpful contributors.
+
+All the game icons here are free to use in your projects. It updates regularly, all the images are downloadable in a vector format, so you can easily tweak colors, rotation, adjust effects like blur, bevels or shadows and add badges.
+
+Best of all is that you can download all of them with one click in a zip file, can’t be thankful enough!!
+
+**Usage instructions:** You can use them freely as long as give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.
+
+---
+
+### 20. [GameMaker](https://marketplace.yoyogames.com/search/results?query=free)
+
+![](https://r2-web.eagle.cool/blog/post/free-game-assets/en/0c7b9c7b-575d-411d-80c7-7674a96247c9.webp)
+
+Image from GameMaker
+
+GameMaker is a series of cross-platform game engines created by Mark Overmars in 1999 and developed by YoYo Games. They specialises in creating 2D games, on their page you can find beginner tutorial series to learn everything about how to make games.
+
+In their GameMaker market place you can find ready to use assets for your game, paid game assets are also available.
+
+**Usage instructions:** Usage rights may vary depends on different assets. Therefore, before you download the files double-check the license and usage rights on each product page.
+
+---
+
+### 21. [Share cg](https://sharecg.com/b/7/materials/)
+
+![](https://r2-web.eagle.cool/blog/post/free-game-assets/en/55487d41-21c8-4fe3-9684-508f2076e6fb.webp)
+
+Image from Sharecg
+
+ShareCG is a social community of CG Artists, Animators and 3D Modelers displaying and sharing their work, with their filter on the website you can fine many ready to use free materials in all sorts of categories and even formats.
+
+**Usage instructions:** Usage rights may vary depends on different assets. Therefore, before you download the files double-check the license and usage rights on each product page.
+
+---
+
+#### EAGLE APP- 3D  [Inspiration Organizer](https://en.eagle.cool/blog/post/collect-inspiration-tool)
+
+Having trouble previewing your video bookmark? Try  [Eagle](https://en.eagle.cool/) to preview all your video bookmark and over 81+ files formats that your original PC folder couldn't! All in once place to [organize your game development work & inspirations](https://en.eagle.cool/blog/post/organize-game-design-idea)!
+
+ 
+
+ 
+
+---
+
+### 22. [Free Game Assets](https://freegameassets.blogspot.com/)
+
+![](https://r2-web.eagle.cool/blog/post/free-game-assets/en/9a183dc0-ccb6-44fc-85ac-77ff572a6d42.webp)
+
+Image from Free Game Assets
+
+Just like the name of this page, it is a place provides free game assets by Krasi Wasilev. He is a freelance Artist, Graphic Designer and Illustrator lived in Vilnius, Lithuania.
+
+You can find over 100 game assets such as animations, buildings, characters, interfaces, items, projectiles, tiles, vehicles and weapons, you are allow to use freely as long as you give credit.
+
+**Usage instructions:**
+
+- You can use any of my Art for your products for almost any purpose commercial, educational and personal.
+- You can use them freely as long as you give appropriate credit.
+
+---
+
+### 23. [Openclipart](https://openclipart.org/)
+
+![](https://r2-web.eagle.cool/blog/post/free-game-assets/en/c83d49d2-4721-40d5-9342-20b1ee644870.webp)
+
+Image from openclipart
+
+Founded in 2004, Open Clipart is an online media collection of more than 160,000 vectorial graphics, entirely in the public domain. It is said to be the largest community of artists making the best free original clipart for you to use for absolutely any reason, don’t miss it!
+
+**Usage instructions:** You may use the clipart in any form as you wanted for commercially, for education, for church, for school, for your job, or even to manufacture products globally, no credit needed to be given.
+
+---
+
+### 24. [Backyard Ninja Design](http://www.dumbmanex.com/bynd_freestuff.html)
+
+![](https://r2-web.eagle.cool/blog/post/free-game-assets/en/6f5f731a-478b-46ce-ab86-2efbd79092a4.webp)
+
+Image from dumbmanex
+
+This is a page made by Brent Anderson a Freelance artist/animator for gamedev and indiedev. It offers many free game assets goodies that are related to any ByND games, any of the art assets(sprites sheets, animations, tiles sets) displayed here are free to be used commercially!
+
+**Usage instructions:** You can use them freely even for commercially as long as give appropriate credit.
+
+---
+
+### 25. [ambientCG](https://ambientcg.com/)
+
+![](https://r2-web.eagle.cool/blog/post/free-game-assets/en/4dd855a4-5d3d-4228-a5de-cc94cb966af8.webp)
+
+Image from ambientCG
+
+ambientCG is developed and filled with content by Lennart Demes. Is has over 1700+ public domain PBR materials for everyone, new assets are added regularly usually every week.
+
+Assets from ambientCG are available under the Creative Commons CC0 Public Domain License and may be used for commercial purposes, even if that means redistributing them as files.
+
+**Usage instructions:** You can use freely no sign-up, no attribution required.
+
+---
+
+### 26. [Free PBR](https://freepbr.com/)
+
+![](https://r2-web.eagle.cool/blog/post/free-game-assets/en/dab6056b-6c9c-488e-a609-3edafcbdcf26.webp)
+
+Image from Free PBR
+
+FreePBR.com is a site dedicated to the video game development and 3D community who are looking for quality texture maps using a PBR workflow. Free PBR where you can download 100% free PBR materials and texture files. It can be used in Unreal Engine, Unity, Blender and many other 3D, Game Design, and CAD solutions.
+
+It also provides free PBR tutorials in case you are don’t know how to start with it!
+
+**Usage instructions:**
+
+- You can use freely attribution appreciated.
+- Forbid to redistribute these PBR file sets on other sites, file sharing sites, email, and so on.
+
+---
+
+### 27. **[ShareTextures](https://www.sharetextures.com/assets)**
+
+![](https://r2-web.eagle.cool/blog/post/free-game-assets/en/f73d3be0-a36c-4e3b-83aa-91cb18b5e64b.webp)
+
+Image from ShareTextures
+
+ShareTexture is a website create by Architect Ozgen Karagol Arslan and M. Tolga Arslan, they have been creating and sharing PBR textures since 2018. They work on archviz projects and started to share their personal archives, and people loved it!
+
+It has more than 1000+ high-quality 3D models and textures to date and growing, you don't need to register or pay, just select an asset and click the download button then enjoy up to 4K resolution assets! How awesome!
+
+**Usage instructions:** You can download and use it for any purpose, including commercial projects too! no sign up, no attribution required.
+
+---
+
+### 28. [cgbookcase](https://www.cgbookcase.com/)
+
+![](https://r2-web.eagle.cool/blog/post/free-game-assets/en/f9729f62-f24e-48a1-b407-fd6cd6cf08e8.webp)
+
+Image from cgbookcase
+
+This is another website that provides completely free PBR textures for you to use in your game or 3d projects. It has over 500+ PBR textures, the PBR textures come with all the map types to create photorealistic materials, 100% free, no restrictions.
+
+**Usage instructions:** You can download and use it for any purpose, including commercial projects too! no sign up, no attribution required.
+
+---
+
+### 29. [Toptal](https://www.toptal.com/designers/subtlepatterns/)
+
+![](https://r2-web.eagle.cool/blog/post/free-game-assets/en/d87c4bd8-c65f-4381-980d-221f2b2cecaf.webp)
+
+Image from Toptal
+
+Toptal is a place to hire top freelance software developers and designers in the world. We are quite surprise they have these subtle patterns for designers to download and use freely. Supposing they are not for game assets at first but as it is all free, if you are looking for these styles, feel free to grab it!
+
+**Usage instructions:** You can use them freely even for commercially as long as give appropriate credit.
+
+---
+
+### 30. [Turbosquid](https://www.turbosquid.com/Search/3D-Models/free)
+
+![](https://r2-web.eagle.cool/blog/post/free-game-assets/en/4e92b130-1116-4164-912c-c2d382fd029f.webp)
+
+Image from Turbosquid
+
+TurboSquid models are used by game developers, news agencies, architects, visual effects studios, advertisers, and creative professionals around the world. It offers free 3D models files in all major formats - max, fbx, obj, c4d, maya.
+
+**Usage instructions:** TurboSquid 3D Models are royalty-free unless otherwise noted.
+
+---
+
+### 31. [Poly Haven](https://polyhaven.com/)
+
+![](https://r2-web.eagle.cool/blog/post/free-game-assets/en/5b5a4034-3067-44a4-ae65-9e80e193a4a3.webp)
+
+Image from Poly Haven
+
+Poly Haven is a small company based in South Africa, working with artists around the world.
+
+Our goal is to create a constantly growing community-funded resource of open content, for complete freedom and usability by professionals and hobbyists alike.
+
+**Usage instructions:** You can download and use it for any purpose, including commercial projects too! no sign up, no attribution required.
+
+---
+
+#### Eagle App the 3D Assets Organizer
+
+Batch download inspiration files on your favorite website? No problem! 
+
+Batch filter inspiration files with size? No problem!
+
+Eagle is your super 3D assets organizer you need to help you speed up your creation! Try  [Eagle](https://en.eagle.cool/)!
+
+ 
+
+ 
+
+---
+
+### 32. [Interface In Game](https://interfaceingame.com/)
+
+![](https://r2-web.eagle.cool/blog/post/free-game-assets/en/77a19c7d-d674-4a82-bd0c-66b5b579aa63.webp)
+
+Image from Interface In Game
+
+Interface In Game is a free project developed by a dedicated team of passionate volunteers gamers. You can find over 350+ games screenshots, elements and clips. It also have some interesting game designer interview on their articles, where you get to explore a collection of video games interfaces background stories and find inspiration for your own designs at the same time!
+
+**Usage instructions:** For personal reference only.
+
+---
+
+### 33. [Eagle Community](https://community-en.eagle.cool/)
+
+![](https://r2-web.eagle.cool/blog/post/free-game-assets/en/1dc8ad3c-7692-4b85-9494-b254a4968afd.webp)
+
+Image from Eagle Community
+
+Eagle Community is a resources sharing platform made by Eagle App, a design  [productivity tool](https://en.eagle.cool/blog/post/productivity-tool-for-designer) loved by designers to manage your assets and reference files.
+
+You can explore, share and learn ideas from Eagle Community, it not only provides exclusive design resources but also design tool database ranging from UI, graphic, illustration, game and interior design. They license for each assets stated clearly on the page with useful introduction of how each the assets are build or can be used of.
+
+**Usage instructions:** Usage rights may vary depends on different assets. Therefore, before you download the files double-check the license and usage rights on each product page.
+
+---
+
+### 34. [Game UI database](https://www.gameuidatabase.com/)
+
+![](https://r2-web.eagle.cool/blog/post/free-game-assets/en/73d4989d-2d21-494f-8ee4-7db7549474b7.webp)
+
+Image from Game UI database
+
+Ever wonder how other games looks like? or how others design a specific area in their games?
+
+Game UI database is created as a free resource for UI/UX Designers in the games industry. It is built to aid in the discovery of new inspiration, and to provide a fast and efficient way of searching for reference materials till date it have over 1000 games with 42292 screenshots available to aspire your game design!
+
+**Usage instructions:** Usage rights may vary depends on different assets. Therefore, before you download the files double-check the license and usage rights on each product page.
+
+---
+
+### 35. [Booth](https://booth.pm/en)
+
+![](https://r2-web.eagle.cool/blog/post/free-game-assets/en/4a3d9e42-b1bd-4e55-b401-b12d760580be.webp)
+
+Image from Booth
+
+Booth is a game art resource site from Japan, if you are into Japanese anime or manga style game art, feel free to visit this website to find more about it!
+
+Do note although English version is provided, many pages are not translated, please utilize google translate when you visit this page.
+
+**Usage instructions:** Usage rights may vary depends on different assets. It usually appears in the readme file after you download a certain material, please double-check the license and usage rights before you use it.
+
+---
+
+### 36. [Guttari8.sakura](http://guttari8.sakura.ne.jp/)
+
+![](https://r2-web.eagle.cool/blog/post/free-game-assets/en/1909abe0-bbf2-4f12-a53f-922f952d3b52.webp)
+
+Image from guttari8.sakura
+
+Are you creating a game with Chinese or Japanese style? This website is a Japanese website that provides background of Western, Modern, Japanese Chinese style and tech scenes, although the assets are unique you have to use google translate to understand the language, but so pretty right? translation will not be a problem
+
+**Usage instructions:** Usage rights may vary depends on different assets. Therefore, before you download the files double-check the license and usage rights on the main page.
+
+---
+
+### 37. [Nanamiyuki](https://nanamiyuki.com/post-list)
+
+![](https://r2-web.eagle.cool/blog/post/free-game-assets/en/f272db73-abf9-4238-ab87-8ec1bf9d89b9.webp)
+
+Image from nanamiyuki
+
+This is also a game assets website from Japan, you will need the help of google translate to visit this website if you don’t understand Japanese.
+
+It provides a lot of free resources that can be used when creating games, it basically updates daily like backgrounds, character, portraits, monsters, portraits of special creatures, items, special effects.
+
+**Usage instructions:** Usage rights may vary depends on different assets. Therefore, before you download the files double-check the license and usage rights on the main page.
+
+---
+
+### 38. [Tokudaya](http://tokudaya.net/)
+
+![](https://r2-web.eagle.cool/blog/post/free-game-assets/en/84415fdf-7233-42b2-bb9e-fb00ac49b904.webp)
+
+Image from tokudaya
+
+This is also a game assets website from Japan, you will need the help of google translate to visit this website if you don’t understand Japanese.
+
+It provides any manga like characters from male, female, children, etc. Every assets are provides with a psd file, so it is very convenient to modify for your own project.
+
+**Usage instructions:** Usage rights may vary depends on different assets. Therefore, before you download the files double-check the license and usage rights on the main page.
+
+---
+
+### 39. [kopacurve](https://kopacurve.blog.fc2.com/)
+
+![](https://r2-web.eagle.cool/blog/post/free-game-assets/en/a7e3bff3-3667-4057-b39c-c7483d7cc5d4.webp)
+
+Image from kopacurve
+
+This is also a game assets website from Japan, you will need the help of google translate to visit this website if you don’t understand Japanese.
+
+You can find many forms of speech bubbles, game ui to use freely.
+
+**Usage instructions:** Usage rights may vary depends on different assets. Therefore, before you download the files double-check the license and usage rights on the main page.
+
+---
+
+### 40. **[KNT graphics](http://kntgraphics.web.fc2.com/materialgallery.html)**
+
+![](https://r2-web.eagle.cool/blog/post/free-game-assets/en/3085091b-f570-4c17-9de8-198b738488ec.webp)
+
+Image from KNT graphics
+
+This is also a game assets website from Japan, you will need the help of google translate to visit this website if you don’t understand Japanese.
+
+It provide some good background material (mainly school with different lighting), the pictures are all in 1280x720.
+
+**Usage instructions:** Usage rights may vary depends on different assets. Therefore, before you download the files double-check the license and usage rights on the main page.
+
+---
+
+### 41.  [GameArtGuppy](https://www.gameartguppy.com/shop/)
+
+![](https://r2-web.eagle.cool/blog/post/free-game-assets/en/d531f402-1571-48d6-8e39-7316d2ca367d.webp)
+
+GameArtGuppy was created by Vicki Wenderlich to give game devs who can't afford custom art (yet) an easy way to find and use free and inexpensive art. Choose from dozens of characters, game backgrounds, and more to make your game unique!
+
+**Usage instructions:** 
+
+- You may copy, distribute, display, and perform the artwork and make derivative works based on it as long as you credit this site.
+- You may not sell the actual art by itself, but you may use the art in an app that you publish on the app store, even if the app is not free.
+
+---
+
+### 42.  [SpriteLand](https://www.spriteland.com/sprites/index.html)
+
+![](https://r2-web.eagle.cool/blog/post/free-game-assets/en/ec8ba280-d308-4c44-897e-c983320d1ada.webp)
+
+SpriteLand is a hub of sprites, tutorials, apps and more to help inspire, resource and fuel your creativity. They have plenty of free graphics/sprites for use in your apps and games. They also have fun animations, games and webcomics for you to enjoy.
+
+Here you will find free character sprites and free animal sprites for use in your platform games. There are soldiers sprites, robot sprites, archer sprites, tiger sprites, dragon sprites and more. There are also a variety of object sprites. They can be useful for space, platform and strategy games.
+
+**Usage instructions:** 
+
+- You may: Use the Sprite Packs for personal use or incorporated for use in products for sale. 
+- You may not: Redistribute or resell the images in whole or as part of another graphic design. However, they may be used in a commercial product such as a game.
+
+---
+
+### 43.  [Bevouliin](https://bevouliin.com/category/free_game_asset/)
+
+![](https://r2-web.eagle.cool/blog/post/free-game-assets/en/100653a6-f182-4da2-b5ba-892ac45af0cc.webp)
+
+Bevouliin is a website create by Game animator & Illustrator from Indonesia. You can find many free 2D game assets to download for your games. You can use them for private and commercial use. 
+
+**Usage instructions:** 
+
+- You’re permitted to use the resources in your project for personal and commercial projects, redistribution prohibited.
+- You're able to modify the resources according to your requirements and include them into works, such as web design, software, application, advertising, film, video, computer game, gui design, illustration or other materials for personal or commercial. 
+- No attribution or link back to this site is required, however any credit, tweet, or Facebook like will be much appreciated.
+
+---
+
+### 44.  [Sparklinlabs](https://github.com/sparklinlabs/superpowers-asset-packs)
+
+![](https://r2-web.eagle.cool/blog/post/free-game-assets/en/36d37cfb-333c-4596-8680-c7fed1b393e6.webp)
+
+These game assets are created at Sparklin Labs by 2 brothers (  [Pixel-boy](https://twitter.com/2pblog1); AAA ) who make indie games, we mainly create pixel art games, often local multiplayer. They're the team behind  [Superpowers, an HTML5 2D+3D game maker](http://superpowers-html5.com/)with real-time collaboration features. You can use the game assets in your own games, even commercial ones.
+
+Most of the assets can be used with any engine, but they are particularly well suited for use with Superpowers.
+
+**Usage instructions:** They are released under the Creative Commons Zero (CC0) license. Attribution is not required but appreciated. 
+
+---
+
+### 45.  [MillionthVector](http://millionthvector.blogspot.com/p/free-sprites.html)
+
+![](https://r2-web.eagle.cool/blog/post/free-game-assets/en/c44b57bf-7bdf-4d98-b9c5-1d22afa41a3b.webp)
+
+This site is a blog site made by  enthusiastic game designer, feel free to browse and find sprites and game assets that suits your game, make sure you give attribution once your games go live!
+
+**Usage instructions:** Feel free to use these sprites for your game or any other project, commercial or noncommercial, with no charge to you, just be sure to give credit to MillionthVector in the credits or somewhere in your game.
+
+---
+
+### 46.  [SpriteLib](https://widgetworx.com/projects/sl.html)
+
+![](https://r2-web.eagle.cool/blog/post/free-game-assets/en/c8a4f762-10e0-442a-842c-06c202486453.webp)
+
+SpriteLib is a collection of static and animated graphic objects (also commonly known as sprites) that Ari Feldman a Product Manager at Google and work on mobile app Ads created between 1992 and 2002 for his own game projects. Over the years, SpriteLib has been used in hundreds of hobbyist games, including some popular ones like HappyLand Adventures and Pacific Wings.
+
+You can find 6 category of the assets include Platform, Paddle, Maze, Shooter, Fish Dish and Grids, they are suitable for a variety of Breakout, Pong and Arkanoid, Combat or Tank Force games.
+
+**Usage instructions:**
+
+- You can copy and redistribute the material in any medium or format for any purpose, even commercially.
+- Attribution required and indicate if changes were made. 
+
+---
+
+### 47.  [Aigei](https://www.aigei.com/game2d/ui/)
+
+![](https://r2-web.eagle.cool/blog/post/free-game-assets/en/c06919d2-f9f5-46d9-acab-94e2416ebe32.webp)
+
+This is a game assets website from China, you will need the help of google translate to visit this website if you don’t understand Chinese.
+
+They have a variety of different assets ranging from game ui, icons, 2d assets, 3d models, rpg, and even codes for you to use in your projects, do note the assets license varies as well, make sure you read before you use them! 
+
+**Usage instructions:** Usage rights may vary depends on different assets. Therefore, before you download the files double-check the license and usage rights on the main page.
+
+---
+
+## Free Game Assets **FAQ**
+
+### What is game asset?
+
+Game asset are materials that forms a game, it usually includes
+
+- **Game graphics:** 2D, 3D characters and items, cg(computer graphics), user interface, special effects, icons
+- **Music:** bgm(back ground music), sound of special effect, character voice
+- **Font**
+- **Code**
+
+---
+
+### **Where to find free game music to download?**
+
+You can visit this page to find more music and sound effects that are free to download.
+
+- [27 Awesome Royalty-Free Sound Effects Sites](https://en.eagle.cool/blog/post/royalty-free-sound-effects-sites)
+
+---
+
+### **Where to find free fonts to download?**
+
+You can visit this page to find more fonts that are free to download and use in your game dialog or interface.
+
+- [Top 20 Site to Download Free Fonts 2022: Personal & Commercial](https://en.eagle.cool/blog/post/top-site-to-download-free-font-personal-commercial)
+
+---
+
+#### [Eagle App](https://en.eagle.cool/)- Best Game Asset Manager to Enhance Your Game Development Skills
+
+![](https://r2-web.eagle.cool/blog/post/free-game-assets/en/a6caee62-4856-4edb-a7e6-8b3e88c04758.webp)
+
+Game assets are unique, complex and have specific file formats, hence, it is necessary to adopt a special file manager to stay organized with the game development ecosystem.
+
+This is so-called  [Digital Asset Management (DAM)](https://en.eagle.cool/blog/post/digital-asset-management-for-designer) for a solid software solution to handle digital content such as  [images](https://en.eagle.cool/blog/post/47-best-free-and-royalty-free-image-websites),  [videos](https://en.eagle.cool/blog/post/42-of-the-best-free-stock-video-websites-for-great-footage),  [audio](https://en.eagle.cool/blog/post/royalty-free-sound-effects-sites),  [fonts](https://en.eagle.cool/blog/post/top-site-to-download-free-font-personal-commercial),  [3D models](https://en.eagle.cool/blog/post/best-websites-to-download-free-3d-model-with-high-quality), and more, integrating the abilities to store, search, preview, and categorize all creative files in one place!
+
+Try Eagle App to enhance your game development skills and  [organize all your concept art reference](https://en.eagle.cool/blog/post/how-to-organize-concept-art-reference) like a pro!
+
+- **Website**:  https://en.eagle.cool/
+
+## Related Posts
+
+![Top 21 Free Video Editing Software to Free Your Inner Filmmaker](https://r2-web.eagle.cool/blog/post/free-video-editing-software/en/cover.webp)
+
+[Design Resources](https://en.eagle.cool/blog/design-resources)
+
+[<h3>Top 21 Free Video Editing Software to Free Your Inner Filmmaker</h3>](https://en.eagle.cool/blog/post/free-video-editing-software)
+
+Rohit David2024-06-26
+
+![Showcase Your Talents: Guide to the Best Portfolio Templates](https://r2-web.eagle.cool/blog/post/portfolio-template/en/cover.webp)
+
+[Design Resources](https://en.eagle.cool/blog/design-resources)
+
+[<h3>Showcase Your Talents: Guide to the Best Portfolio Templates</h3>](https://en.eagle.cool/blog/post/portfolio-template)
+
+Kaleem Ullah2023-08-23
+
+![Top 20 iPad Drawing Apps: Create Masterpieces Effortlessly](https://r2-web.eagle.cool/blog/post/best-drawing-apps-for-ipad/en/cover.webp)
+
+[Design Resources](https://en.eagle.cool/blog/design-resources)
+
+[<h3>Top 20 iPad Drawing Apps: Create Masterpieces Effortlessly</h3>](https://en.eagle.cool/blog/post/best-drawing-apps-for-ipad)
+
+Rohit David2023-08-16
+
+![Boost Your Social Media Presence with 12 Trending Reels Songs](https://r2-web.eagle.cool/blog/post/trending-reels-songs/en/cover.webp)
+
+[Design Resources](https://en.eagle.cool/blog/design-resources)
+
+[<h3>Boost Your Social Media Presence with 12 Trending Reels Songs</h3>](https://en.eagle.cool/blog/post/trending-reels-songs)
+
+Kaleem Ullah2023-08-10
+
+![Angel Wang](https://r2-web.eagle.cool/blog/author/angelw.webp)
+
+### Angel Wang
+
+Eagle content marketer. I love anything about content creation and meaningful growth.
+
+#### Contents

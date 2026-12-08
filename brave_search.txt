@@ -1,0 +1,505 @@
+﻿- Ask
+
+- All
+
+- Images
+
+- News
+
+- Videos
+
+- Maps
+
+- Goggles
+
+More
+
+GamineAI
+
+gamineai.com › home › blog › 20 best free game assets every developer should know about
+
+20 Best Free Game Assets Every Developer Should Know About
+
+March 14, 2026 - This list covers 20 go-to places for free game assets: sprites, 3D models, UI kits, sound effects, and music. Most are CC0 or permissive licenses so you can use them in personal and commercial projects. Use this as a bookmark list. Mix and match from different sources to keep your game from looking like every other asset-flip; a consistent art direction matters more than where the art came from. Kenney offers a huge library of 2D and 3D assets under CC0 (public domain).
+
+Cinevva
+
+app.cinevva.com › home › guides › where to find free game assets in 2026 (20+ sources)
+
+Where to Find Free Game Assets in 2026 (20+ Sources) | Cinevva
+
+September 13, 2026 - The best places to find free game assets in 2026 are Poly Haven, Kenney, and Quaternius for CC0 3D models and textures, Freesound and the Sonniss GDC bundle for sound, Kenney and itch.io for sprites, and the Quaternius animation library or Mixamo ...
+
+Discussions
+
+The Ultimate FREE Game Dev Asset List (50+ Sites for Art, Music, SFX, 3D, 2D, Fonts!)
+
+Be cautious about audio. Lotta folk just... rip shit off of other mediums and slap it on these free sites. Worst part is you have no way of knowing unless you've already heard the source. Figure I was looking for shoebill sound effects on Freesound a few months ago and all I was finding was clips from one of those three shoebill youtube videos You could walk straight into a copyright violation just cuz some dipshit doesn't understand how licensing works; so only use audio sources you can trust. More on reddit.com
+
+r/gamedev
+
+31
+
+590
+
+July 26, 2025
+
+Over 10,000 Free (CC0) Game Assets
+
+Bookmarked. These are great! More on reddit.com
+
+r/gameassets
+
+15
+
+207
+
+March 9, 2022
+
+Over 10,000 Free (CC0) Game Assets
+
+Looks really awesome. My next game project will likely be in space, so many of those will be useful, even if only as placeholders. Bookmarked. More on reddit.com
+
+r/gamedev
+
+15
+
+283
+
+September 30, 2022
+
+[SPRITE] [CC0] 50+ Cute 2D game assets, characters, and enemies! All Free!
+
+41.5k members in the gameassets community. Share free game assets including sprites, audio and 3D models! More on reddit.com
+
+r/gameassets
+
+1
+
+28
+
+August 30, 2015
+
+Show more
+
+People also ask
+
+Are free game assets okay to use in commercial games?
+
+Most are, but it depends on the license. CC0 assets (Poly Haven, Kenney, Quaternius, AmbientCG) are public domain and free for commercial use with no attribution. CC-BY requires crediting the creator. CC-BY-NC and Editorial-Only assets cannot be used in commercial games. The License Guide section ab
+
+app.cinevva.com
+
+app.cinevva.com › home › guides › where to find free game assets in 2026 (20+ sources)
+
+Where to Find Free Game Assets in 2026 (20+ Sources) | Cinevva
+
+Can I use free game assets in a commercial game?
+
+Usually yes. CC0 assets can be used in commercial games with no restrictions and no credit. CC-BY assets can be used commercially as long as you credit the creator. Avoid CC-BY-NC (NonCommercial) assets in any game you plan to sell.
+
+hackingtons.com
+
+hackingtons.com › free tools › free game assets
+
+Free Game Assets — Sprites, 3D Models, Textures & More | Hackingtons
+
+What is the best site for free game sound effects?
+
+Freesound has the largest library of free sound effects, though licenses vary per clip, so check each one. Kenney offers smaller but fully CC0 audio packs that are safe for any commercial project with zero attribution requirements.
+
+app.cinevva.com
+
+app.cinevva.com › home › guides › where to find free game assets in 2026 (20+ sources)
+
+Where to Find Free Game Assets in 2026 (20+ Sources) | Cinevva
+
+GamineAI
+
+gamineai.com › home › blog › 12 best free sound effect libraries for game developers
+
+12 Best Free Sound Effect Libraries for Game Developers
+
+March 15, 2026 - Open Game Art hosts sprites, music, and sound effects released under CC0, CC-BY, GPL, or similar open licenses. The SFX section is smaller than Freesound but game-focused: UI, impacts, and simple loops.
+
+AssetHoard
+
+assethoard.com › blog › where-to-find-free-game-assets-2026
+
+The 15 Best Free HD Game Asset Sites in 2026 - AssetHoard
+
+January 20, 2026 - The granddaddy of free game assets. OpenGameArt has been around for over a decade and hosts a massive collection of 2D art, 3D models, music, and sound effects—all under open licences like CC0, CC-BY, or GPL.
+
+AssetHoard
+
+assethoard.com › free-game-assets
+
+Free CC0 game assets - curated catalogue - AssetHoard
+
+A filterable directory of free CC0 sprites, tilesets, 3D models, audio and PBR textures, every licence checked.
+
+GamineAI
+
+gamineai.com › home › blog › top 20 free sfx and music libraries for game developers (2026 edition)
+
+Top 20 Free SFX and Music Libraries for Game Developers (2026 Edition)
+
+March 22, 2026 - Separate “prototype” clips from ship-approved clips so you do not accidentally leave a non-commercial loop in a Steam build. Massive user-uploaded catalog with strong filtering by license and duration. Ideal for one-off Foley, weird UI, and ambience beds when you have time to curate. ... A long-running hub for game-ready art and audio with clear license tags. Great when you want packs that already feel cohesive. ... CC0-style game audio collections from Kenney, predictable quality and naming.
+
+GitHub
+
+github.com › madjin › awesome-cc0
+
+GitHub - madjin/awesome-cc0: awesome list of free to use public domain CC0 licensed assets from across the internet · GitHub
+
+awesome list of free to use public domain CC0 licensed assets from across the internet · CC0 = No copyright, 100% free to use for any purpose even commercially.
+
+Free Game Dev Assets
+
+tmhsdigital.github.io › Free-Game-Dev-Assets
+
+Free Game Dev Assets
+
+1 month ago - 140+ CC0 kitchen and restaurant props, including food in raw/cooked/chopped states. Original Kay Lousberg work, not a GTA V interior extract. ... Thousands of modular low-poly 3D kits, 2D sheets, UI, and audio packs. Per-pack pages carry a Creative Commons CC0 license field.
+
+Find elsewhere
+
+Google Bing Mojeek
+
+Reddit
+
+reddit.com › r/gamedev › the ultimate free game dev asset list (50+ sites for art, music, sfx, 3d, 2d, fonts!)
+
+r/gamedev on Reddit: The Ultimate FREE Game Dev Asset List (50+ Sites for Art, Music, SFX, 3D, 2D, Fonts!)
+
+July 26, 2025 -
+
+Hey r/gamedev,
+
+I've been compiling a comprehensive list of FREE game development assets and resources, categorized for quick and easy finding. Whether you're prototyping, in a game jam, or building your next game, I hope this extensive collection helps you!
+
+---
+
+**A CRUCIAL NOTE ON LICENSING:**
+
+While all these resources offer free assets, ALWAYS check the specific license for each individual asset you download. Licenses like CC0 (Public Domain) are fantastic (no attribution needed!), but many will require attribution (CC BY). Some might have non-commercial restrictions (CC BY-NC)
+
+so be mindful if you plan to sell or monetize your game. keeping a simple spreadsheet or text file of asset sources and their licenses is highly recommended for your game's credits screen!
+
+---
+
+### **THE ULTIMATE FREE GAME ASSET LIST**
+
+-
+
+Multi-Category Assets:
+
+* Kenney
+
+* OpenGameArt
+
+* Itch.io (Free Assets)
+
+* DevAssets
+
+* Quaternius
+
+* Kevin's mom house (8bit pixel art)
+
+* KayKit - Character Pack : Adventurers by Kay Lousberg
+
+-
+
+3D Assets:
+
+* Fab (Unreal Engine Assets & More)
+
+* FreeStylized
+
+* Poly Haven
+
+* Sketchfab
+
+* Mixamo (3D/Animation Character)
+
+* Free3D.com
+
+* Poly Pizza
+
+* FreePoly
+
+* ambientCG - Free Textures, HDRIs and Models
+
+* Textures.com
+
+* Share Textures
+
+-
+
+2D Assets:
+
+* Game-Icons.net
+
+* CraftPix.net
+
+* GameArt2D.com
+
+* Super Game Assets
+
+* Glitch Sprite Assets (huge collection) | OpenGameArt.org
+
+* Reiner's Tilesets (80's game art)
+
+* lospec
+
+* Unsplash / Pexels
+
+* Vecteezy
+
+* 5.6 million+ Stunning Free Images to Use Anywhere - Pixabay
+
+-
+
+Music Assets:
+
+* Open Music Archive
+
+* FreePD.com - Free Public Domain Music Creative Commons 0 Completely Royalty Free
+
+* Royalty free music and 'free to download' music - Free Music Archive
+
+* Music for Video Creators - Hear the Difference
+
+* incompetech – Music and also Graph Paper
+
+* Music and Sound Effects for Videos and Games • PlayOnLoop
+
+* Latest Editors' Picks
+
+* Free Sheet Music, Royalty Free & Public Domain Music | Musopen
+
+* Soundimage.org | Thousands of free music tracks, sounds and images for your projects by Eric Matyas
+
+* Partners In Rhyme | royalty free music, sound effects and video clips
+
+* IndieGameMusic.com - The Music Resource For The Indie Game Developer
+
+* Royalty Free Music for YouTube, Video & Podcast | Tunetank
+
+* Free Music For YouTube Videos & Creators • Uppbeat
+
+* Royalty Free Background Music Downloads - Fesliyan Studios
+
+-
+
+Sound Effect Assets:
+
+* Royalty Free Sound Effects Archive: GameAudioGDC - SONNISS
+
+* Free Sound Effects Downloads | SFX (Sound FX) | Zapsplat
+
+* Freesound.org
+
+* Mixkit - Awesome free assets for your next video project
+
+* SoundBible
+
+* Bigsoundbank
+
+* Free SFX
+
+* The Motion Monkey | Digital Interactive Game Developer
+
+* 99Sounds - We make FREE sounds and sound effects.
+
+* Soundjay.com
+
+* Free Sound Effects For Download • Uppbeat
+
+* Sound Effects & Royalty Free Music | SoundDogs
+
+* Signatursounds
+
+* jsfxr - 8 bit sound maker and online sfx generator
+
+-
+
+Fonts:
+
+* Google Fonts
+
+* DaFont - Download fonts
+
+* Free Fonts! Legit Free & Quality | Font Squirrel
+
+* 1001 Fonts
+
+* FontStruct (Make your own font)
+
+-
+
+Other Individual Creators / Studios (Often on Itch.io):
+
+* Free Asset Packs - Collection by Pixel Frog - itch.io
+
+* Vryell - itch.io
+
+* almostApixel - itch.io
+
+* Icons Cute RPG 16x16 Icons sprites asset pack! by PixyMoon
+
+---
+
+I hope this list is as helpful to you as it has been to me for my overall years of game development
+
+feel free to share any other amazing free resources you know of in the comments, so this post can become an even larger community resource for free assets!
+
+Top answer
+
+1 of 5
+
+88
+
+Be cautious about audio. Lotta folk just... rip shit off of other mediums and slap it on these free sites. Worst part is you have no way of knowing unless you've already heard the source. Figure I was looking for shoebill sound effects on Freesound a few months ago and all I was finding was clips from one of those three shoebill youtube videos You could walk straight into a copyright violation just cuz some dipshit doesn't understand how licensing works; so only use audio sources you can trust.
+
+2 of 5
+
+20
+
+Great list! Just one to add as well, posted here last week : signaturesounds.org. Mostly sound and foley stuff, but very useful!
+
+Hackingtons
+
+hackingtons.com › free tools › free game assets
+
+Free Game Assets — Sprites, 3D Models, Textures & More | Hackingtons
+
+CC0 (Creative Commons Zero) means the creator has waived all copyright. You can use the asset for absolutely anything — commercial games, modifications, redistribution — with no credit required. It is the most permissive license available. Unity supports PNG, JPG, PSD, TIFF, TGA, EXR, GIF, BMP, and IHD. For sprites and 2D art, use PNG (supports transparency).
+
+Cinevva
+
+app.cinevva.com › home › guides › free sound effects and music for games (2026)
+
+Free Sound Effects and Music for Games (2026) | Cinevva
+
+September 6, 2026 - The best free sound effects for games come from Freesound (over 730,000 sounds, about half of them CC0), Kenney's CC0 audio packs, and the Sonniss GDC bundle (7 GB of royalty-free studio SFX a year), while Pixabay Music and Incompetech cover ...
+
+Reddit
+
+reddit.com › r/gameassets › over 10,000 free (cc0) game assets
+
+r/gameassets on Reddit: Over 10,000 Free (CC0) Game Assets
+
+March 9, 2022 -
+
+I feel like there may be some folks here who might benefit from some of my free asset work! Over the last year or so, I have released over 30 Free Public Domain asset packs totaling over 10,000 textures and tiles and compiled a number of rather niche graphics tutorials. There are space backgrounds, animated flags of the world, isometric tile-sets, and a bunch of various texture packs. Some of the tutorial topics include how to convert textures into isometric tiles, first person dungeon crawlers, and making seamless hexagonal textures. Everything is available completely free on Itch,io or OpenGameArt. You don't have to sign up for anything anywhere, and every asset has been released under the public domain (cc0) license, so you can use them in any type of project, modify or redistribute them, or follow some of the tutorials and make your own expansions and additions.
+
+Most assets have been made using abandoned or outdated software that can no longer be acquired, so they have a particular old school feel to them.
+
+Hopefully someone out there finds these useful!
+
+Screaming Brain Studios - itch.io
+
+Screaming Brain Studios - OpenGameArt.org
+
+ScreamingBrainStudios.com
+
+Texture Examples
+
+Planet Sprites Example
+
+Top Down Tiles Example
+
+Isometric Tiles Example
+
+Top answer
+
+1 of 5
+
+9
+
+Bookmarked. These are great!
+
+2 of 5
+
+6
+
+I'm planning to make a spaceshooter. Those space backgrounds are gonna be just perfect. You're amazing!
+
+AssetHoard
+
+assethoard.com › blog › top-free-2d-game-assets-2026
+
+Top Free 2D Game Assets in 2026 - AssetHoard
+
+September 13, 2026 - Kenney - thousands of assets covering 2D sprites, tiles, and UI, plus 3D and audio, all released as CC0. Public domain, no attribution, commercial use fine.
+
+Eagle
+
+en.eagle.cool › blog › post › free-game-assets
+
+47+ Best Websites to Download Free Game Assets: 2D, 3D, and more | Eagle Blog
+
+July 21, 2025 - Usage instructions: You can use them freely even for commercially as long as give appropriate credit. ... ambientCG is developed and filled with content by Lennart Demes. Is has over 1700+ public domain PBR materials for everyone, new assets are added regularly usually every week. Assets from ambientCG are available under the Creative Commons CC0 Public Domain License and may be used for commercial purposes, even if that means redistributing them as files.
+
+OpenGameArt
+
+opengameart.org
+
+OpenGameArt.org |
+
+Anthropoid SFX · Project Subspace · Vampire Horror Jam 3D (#3) Anthropoid · DnD RPG Fantasy Music · Heroic Fantasy sounds · CC0 2D · Retro PSX Vibes · Medieval vibes · FLARE · FreeGameDev · Kenney · Liberated Pixel Cup · Universal LPC Spritesheet Generator ·
+
+Hackingtons
+
+hackingtons.com › free tools › free game sound effects & music
+
+FREE Game Sound Effects & Music — Royalty-Free Audio for Game Developers | Hackingtons
+
+You can use CC0 audio in any project — commercial or not, with or without modification — and no credit is required. It is the most permissive license available. Free Game AssetsFree sprites, 3D models & textures Free Game FontsLicensed fonts for HUDs & dialogue Free Game Dev ToolsEngines, art tools & version control Free Pixel Art MakerDraw sprites directly in your browser Color PickerPick a palette for your game
+
+AssetHoard
+
+assethoard.com › blog › free-sound-effects-2026
+
+Where to get free sound effects in 2026 - AssetHoard
+
+August 12, 2026 - OpenGameArt.org is best known for sprites and models, but its audio section is a hidden gem for game-specific sounds and chiptune music. Everything is under an open licence (CC0, CC-BY, GPL), it is built by and for game developers, and the search ...
+
+SoonLab
+
+soonlab.ai › blog › free-game-asset-websites
+
+Best Free Game Asset Websites for Indie Developers
+
+September 16, 2026 - Kenney is a favorite among indie developers because its assets are practical and easy to combine. The site includes 2D art, UI, icons, audio, fonts, 3D models, and complete packs that work well for prototypes, educational projects, game jams, and small commercial games.
+
+Yahoo!
+
+tech.yahoo.com › yahoo tech › gaming › these 6 places for free assets can help you make your video game on a budget
+
+These 6 places for free assets can help you make your video game on a budget
+
+August 5, 2025 - GameDev Market is a popular asset store for indie game developers. It has over 170,000 active members, and there are over 30,000 listed assets including 2D, 3D, GUI and audio.
+
+itch.io
+
+itch.io › game-assets › free › tag-audio
+
+Top free game assets tagged Audio - itch.io
+
+Free Fantasy 200 SFX Pack · Over 200 Sound Effects to use in your Fantasy Projects! TomMusic · PSX Style Cars · CC0 / Free 3D Car Pack (+ Sound Effects) GGBotNet · Essentials Series - Free Sound Effect · Essentials Series give you 1644 high-quality free sound effects for your projects.
+
+Next
+
+###### Resources
+
+Brave Search Premium Brave Search Help Transparency Report Report a security issue Status
+
+###### Products
+
+Brave Browser Brave Search Brave Wallet Brave Talk Brave Firewall + VPN Brave Playlist Brave News Brave Rewards Brave Search API Brave Ads
+
+###### Policies
+
+Privacy Policy Terms of Use

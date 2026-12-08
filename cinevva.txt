@@ -1,0 +1,1303 @@
+﻿Skip to content
+
+Cinevva
+
+SearchK
+
+Main Navigation HomeArenaArcadeAssetsEngineToolsRadioCommunity
+
+Learn
+
+About
+
+Tutorials
+
+Guides
+
+Blog
+
+Devlog
+
+News
+
+Signals
+
+Press
+
+Documentary
+
+For Creators
+
+Q&A Forum
+
+English
+
+简体中文
+
+한국어
+
+हिन्दी
+
+Português (Brasil)
+
+Español
+
+Français
+
+Türkçe
+
+Bahasa Indonesia
+
+Deutsch
+
+English
+
+简体中文
+
+한국어
+
+हिन्दी
+
+Português (Brasil)
+
+Español
+
+Français
+
+Türkçe
+
+Bahasa Indonesia
+
+Deutsch
+
+Appearance
+
+Return to top
+
+On this page
+
+Published Jan 18, 2026Updated Sep 13, 2026
+
+# Where to Find Free Game Assets in 2026 (20+ Sources) ​
+
+Start with a usable file: browse CC0 3D characters, vehicles, or weapons and props. Cards include creator credits, GLB downloads, and available dimensions, vertex counts and animation metadata.
+
+Last updated: September 2026.
+
+The best places to find free game assets in 2026 are Poly Haven, Kenney, and Quaternius for CC0 3D models and textures, Freesound and the Sonniss GDC bundle for sound, Kenney and itch.io for sprites, and the Quaternius animation library or Mixamo for character animation. This guide covers where to find high-quality, free game assets for your web games: 3D models, textures, sprites, audio, music, animations, and shaders. Most of these providers are searchable directly inside Cinevva's asset library (look for the "Searchable in Cinevva" note), and we've included the best external sources too.
+
+Try Our Asset Search
+
+Search across all these sources at once with our Asset Library Search. Find 3D models, textures, audio, and more from a single search box.
+
+New: Assets with direct download links show a download icon on the tile. Click to download instantly without leaving the search results.
+
+Quick search by source: Poly Haven · Sketchfab · Freesound · Kenney · AmbientCG
+
+Prefer to browse? Free game assets by category has hand-picked pages for character models, wood textures, footstep sounds, HDRI skies and thirty more.
+
+Understanding Licenses
+
+Not sure what CC0, CC-BY, or Royalty-Free mean? Read our Game Asset Licenses Explained guide for a complete breakdown.
+
+## Quick Reference ​
+
+NeedBest ProviderLicenseDirect Download
+
+3D Models (high-quality)Poly Haven, Sketchfab, BlenderKitCC0 / Various✅ / Manual
+
+3D Models (game-ready)Kenney, QuaterniusCC0✅
+
+3D Models (stylized low-poly)Synty POLYGON, QuaterniusRoyalty-Free / CC0✅
+
+3D Models (marketplace)CGTrader, TurboSquidRoyalty-Free✅
+
+Textures (PBR)Poly Haven, AmbientCG, BlenderKitCC0 / Various✅
+
+Sprites/2DKenney, itch.io, OpenGameArtCC0 / Various✅
+
+Sound EffectsFreesound, Sonniss GDC, KenneyVarious / Royalty-Free / CC0⚠️ / ✅
+
+MusicJamendoCC personal / paid sync for commercial⚠️
+
+Character AnimationsMixamoFree commercialManual
+
+Shaders/EffectsShadertoy, Three.js ExamplesVarious / MITView code
+
+Blender ModelsBlendSwapCC-BYManual
+
+## 3D Models ​
+
+### Poly Haven ​
+
+Best for: High-quality photorealistic models, HDRIs, PBR textures
+
+Websitepolyhaven.com
+
+LicenseCC0 (Public Domain) - no attribution required
+
+Assets2,300+ assets (520+ models, 850+ textures, 990+ HDRIs per the public API, September 2026)
+
+FormatsGLTF, Blend, FBX
+
+APIYes - no key required
+
+Direct Download✅ Yes - 1K resolution via CDN
+
+Strengths:
+
+- Professional quality suitable for commercial projects
+
+- All assets are CC0 - use them however you want
+
+- Multiple resolutions available (1K to 16K for textures)
+
+- Direct download links via API - download icon in search results
+
+Best for finding:
+
+- Architectural elements (furniture, buildings)
+
+- Natural objects (rocks, plants, terrain)
+
+- HDRIs for lighting
+
+- PBR material textures
+
+### Kenney ​
+
+Best for: Game-ready low-poly assets in consistent art styles
+
+Eight Kenney props, all CC0. Browse the full Kenney set in the asset library.
+
+Websitekenney.nl
+
+LicenseCC0 (Public Domain)
+
+Assets200+ packs, more than 60,000 individual assets (Kenney's own count on the All-in-1 bundle)
+
+FormatsGLB, PNG, WAV, and more
+
+CatalogOffline catalog available (instant search)
+
+Direct Download✅ Yes - links to asset pack page
+
+Strengths:
+
+- Massive library of game-focused assets
+
+- Consistent art styles within packs
+
+- Everything is game-ready, optimized for performance
+
+- Includes models, sprites, UI elements, and sounds in one place
+
+Best packs to start with:
+
+- Space Kit - Spaceships, asteroids, stations
+
+- Platformer Kit - Characters, tiles, obstacles
+
+- Nature Kit - Trees, rocks, grass
+
+- Furniture Kit - Indoor props
+
+- UI Pack - Buttons, icons, HUD elements
+
+### Quaternius ​
+
+Best for: Stylized low-poly 3D models
+
+Quaternius characters and ships, all CC0 and most of them animated. Search them in the free asset library.
+
+Websitequaternius.com
+
+LicenseCC0 (Public Domain)
+
+AssetsOver 80 themed packs, including rigged Universal Base Characters and a CC0 outfit kit
+
+FormatsGLTF/GLB, FBX
+
+CatalogOffline catalog available
+
+Direct Download✅ Yes - ZIP file per pack
+
+Strengths:
+
+- Cute, stylized low-poly aesthetic
+
+- Great for indie games
+
+- Well-organized themed packs
+
+- Optimized polygon counts
+
+Popular packs:
+
+- Ultimate Modular Characters
+
+- Medieval Pack
+
+- Ultimate Spaceships
+
+- Ultimate Monsters
+
+- Nature Pack
+
+### Sketchfab ​
+
+Best for: Wide variety of models, including complex/detailed ones
+
+Websitesketchfab.com
+
+LicenseVarious (check each model)
+
+AssetsMillions of models
+
+FormatsGLTF, FBX, OBJ
+
+APIYes - optional key for higher limits
+
+Direct Download⚠️ Links to download page (requires login)
+
+Note: Sketchfab's paid Store closed in 2024 and selling moved to Epic's Fab marketplace, and only CC-BY and Fab Standard content could migrate there, so CC0, CC-BY-SA, CC-BY-NC, and CC-BY-ND models stayed Sketchfab-only. Then on August 10, 2026 Epic sold Sketchfab and ArtStation to KitBash, the company behind KitBash3D and Greyscalegorilla, which says there are no immediate changes for creators. As of September 2026 free and view-only models remain downloadable, the download and viewer APIs keep working (we checked the search API this month), and filtering for free, downloadable models works exactly as before. Treat Sketchfab as a still-useful source with a new owner and an unwritten roadmap, and grab what you need rather than assuming it will always be there.
+
+Strengths:
+
+- Largest 3D model library
+
+- 3D preview before download
+
+- Filter by "downloadable" and license
+
+- Many professional artists
+
+Search tips:
+
+- Add downloadable:true to search
+
+- Filter by CC0 or CC-BY licenses
+
+- Check polygon count for web games (< 100K preferred)
+
+- Look for "game-ready" tag
+
+Searchable in Cinevva
+
+Sketchfab results show up directly in the Cinevva Assets panel.
+
+### BlenderKit ​
+
+Best for: A huge in-app library of models, materials, and HDRIs
+
+Websiteblenderkit.com
+
+LicenseRoyalty-Free and CC0 - check each asset
+
+AssetsThousands of models, materials, HDRIs, and brushes
+
+FormatsBlend, GLTF, FBX (varies)
+
+APIYes - free tier available
+
+Strengths:
+
+- One of the largest asset libraries with a mix of free and paid content
+
+- Covers models, PBR materials, and HDRIs in one place
+
+- Strong for environment props, materials, and scene dressing
+
+- Filterable by license so you can stick to CC0 when you need to
+
+Note: Free and paid assets sit side by side, so filter for the free or CC0 tier when budget matters.
+
+Searchable in Cinevva
+
+BlenderKit is integrated into the Cinevva Assets panel - search it alongside Poly Haven and Sketchfab without leaving the editor.
+
+### Fab (Epic Games) ​
+
+Best for: Game-ready assets and free Quixel Megascans, all in one marketplace
+
+Websitefab.com
+
+LicenseStandard (Personal/Professional) and Creative Commons (some CC0) - check each listing
+
+AssetsModels, materials, environments, VFX, audio, animations, plugins
+
+FormatsUnreal Engine, Unity, glTF, and more
+
+PriceFree sign-up, mix of free and paid
+
+Fab is Epic's unified content marketplace, the successor to the Unreal Engine Marketplace, ArtStation Marketplace, the Sketchfab Store, and Quixel Megascans. The big draw for asset hunters is a free Megascans starter collection that Epic describes as "1500+ assets" usable "in any engine or tool" under the Fab Standard license (per Epic's forum announcement), covering surfaces, decals, and 3D scans. Note that the era of the entire Megascans library being free ended on December 31, 2024, and the wider catalog is now paid, but Epic keeps that starter set free and rotates a "Limited-Time Free" selection on a regular basis. Filter by the Creative Commons or free Standard license to stay budget-friendly, and check the license on each listing before shipping.
+
+### BlendSwap ​
+
+Best for: Complex Blender models with materials
+
+Websiteblendswap.com
+
+LicenseVarious (CC-BY common)
+
+AssetsThousands of Blender models
+
+FormatsBlend (convert to GLTF)
+
+Strengths:
+
+- Community-driven quality content
+
+- Full Blender files with materials
+
+- Good for learning/modifying
+
+- Many architectural and vehicle models
+
+Note: Usually requires export to GLTF for web use.
+
+2026 update: BlendSwap changed hands and relaunched in May 2026 with a rebuilt, faster site. The library survived the move and everything stays free under Creative Commons licenses.
+
+### Poly Pizza & Icosa Gallery ​
+
+Best for: Low-poly 3D models, the spiritual successors to Google Poly
+
+Websitepoly.pizza · icosa.gallery
+
+LicenseMostly CC-BY (attribution), with a CC0 subset on Poly Pizza
+
+AssetsPoly Pizza: 10,600+ models (its own count, September 2026), including the archived "Poly by Google" collection
+
+FormatsGLTF/GLB, OBJ
+
+Google Poly shut down in June 2021, but its low-poly catalog lives on. Poly Pizza hosts the archived "Poly by Google" collection plus thousands of new community models, and the open-source, non-profit Icosa Gallery continues the open-asset mission. Most models are CC-BY (credit the creator), with some CC0. Great for fast, stylized props that match the low-poly look of Kenney and Quaternius.
+
+### Synty Studios (POLYGON) ​
+
+Best for: Professional stylized low-poly assets with consistent art style
+
+Websitesyntystore.com
+
+LicenseRoyalty-Free (5 seats per purchase)
+
+AssetsA large catalog of themed POLYGON packs
+
+FormatsFBX, Unity, Unreal
+
+PricePaid (with free starter packs)
+
+Strengths:
+
+- Industry-standard stylized low-poly aesthetic
+
+- Consistent art style across ALL packs (mix and match!)
+
+- Professional quality, optimized for games
+
+- Characters have Mecanim rigs (Unity)
+
+Free packs available:
+
+- POLYGON Starter Pack - Sample of props, characters, environment pieces
+
+- POLYGON Santa Pack - Holiday-themed assets
+
+- POLYGON Easter Pack - Seasonal decorations
+
+- POLYGON Xmas Pack - Christmas/winter assets
+
+Popular paid packs:
+
+- POLYGON City, Town, Fantasy, Sci-Fi
+
+- POLYGON Nature, Farm, Prototype
+
+- POLYGON Knights, Samurai, Pirates
+
+Best for:
+
+- Indie games needing cohesive art direction
+
+- Rapid prototyping with polished look
+
+- Mobile and web games (optimized poly counts)
+
+Note: Free packs are great for testing the style. Paid packs are excellent value for the quantity and quality.
+
+### CGTrader ​
+
+Best for: Large marketplace with many free models
+
+Websitecgtrader.com
+
+LicenseRoyalty-Free (per model)
+
+AssetsOver 150,000 free models in the free section alone
+
+FormatsFBX, OBJ, GLTF, Blend
+
+APINo
+
+Strengths:
+
+- Large variety from professional artists
+
+- Many free models available
+
+- Filter by price and format
+
+- Both low-poly and high-detail models
+
+License terms:
+
+- ✅ Use in commercial games/apps
+
+- ✅ Modify and adapt
+
+- ❌ Cannot resell the model files
+
+- ❌ Cannot allow users to extract model files
+
+Search tips:
+
+- Filter by "Free" in price
+
+- Check polygon count
+
+- Look for "game-ready" or "low-poly" tags
+
+- Verify format compatibility (GLTF preferred for web, and you can convert FBX or OBJ to GLB in the browser)
+
+Categories:
+
+- Vehicles, Characters, Architecture
+
+- Weapons, Furniture, Nature
+
+- Sci-Fi, Fantasy, Modern
+
+### TurboSquid ​
+
+Best for: Professional 3D model marketplace
+
+Websiteturbosquid.com
+
+LicenseRoyalty-Free / Editorial (check each)
+
+AssetsA professional catalog with a large free section
+
+FormatsFBX, OBJ, MAX, Blend
+
+QualityProfessional grade
+
+Strengths:
+
+- High-quality professional models
+
+- Established marketplace (since 2000)
+
+- CheckMate certification for quality
+
+- Many free models available
+
+License terms:
+
+- ✅ Commercial use allowed (Royalty-Free)
+
+- ⚠️ Check for "Editorial Only" label (restricted use)
+
+- ⚠️ Check for Depicted IP (branded items)
+
+- ❌ Cannot redistribute raw model files
+
+Cautions:
+
+- "Editorial Only" models cannot be used commercially
+
+- Models with brand logos need additional clearance
+
+- Free models may have less indemnification protection
+
+Search tips:
+
+- Filter by "Free" and desired format
+
+- Avoid "Editorial Use Only" for commercial projects
+
+- Check polygon count for web games
+
+- Prefer models without recognizable brand IP
+
+### Poly Ronin ​
+
+Best for: Stylized low-poly themed packs (currently offline)
+
+Websitepolyronin.com
+
+License⚠️ Was never clearly stated
+
+AssetsThemed low-poly packs (samurai and viking weapons, desert village, market stalls, city vehicles)
+
+FormatsFBX, GLB, OBJ
+
+PriceFree
+
+Site status (September 2026)
+
+Poly Ronin still isn't responding as of September 2026, and it looks like the site has gone offline for good. This is a good example of why unclear licensing is risky: the packs never had documented commercial-use terms, and now there's no creator to ask. If you grabbed packs earlier, treat them as prototype-only. For production, use sources with clear licensing like Kenney, Quaternius, or Poly Pizza instead.
+
+## Textures & Materials ​
+
+Poly Haven material previews: brick, wood, metal, cobblestone, fabric, grass, marble and concrete, all CC0. Search Poly Haven in the asset library.
+
+### Poly Haven (Textures) ​
+
+Best for: Photorealistic PBR textures
+
+Websitepolyhaven.com/textures
+
+LicenseCC0
+
+Assets850+ PBR texture sets
+
+FormatsJPG, PNG, EXR
+
+Includes:
+
+- Diffuse/Albedo maps
+
+- Normal maps
+
+- Roughness maps
+
+- Displacement maps
+
+- AO maps
+
+Common categories:
+
+- Wood, Metal, Stone, Concrete
+
+- Fabric, Leather, Ground
+
+- Brick, Tile, Organic
+
+### AmbientCG ​
+
+Best for: Large variety of CC0 PBR materials
+
+Websiteambientcg.com
+
+LicenseCC0
+
+Assets2,000+ materials
+
+FormatsJPG, PNG
+
+APIYes - no key required
+
+Direct Download✅ Yes - 1K resolution ZIP
+
+Strengths:
+
+- Similar quality to Poly Haven
+
+- More variety in some categories
+
+- Tileable textures
+
+- Multiple resolutions (1K-8K)
+
+Good for:
+
+- Ground textures (grass, dirt, gravel)
+
+- Building materials
+
+- Fabric and upholstery
+
+- Metallic surfaces
+
+## Sprites & 2D Art ​
+
+A taste of Kenney's 2D range: characters, ships, tiles and emotes, all CC0. Browse Kenney sprites in the asset library.
+
+### Kenney (2D) ​
+
+Best for: Complete game UI and sprite sets
+
+LicenseCC0
+
+Assets100+ 2D packs
+
+FormatsPNG, SVG
+
+Great 2D packs:
+
+- UI Pack (buttons, windows, icons)
+
+- Platformer Pack (characters, tiles)
+
+- Roguelike Pack (dungeon tiles)
+
+- Space Shooter Pack
+
+- Puzzle Pack
+
+### itch.io ​
+
+Best for: Unique art styles from indie creators
+
+Websiteitch.io/game-assets
+
+LicenseVarious (check each)
+
+Assets53,500+ free asset packs (53,571 as of September 2026)
+
+FormatsVarious
+
+Strengths:
+
+- Incredible variety of art styles
+
+- Many free packs available
+
+- Support indie artists
+
+- Filter by "Free" and type
+
+Search tips:
+
+- Filter by price: Free
+
+- Popular tags: pixel-art, sprites, tileset, characters
+
+- Check license terms carefully
+
+### OpenGameArt ​
+
+Best for: Community-contributed 2D art
+
+Websiteopengameart.org
+
+LicenseVarious (CC0, CC-BY, GPL)
+
+AssetsThousands
+
+FormatsPNG, SVG
+
+Direct Download⚠️ Links to content page
+
+Strengths:
+
+- Active community
+
+- Good for retro/pixel art
+
+- Many complete game art sets
+
+- Also has audio and 3D
+
+Categories:
+
+- 2D Art > Tiles, Characters, UI
+
+- Textures
+
+- Concept Art
+
+## Audio & Sound Effects ​
+
+### Freesound ​
+
+Best for: Massive sound effects library
+
+Websitefreesound.org
+
+LicenseVarious per-sound CC licenses (~52% CC0 as of September 2026, per Freesound's own license filter)
+
+Assets730,000+ sounds
+
+FormatsWAV, MP3, FLAC
+
+APIYes - requires free API key
+
+Direct Download✅ Yes - MP3 preview (with API key)
+
+Strengths:
+
+- Largest free sound library
+
+- Advanced search filters
+
+- Community ratings
+
+- Waveform previews
+
+Tips:
+
+- Filter by license before downloading (CC0 preferred for games)
+
+- Filter by sample rate (44.1kHz standard)
+
+- Many variations of common sounds
+
+- Great for sound design
+
+Common searches:
+
+- Footsteps, explosions, UI clicks
+
+- Ambient loops, background noise
+
+- Voice/vocal effects
+
+- Musical instruments
+
+### Kenney (Audio) ​
+
+Best for: Game-ready sound effects packs
+
+LicenseCC0
+
+Assets10 audio packs
+
+FormatsWAV, OGG
+
+Packs include:
+
+- UI Audio (clicks, hovers, notifications)
+
+- RPG Audio (combat, spells, environment)
+
+- Sci-Fi Audio (weapons, computers, doors)
+
+- Impact Sounds
+
+- Music Jingles
+
+### Sonniss GDC ​
+
+Best for: Professional, royalty-free sound effects in bulk
+
+Websitesonniss.com/gameaudiogdc
+
+LicenseRoyalty-free for commercial use (Sonniss GDC Game Audio Bundle)
+
+AssetsA decade of yearly bundles of pro sound effects, 2015 to 2026
+
+FormatsWAV (full quality), MP3/OGG previews
+
+Strengths:
+
+- Studio-grade sound effects recorded by professional sound designers
+
+- Royalty-free, so no attribution and no per-use fees for commercial games
+
+- Released every year as part of the GDC Game Audio Bundle (the 2026 edition landed in March with 7.47 GB across 347 WAV files, and every bundle back to 2015 stays downloadable)
+
+- Covers foley, ambiences, weapons, creatures, vehicles, and UI
+
+Note: The license covers media production only (games, film, TV, interactive projects) and explicitly prohibits using the sounds for AI/ML training. Previews stream as MP3/OGG inside Cinevva, and full-resolution WAVs download from Sonniss.
+
+Searchable in Cinevva
+
+Sonniss is integrated into the Cinevva Assets panel - search the GDC bundle right next to Freesound.
+
+## Music ​
+
+### Jamendo ​
+
+Best for: Discovering music, not for free commercial use
+
+Websitejamendo.com
+
+LicenseCC for personal listening, paid sync license for commercial projects
+
+AssetsHundreds of thousands of independent music tracks
+
+FormatsMP3
+
+APIYes - requires a free client ID
+
+Strengths:
+
+- Huge catalog of independent music across every genre
+
+- Great for finding a mood or an artist before you license
+
+- Searchable by genre, mood, and tempo
+
+Note: Jamendo trips people up. The free downloads are for personal listening, and putting a track in a game you sell requires a per-track license from Jamendo Licensing, their paid sync program. Treat it as a paid source with a free preview, not a free source.
+
+Searchable in Cinevva
+
+Jamendo is integrated into the Cinevva Assets panel for background music and soundtracks.
+
+## Character Animations ​
+
+Rig-ready CC0 characters from KayKit, Quaternius, PolygonalMind and Kenney that pair with these animation libraries. Grab one from the asset library.
+
+### Mixamo ​
+
+Best for: Professional character animations
+
+Websitemixamo.com
+
+LicenseFree for commercial use, no redistribution of raw files
+
+AssetsThousands of animations plus stock characters
+
+FormatsFBX
+
+AccountAdobe account required
+
+Reliability note (September 2026)
+
+Mixamo is still online and free, but Adobe has not actively maintained it. Since a mid-2025 outage the account page and auto-rigger have been intermittently broken, outage threads kept appearing on Adobe's Mixamo forum into 2026, and Adobe support has told users it is effectively unsupported. It has not been shut down, but treat it as a fragile source: download and back up the animations you need rather than relying on it long-term. For auto-rigging specifically, Cinevva's browser Auto Rigger covers humanoids and quadrupeds, and the open MIT-licensed UniRig model is worth watching as a self-hosted replacement.
+
+Strengths:
+
+- Professional quality animations
+
+- Retargetable to custom characters
+
+- Huge animation library
+
+- Also has rigged characters
+
+Categories:
+
+- Locomotion (walk, run, jump)
+
+- Combat (punch, kick, sword)
+
+- Dance
+
+- Gestures
+
+- Actions (sit, climb, grab)
+
+- Reactions (hit, death, fall)
+
+Workflow:
+
+- Create free Adobe account
+
+- Upload your character or use theirs
+
+- Browse/preview animations
+
+- Download as FBX
+
+- Convert to GLTF for web
+
+## Shaders & Effects ​
+
+### Shadertoy ​
+
+Best for: GLSL shader inspiration and effects
+
+Websiteshadertoy.com
+
+LicenseVarious (check each)
+
+AssetsA huge community archive of shaders
+
+FormatGLSL source code
+
+Strengths:
+
+- Mind-blowing visual effects
+
+- Learn shader techniques
+
+- Real-time preview
+
+- Active community
+
+Popular categories:
+
+- Raymarching/fractals
+
+- Post-processing effects
+
+- Procedural textures
+
+- Particle systems
+
+- Water/fire/smoke
+
+Note: Shaders need adaptation for Three.js/WebGL use.
+
+### Three.js Examples ​
+
+Best for: Ready-to-use Three.js code
+
+Websitethreejs.org/examples
+
+LicenseMIT
+
+Assets580+ examples (588 in the examples index, September 2026)
+
+FormatJavaScript source
+
+Strengths:
+
+- Official examples
+
+- Copy-paste ready
+
+- Well documented
+
+- Cover all features
+
+Useful examples:
+
+- Post-processing effects
+
+- Custom shaders
+
+- Physics integration
+
+- Model loaders
+
+- Animation systems
+
+### pmndrs/vanilla ​
+
+Best for: Three.js materials and effects
+
+Websitegithub.com/pmndrs/vanilla
+
+LicenseMIT
+
+AssetsA set of ready-made materials and effects
+
+Package@pmndrs/vanilla
+
+Includes:
+
+- MeshReflectorMaterial
+
+- MeshDistortMaterial
+
+- MeshWobbleMaterial
+
+- Caustics
+
+- Sparkles
+
+- Soft shadows
+
+## Generating Assets with AI ​
+
+By 2026, generating an asset is often faster than hunting for the right free one. A few options worth knowing:
+
+- 3D models: Meshy and Tripo turn text or an image into a textured, riggable mesh. Meshy's free-tier outputs are CC BY 4.0 (commercial use with attribution, per its pricing page), while Tripo's commercial rights come with paid plans, so check each tool's terms. Open, self-hostable options include Tencent's Hunyuan3D 2.1, Microsoft's MIT-licensed TRELLIS.2 (December 2025), and Roblox's open-sourced Cube 3D. Note that Hunyuan3D 2.1's license excludes the EU, UK, and South Korea, so check terms before shipping. Our best AI 3D model generators guide compares all of these on output quality, topology, and licensing.
+
+- Textures and images: open image models like FLUX.2 and Qwen-Image generate tileable textures and concept art, and the freely-commercial weights are the FLUX.2 klein 4B (Apache 2.0) and Qwen-Image variants.
+
+- Audio: Stable Audio 3.0 (May 2026, with open-weight Small-SFX, Small-Music, and Medium models under the Stability Community License) and the MIT-licensed ACE-Step 1.5 (February 2026) cover music and SFX with open weights, while ElevenLabs is the strongest hosted option (commercial rights on paid plans).
+
+The licensing on AI-generated assets is still settling, so confirm the model's output-rights terms before using anything commercially. For the full rundown of which models to use, see our best open-source generative AI models for games guide. Cinevva has text-to-3D, text-to-image, music, sound effects, and skybox generation built in, so you can generate and drop assets straight into your game without leaving the editor.
+
+## Asset Type Cheat Sheet ​
+
+### I need a spaceship ​
+
+- Quick & easy: Kenney Space Kit (CC0)
+
+- Stylized: Quaternius Ultimate Spaceships (CC0)
+
+- Professional stylized: Synty POLYGON Sci-Fi (Royalty-Free, paid)
+
+- Detailed: Sketchfab search "spaceship downloadable" (check license)
+
+### I need a consistent art style for my whole game ​
+
+- Synty POLYGON - All packs share the same aesthetic, mix and match freely
+
+- Kenney - CC0, cohesive game-ready style within packs
+
+- Quaternius - CC0, cute low-poly style
+
+### I need realistic textures ​
+
+- Poly Haven - Best quality, CC0
+
+- AmbientCG - More variety, CC0
+
+### I need sound effects ​
+
+- Kenney Audio Packs - Quick game sounds, CC0
+
+- Freesound - Specific sounds, various licenses
+
+### I need character animations ​
+
+- Mixamo - Professional quality, requires an Adobe account (but see the 2026 reliability note above, and back up what you download)
+
+- Quaternius Universal Animation Library - 250+ CC0 clips on a retargetable humanoid rig, or retarget them in the browser
+
+### I need pixel art ​
+
+- itch.io - Filter by "pixel-art" and "Free"
+
+- OpenGameArt - 2D Art category
+
+- Kenney - 2D packs
+
+### I need UI elements ​
+
+- Kenney UI Pack - Complete set, CC0
+
+- itch.io - Search "UI" or "GUI"
+
+### I need a wide variety of random models ​
+
+- CGTrader - Filter by "Free", huge variety
+
+- TurboSquid - Professional quality, check license type
+
+- Sketchfab - 4M+ models, filter by downloadable
+
+## License Guide ​
+
+### CC0 (Public Domain) ​
+
+- ✅ Use commercially
+
+- ✅ Modify
+
+- ✅ No attribution needed
+
+- ✅ No restrictions
+
+Providers: Poly Haven, Kenney, Quaternius, AmbientCG
+
+### Royalty-Free License ​
+
+- ✅ Use commercially (in your games/apps)
+
+- ✅ Modify and adapt
+
+- ✅ No ongoing royalties
+
+- ❌ Cannot resell the raw model files
+
+- ❌ Cannot let users extract the model
+
+Providers: Synty POLYGON, CGTrader, TurboSquid
+
+Note: "Royalty-Free" means you pay once (or get it free) and can use it without paying per-use fees. It does NOT mean the asset is public domain.
+
+### CC-BY (Attribution) ​
+
+- ✅ Use commercially
+
+- ✅ Modify
+
+- ⚠️ Must credit the author
+
+- ✅ Otherwise unrestricted
+
+Providers: Many Sketchfab, BlendSwap, OpenGameArt
+
+### CC-BY-SA (ShareAlike) ​
+
+- ✅ Use commercially
+
+- ✅ Modify
+
+- ⚠️ Must credit author
+
+- ⚠️ Derivatives must use same license
+
+### CC-BY-NC (Non-Commercial) ​
+
+- ❌ Cannot use commercially
+
+- ✅ Can use in free games
+
+- ⚠️ Check if your game has ads/IAP
+
+### Editorial Use Only ​
+
+- ❌ Cannot use commercially
+
+- ✅ News, education, commentary only
+
+- ⚠️ Common on TurboSquid for branded items
+
+Tip: When possible, prefer CC0 to avoid attribution requirements in your game credits. Royalty-Free is also safe for commercial games.
+
+## Workflow Tips ​
+
+### 1. Check the license first ​
+
+Before downloading, verify the license allows your intended use.
+
+### 2. Optimize for web ​
+
+- Keep models under 100K polygons
+
+- Use compressed textures (JPG for diffuse, PNG for transparency)
+
+- Audio: Use MP3 or OGG, not WAV for production
+
+- Run heavy models through a GLB optimizer to compress geometry and resize textures before you ship
+
+### 3. Organize your assets ​
+
+```
+assets/
+├── models/
+│   ├── characters/
+│   └── props/
+├── textures/
+│   ├── environment/
+│   └── ui/
+├── audio/
+│   ├── music/
+│   └── sfx/
+└── sprites/
+```
+
+### 4. Keep attribution records ​
+
+Even for CC0, it's nice to track where assets came from:
+
+```
+CREDITS.md
+- Spaceship model: Quaternius (CC0)
+- Wood texture: Poly Haven (CC0)
+- Laser sound: Freesound user "xyz" (CC-BY)
+```
+
+### 5. Test performance ​
+
+Load assets in your game early to check:
+
+- File sizes (affects load time)
+
+- Polygon counts (affects FPS)
+
+- Texture resolutions (affects memory)
+
+You can read all three off a downloaded model in a glTF inspector before it ever reaches your project.
+
+## Summary Table ​
+
+ProviderTypesLicenseBest ForIn Cinevva
+
+Poly HavenModels, Textures, HDRIsCC0Professional quality✅
+
+KenneyModels, Sprites, Audio, UICC0Game-ready assets✅
+
+QuaterniusModelsCC0Stylized low-poly✅
+
+Poly Pizza / IcosaModelsCC-BY / CC0Low-poly, Google Poly archive-
+
+Synty POLYGONModels, CharactersRoyalty-FreeConsistent stylized art✅
+
+SketchfabModelsVariousWide variety✅
+
+BlenderKitModels, Materials, HDRIsRoyalty-Free / CC0Big in-app library✅
+
+Fab (Epic)Models, Materials, VFX, AudioStandard / CCFree Megascans, game-ready assets-
+
+CGTraderModelsRoyalty-FreeMarketplace variety✅
+
+AmbientCGTextures, HDRIsCC0PBR materials✅
+
+OpenGameArt2D, Audio, TexturesVariousCommunity content✅
+
+FreesoundAudioVariousSound effects✅
+
+Sonniss GDCAudioRoyalty-FreePro sound effects in bulk✅
+
+JamendoMusicCC personal / paid syncDiscovering music (paid for commercial)✅
+
+TurboSquidModelsRoyalty-FreeProfessional quality-
+
+MixamoAnimationsFreeCharacter animations-
+
+itch.ioSprites, VariousVariousIndie art styles-
+
+BlendSwapBlender ModelsVariousComplex models-
+
+Three.js ExamplesCode/ShadersMITThree.js features-
+
+ShadertoyShadersVariousVisual effects-
+
+The providers marked ✅ are searchable directly through Cinevva's integrated asset library. Open the Assets panel to search across all of them at once. The rest are external sources worth bookmarking for assets Cinevva doesn't index yet.
+
+## Common Questions ​
+
+### Where can I find free 3D models for games? ​
+
+Poly Haven, Kenney, and Quaternius are the best starting points for free, game-ready 3D models, all under CC0 so you can use them commercially with no attribution. For more variety, Sketchfab and BlendSwap have huge libraries under mixed licenses. Always check the license on the individual model before shipping.
+
+### Are free game assets okay to use in commercial games? ​
+
+Most are, but it depends on the license. CC0 assets (Poly Haven, Kenney, Quaternius, AmbientCG) are public domain and free for commercial use with no attribution. CC-BY requires crediting the creator. CC-BY-NC and Editorial-Only assets cannot be used in commercial games. The License Guide section above breaks down each one.
+
+### What is the best site for free game sound effects? ​
+
+Freesound has the largest library of free sound effects, though licenses vary per clip, so check each one. Kenney offers smaller but fully CC0 audio packs that are safe for any commercial project with zero attribution requirements.
+
+### Where can I get free character animations? ​
+
+Mixamo is the go-to source for free character animations and auto-rigging. Upload or pick a character, choose from thousands of motion-capture animations, and export them ready for your engine, all free with an Adobe account. The Quaternius Universal Animation Library is the CC0 alternative, with 250+ retargetable clips and no redistribution limits. If you'd rather stay in the browser and keep everything CC0, our Auto Rigger fits the skeleton and our character animation library retargets 260 free clips onto your own rigged model.
+
+### Which free game asset sites are CC0? ​
+
+Poly Haven, Kenney, Quaternius, KayKit, and AmbientCG publish everything under CC0, so nothing from them needs attribution even in a commercial game. Freesound is about 52% CC0 as of September 2026 and OpenGameArt, Sketchfab, and BlenderKit each have a CC0 filter, so you can restrict those to CC0 results too. Everything else on this page (itch.io packs, Fab, CGTrader, TurboSquid, Mixamo) is per-item or royalty-free rather than CC0, which is fine for shipping a game but not for redistributing the files.
+
+Try it right nowOr describe the game and get the assets placed for you
+
+Cinevva searches free CC0 packs and drops the props into a playable scene.
+
+🎲 Another idea
+
+Build it free →Free, runs in your browser, nothing to install.
+
+## Related ​
+
+- Free game assets by category: 35 browsable pages of CC0 and Creative Commons models, textures, sprites, sounds and HDRIs
+
+- Best Free 3D Model Sites for Games: the 3D sources in depth
+
+- Sketchfab vs Poly Haven vs Kenney: the three big free 3D sources head to head
+
+- Free 2D Sprites, Pixel Art and Tilesets: the 2D sources in depth
+
+- Free PBR Textures, Materials and HDRIs: the texture sources in depth
+
+- Free Sound Effects and Music for Games: the audio sources in depth
+
+- Free Character Animations and Auto-Rigging: Mixamo and its alternatives
+
+- Best AI 3D Model Generators: generate models instead of searching
+
+- Best AI Asset Generators for Games: the full generation pipeline across 3D, textures, and audio
+
+- 100 AI Game Prompt Ideas You Can Build in One Click: steal an idea and have it playable in about a minute
+
+- Game Asset Licenses Explained: understanding CC0, CC-BY, Royalty-Free, and other licenses
+
+- Online Game Development Courses: courses on 3D modeling in Blender and game art
+
+- Pixel art rendering: rendering sprite sheets and pixel art in the browser
+
+- Streaming asset loading: loading and caching game assets progressively
+
+- Three.js + USDC in the Browser: loading USD 3D assets in Three.js
+
+AI 3D model generators · Web game engines · Game prompt ideas · Free 2D sprites · 2D game engines · Auto rigger · WebGL test
+Community · Q&A Forum · FAQ · AI Content · Contact · Privacy · Terms · Cookies · DMCA
+
+Copyright © 2024-present Cinevva
+
+Share

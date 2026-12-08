@@ -1,0 +1,7 @@
+﻿node.exe : ✗ AI_GATEWAY_API_KEY not set. Set the AI_GATEWAY_API_KEY environment variable to enable chat.
+No C:\Users\ck\AppData\Roaming\npm\agent-browser.ps1:24 caractere:5
++     & "node$exe"  "$basedir/node_modules/agent-browser/bin/agent-brow ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (✗ AI_GATEWAY_AP...to enable chat.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

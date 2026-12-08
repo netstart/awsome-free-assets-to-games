@@ -1,0 +1,7 @@
+﻿node.exe : ✗ Read failed with HTTP 404
+No C:\Users\ck\AppData\Roaming\npm\agent-browser.ps1:24 caractere:5
++     & "node$exe"  "$basedir/node_modules/agent-browser/bin/agent-brow ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (✗ Read failed with HTTP 404:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

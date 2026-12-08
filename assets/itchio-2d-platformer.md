@@ -14,6 +14,7 @@
 |-------|-------|---------|------|------|
 | **Free Platformer - Retro Lines - 16x16 Assets Tileset (CC0, Free)** | VEXED | **CC0** | Tileset 16×16 para platformer | <https://itch.io/game-assets/free/tag-platformer> (buscar "Retro Lines") |
 | **Simple Platformer - Paper Pixels - 8x8 Asset Pack (CC0, Free, Tileset)** | VEXED | **CC0** | Tileset 8×8 para platformer | <https://itch.io/game-assets/free/tag-platformer> (buscar "Paper Pixels") |
+| **Four Seasons Platformer Sprites (CC0, Free)** | Kevin's Mom's House | **CC0** | 25 sprite sheets, 1000+ frames (mushroom, bee, cactus, beach ball, bomb, balloon, brickhead; 24×24/32×32/32×48/48×48) | <https://kevins-moms-house.itch.io/four-seasons-platformer-sprites> |
 
 ---
 

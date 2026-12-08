@@ -131,6 +131,16 @@ PALAVRAS-CHAVE: itch.io, Platformer, Tiny RPG Character Asset Pack 02, Zerie, 20
 - https://jik-a-4.itch.io/metrocity-free-topdown-character-pack (MetroCity - Free Top Down Character Pack — **CC0**: Creative Commons Zero v1.0 Universal; autor confirmou uso comercial)
 - https://styloo.itch.io/mari (Mari Character — **CC0**: Creative Commons Zero v1.0 Universal)
 
+### itch.io — Novos personagens (tag Characters, verificados em 07/11/2026 — índice bruto de 5.434 assets gratuitos)
+
+- https://rgsdev.itch.io/hand-drawn-square-characters-animated-8-directions-top-down-free-cc0 (Hand-Drawn Square Characters Animated 8 Directions Top Down free cc0 — **CC0**: uso comercial livre, sem atribuição)
+- https://rottingpixels.itch.io/2d-platformer-characters-pack-16x32free (2D Platformer Characters Pack [16x32][FREE] — **Licença custom comercial**: free + comercial, modificação permitida, crédito não necessário)
+- https://elie-automata.itch.io/basic-hero-free-2d-pixel-art (100% FREE BASIC HERO — Free 2D Pixel Art — **Licença custom comercial**: free para projetos pessoais e comerciais, não NFT/revenda, crédito não obrigatório)
+- https://potat0master.itch.io/free-character-sprite-for-visual-novels (Free Character Sprite for Visual Novels (Keiko) — **Royalty-Free License**: pessoal e comercial, crédito não necessário, edição permitida)
+- https://gelgel.itch.io/isometric-modern-character (FREE Isometric Modern Character — **Licença custom comercial**: projetos pessoal e comercial)
+- https://pixeline-k.itch.io/pixel-art-creature-animal-peacock-free (Pixel Art Creature Animal Peacock [FREE] — **Licença custom comercial**: pessoal e comercial, não revenda/redistribuição de objetos físicos)
+- https://paledwisp.itch.io/free-anime-maiden-3d ([FREE] 3D Anime Maiden — **Licença custom comercial**: uso comercial OK, modificação OK, não redistribuir/revender)
+
 ### itch.io — Novos personagens (pesquisados em 23/10/2026, páginas 7-12 da tag Characters)
 
 - https://solaarnoble.itch.io/free-gobbos (FREE Goblin Monsters — **Licença custom comercial**: uso pessoal e comercial, crédito não obrigatório mas apreciado)

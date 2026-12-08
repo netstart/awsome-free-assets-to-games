@@ -1,0 +1,574 @@
+﻿Skip to content
+
+Cinevva
+
+SearchK
+
+Main Navigation HomeArenaArcadeAssetsEngineToolsRadioCommunity
+
+Learn
+
+About
+
+Tutorials
+
+Guides
+
+Blog
+
+Devlog
+
+News
+
+Signals
+
+Press
+
+Documentary
+
+For Creators
+
+Q&A Forum
+
+English
+
+简体中文
+
+한국어
+
+हिन्दी
+
+Português (Brasil)
+
+Español
+
+Français
+
+Türkçe
+
+Bahasa Indonesia
+
+Deutsch
+
+English
+
+简体中文
+
+한국어
+
+हिन्दी
+
+Português (Brasil)
+
+Español
+
+Français
+
+Türkçe
+
+Bahasa Indonesia
+
+Deutsch
+
+Appearance
+
+Return to top
+
+On this page
+
+Published Jun 23, 2026Updated Sep 6, 2026
+
+# Free Sound Effects and Music for Games (2026) ​
+
+Last updated: September 2026.
+
+The best free sound effects for games come from Freesound (over 730,000 sounds, about half of them CC0), Kenney's CC0 audio packs, and the Sonniss GDC bundle (7 GB of royalty-free studio SFX a year), while Pixabay Music and Incompetech cover free music with and without a credit line. Audio is half of how a game feels, and you don't need a budget to get it. The licenses vary a lot, though, and a few popular sites are non-commercial only, which can quietly sink a game you plan to sell. Here's where to look in 2026 and exactly what you can ship.
+
+An overview of free and paid sources for game sound effects and music.
+
+## Quick Reference ​
+
+NeedBest SourceLicenseAttribution
+
+SFX in bulk, studio gradeSonniss GDC bundleRoyalty-freeNo
+
+One specific soundFreesound (CC0 filter)CC0No
+
+Cohesive game-ready SFXKenneyCC0No
+
+Quick UI and casual SFXMixkitMixkit free licenseNo
+
+Background music, zero frictionPixabay MusicPixabay Content LicenseNo
+
+Big soundtrack varietyIncompetechCC-BY 4.0Yes
+
+Chiptune and RPG musicOpenGameArtCC0 / CC-BY per itemDepends
+
+Styled themed packsitch.ioPer pack, often CC0Depends
+
+Huge SFX library, credit OKZapSplatZapSplat StandardYes
+
+Custom generated audioCinevva SFX and Music toolsYours to useNo
+
+## The safest CC0 picks (no attribution, commercial-safe) ​
+
+If you want zero license homework, start here. Kenney audio is fully CC0 with clean game-ready UI clicks, impacts, and retro SFX. Pixabay Music is free under the Pixabay Content License with commercial use and no attribution (you can't resell the standalone file, but shipping it in your game is fine). The Sonniss GDC bundle is royalty-free for commercial use with no attribution, and a decade of past bundles is still downloadable alongside the new one. And both Freesound and OpenGameArt host CC0 content behind a license filter, so filter for it and you're safe. If you'd rather browse than filter, our footstep, UI, explosion, gun and ambient pages are pre-filtered to commercial-safe sounds.
+
+## Sound effects ​
+
+### Freesound ​
+
+Best for: Specific one-off effects and field recordings
+
+Websitefreesound.org
+
+LicensePer sound: CC0, CC-BY, or CC-BY-NC (plus a legacy Sampling+ set)
+
+AssetsOver 730,000 sounds, about 52% of them CC0
+
+FormatsWAV, MP3, FLAC, OGG (varies per upload)
+
+AttributionNone for CC0, required for CC-BY, CC-BY-NC is not commercial-safe
+
+Strengths:
+
+- The largest free SFX library on the web, still growing in 2026
+
+- Advanced search filters by license, so you can restrict results to CC0
+
+- Field recordings and oddball sounds you won't find in curated packs
+
+The catch is that licenses are per-sound, so check each file before you ship. CC0 needs no credit, CC-BY needs a credit line, and CC-BY-NC is off-limits for a game you sell. The good news is that CC0 is now the majority: as of September 2026 Freesound's license filter shows about 381,000 CC0 sounds out of 734,000, and CC0 made up 72% of everything uploaded in 2025 per Freesound's 2025 in numbers post. Freesound's CC0 catalog is also searchable directly inside Cinevva's asset search, pre-filtered so everything you import is commercial-safe.
+
+### Kenney audio ​
+
+Best for: Cohesive, game-ready SFX with zero license friction
+
+Websitekenney.nl
+
+LicenseCC0 (Public Domain)
+
+Assets10 audio packs (UI, impacts, sci-fi, RPG, casino, jingles, voiceovers)
+
+FormatsWAV, game-ready
+
+AttributionNone
+
+Strengths:
+
+- Everything is CC0, so there's nothing to track or credit
+
+- Sounds within a pack share a style, so your game sounds consistent
+
+- Covers the basics every game needs: clicks, confirms, impacts, jingles
+
+Grab the Interface Sounds and Impact Sounds packs first. Between those two you've covered most of what a small game needs, and the Music Jingles pack handles win/lose stingers.
+
+### Sonniss GDC bundle ​
+
+Best for: Studio-grade SFX in bulk
+
+Websitesonniss.com/gameaudiogdc
+
+LicenseRoyalty-free, commercial use, unlimited projects for life
+
+Assets2026 bundle is 7.47 GB across 347 WAV files, plus every bundle back to 2015 in the archive
+
+FormatsWAV (high sample rates)
+
+AttributionNone
+
+Strengths:
+
+- Professional sound-design libraries donated by commercial vendors
+
+- A new bundle drops every year around GDC (the 2026 one landed in March)
+
+- The archive of past bundles stays downloadable indefinitely
+
+The 2026 edition at gdc.sonniss.com is "7.47GB+ of Sound Effects" in 347 files, every one a sample from a full library in the Sonniss store, and you can grab it with no account through direct links, Google Drive mirrors, or a torrent. The archive page still hosts the 2015 to 2024 bundles too. Two restrictions from Sonniss's own terms: using the sounds for AI/ML training "is strictly prohibited", and you can't redistribute them "as standalone files or in sound effect libraries", though you "can absolutely sell them as part of your finished game". The files are big, so plan to download, pick what you need, and transcode to OGG before shipping.
+
+### ZapSplat ​
+
+Best for: A broad everyday SFX library when you can include a credit
+
+Websitezapsplat.com
+
+LicenseZapSplat Standard License (free tier), some sounds CC-BY
+
+AssetsTens of thousands of SFX across categories
+
+FormatsMP3 free, WAV with the paid Gold tier
+
+AttributionRequired on the free tier
+
+Strengths:
+
+- Unlimited free downloads for personal and commercial projects
+
+- The credit requirement is simple and games are explicitly covered
+
+- Gold membership removes attribution and keeps sounds licensed for life
+
+The required credit for a game is a line like "Sound effects obtained from zapsplat.com" on your credits screen or the game's page. Sounds downloaded while a Gold subscription is active stay attribution-free forever, even after you cancel.
+
+### Mixkit ​
+
+Best for: Quick, polished UI and casual-game sounds with no sign-up
+
+Websitemixkit.co
+
+LicenseMixkit Sound Effects Free License
+
+AssetsCurated SFX and stock music categories, including a dedicated game section
+
+FormatsMP3 and WAV
+
+AttributionNone
+
+Strengths:
+
+- Explicitly allows commercial use including video games, no attribution
+
+- No account needed, you just download
+
+- Curated quality, so less digging than the big libraries
+
+Mixkit's music and sound effects sit under separate free licenses, so skim both if you take from both catalogs. The selection is smaller than Freesound or ZapSplat, but everything is clean and usable as-is.
+
+### OpenGameArt audio ​
+
+Best for: Chiptune, RPG music, and retro SFX made by game people for games
+
+Websiteopengameart.org
+
+LicensePer item: CC0, CC-BY, OGA-BY, or GPL
+
+AssetsThousands of music tracks and SFX packs
+
+FormatsOGG, WAV, MP3, tracker formats
+
+AttributionNone for CC0, required for CC-BY and OGA-BY
+
+Strengths:
+
+- Music written specifically for games, so tracks loop and fit genres
+
+- License filter in search, easy to restrict to CC0
+
+- Community collections gather the best CC0 audio in one place
+
+Two license notes: OGA-BY is OpenGameArt's own attribution license, similar to CC-BY but friendlier to games behind DRM. GPL-licensed audio is legally awkward in a closed-source game, so prefer the CC options.
+
+### itch.io audio packs ​
+
+Best for: Themed packs with a strong art direction
+
+Websiteitch.io/game-assets/free/tag-audio
+
+LicensePer pack, set by each creator (many CC0 or royalty-free)
+
+AssetsOver 1,000 free audio-tagged packs (1,046 as of September 2026)
+
+FormatsWAV, OGG, MP3 (varies per pack)
+
+AttributionDepends on the pack, read each page
+
+Strengths:
+
+- Indie composers publish full genre-matched packs (synthwave, fantasy RPG, horror)
+
+- Many packs are pay-what-you-want, so free now and tippable later
+
+- Pack pages state terms in plain language
+
+There's no site-wide license on itch.io, the creator sets terms per pack, so read the description before shipping. Most popular packs say "free for commercial use" outright, and many are CC0.
+
+## Music ​
+
+### Incompetech (Kevin MacLeod) ​
+
+Best for: Complete background tracks across almost every mood
+
+Websiteincompetech.com
+
+LicenseCC-BY 4.0, paid no-attribution license available
+
+AssetsOver 2,000 full tracks
+
+FormatsMP3
+
+AttributionRequired, exact credit line provided per track
+
+Strengths:
+
+- One of the largest single-composer free music catalogs anywhere
+
+- Searchable by genre, mood, and tempo
+
+- The license is one clear rule instead of per-track roulette
+
+The required credit is the full line: "Music by Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0". If you can't show credits, a paid no-attribution license starts at $30 for a single song, with cheaper per-song pricing when you license several at once. Still free with attribution in 2026, nothing has changed there.
+
+### Pixabay Music ​
+
+Best for: Zero-friction commercial-safe background music
+
+Websitepixabay.com/music
+
+LicensePixabay Content License (pre-2019 uploads are CC0)
+
+AssetsLarge searchable catalog of tracks and loops
+
+FormatsMP3
+
+AttributionNone
+
+Strengths:
+
+- Commercial use with no attribution and no account hoops
+
+- Good coverage of loops and genre background beds
+
+- Sound effects live on the same site under the same license
+
+The Content License forbids reselling the file on a standalone basis and using content that shows trademarks or logos to promote goods, but embedding a track in your game is exactly the intended use. It stays the easiest "just give me music" pick.
+
+### Purple Planet ​
+
+Best for: Mood-organized soundtrack music with a simple credit
+
+Websitepurple-planet.com
+
+LicenseFree with attribution, paid license removes the credit
+
+AssetsOriginal tracks by Chris Martyn and Geoff Harvey, organized by mood
+
+FormatsMP3 free, higher-quality files with paid licenses
+
+AttributionRequired on the free tier: "Music: https://www.purple-planet.com"
+
+Strengths:
+
+- Their terms explicitly allow games you sell and distribute yourself
+
+- Tracks are grouped by emotion, which makes soundtrack hunting fast
+
+- The credit can live on your credits screen or the game's store page
+
+Broader commercial uses like ads and broadcast need one of their paid licenses, which also drop the attribution requirement. For a typical indie game, the free tier plus a credit line covers you.
+
+### Uppbeat ​
+
+Best for: Content-creator music, weaker for shipped games
+
+Websiteuppbeat.io
+
+LicenseUppbeat free plan, per-download credit code
+
+AssetsCurated modern catalog (25% of it on the free plan)
+
+FormatsMP3
+
+AttributionRequired on the free plan
+
+The free plan now gives 3 downloads a month and the license language targets social platforms, livestreams, podcasts, and websites rather than downloadable games, so read the terms carefully before building a soundtrack on it. It's great for your game's trailer and devlogs. For music inside a commercial game, the sources above are safer.
+
+### Free Music Archive ​
+
+Best for: Deep genre digging when you're willing to check each license
+
+Websitefreemusicarchive.org
+
+LicensePer track: CC0, CC-BY, CC-BY-SA, and many NC variants
+
+AssetsHuge cross-genre catalog of real artists
+
+FormatsMP3
+
+AttributionDepends on the track's CC license
+
+FMA is alive and well in 2026 under Tribe of Noise. The catch hasn't changed: many tracks are non-commercial or share-alike, so filter by license and read the track page before shipping. Their paid arm, Tribe of Noise PRO, licenses tracks for commercial projects including games at around 45 euro per song.
+
+### Jamendo ​
+
+Best for: Discovering music, not for free commercial use
+
+Websitejamendo.com
+
+LicenseCC for personal listening, paid sync license for commercial projects
+
+AssetsLarge independent-artist catalog
+
+FormatsMP3
+
+Attributionn/a for commercial use (paid license required)
+
+Jamendo trips people up. The free downloads are for personal use, and most tracks carry non-commercial CC terms. Putting a track in a game you sell requires a per-track license from Jamendo Licensing, their paid sync program. Treat it as a paid source with a free preview, not a free source.
+
+## Watch the license traps ​
+
+A few popular sources are not safe for commercial games:
+
+- BBC Sound Effects archive is free but its RemArc license is non-commercial only. Use it for prototypes and student projects, not games you sell.
+
+- Jamendo free downloads are personal-use only, as covered above. Commercial use means buying a sync license.
+
+- Uppbeat's free plan is written for social content, not downloadable games, so don't assume it covers your build.
+
+- Internet Archive audio varies wildly per item, with some uploaded without rightsholder consent. Check the rights field on each item, it's the highest-risk source here.
+
+## Audio formats for web games ​
+
+If your game runs in a browser, format choice affects both file size and whether loops actually loop.
+
+FormatSize at good qualityBrowser supportUse it for
+
+OGG VorbisSmallEverywhere, Safari since 18.4 (2025)Music and SFX, your default
+
+MP3Slightly largerUniversal, including old SafariFallback, one-shot sounds
+
+Opus (WebM/OGG)SmallestModern browsers, Safari support is recentLong music at low bitrates
+
+WAVHugeUniversalTiny UI blips only, if at all
+
+Safari finally added native OGG Vorbis support in version 18.4, so as of 2026 you can ship OGG alone for most audiences. If your analytics show older iOS traffic, provide an MP3 fallback with the <audio> element's multiple-source pattern or a library like Howler.js.
+
+### Looping music without gaps ​
+
+MP3 is the wrong format for loops. The encoder pads the start and end of every file with a few milliseconds of silence, so an MP3 loop clicks or stutters at the seam. Use OGG for anything that repeats. For sample-accurate loops, decode the file with the Web Audio API (decodeAudioData into an AudioBufferSourceNode with loop = true), which repeats with no gap at all. Trim silence off both ends of the file and cut the loop on a musical bar boundary so the seam is inaudible.
+
+### Normalizing volume ​
+
+Free sounds come from different sources at wildly different loudness. Before shipping, pull everything into an editor like Audacity and normalize: music beds around -14 to -16 LUFS, sound effects peaking a decibel or two below full scale so several playing at once don't clip. In code, route everything through one master gain node so a single volume slider controls the whole mix.
+
+### Keeping total audio weight down ​
+
+Audio quietly becomes the heaviest part of a browser game. Encode music at 96 to 128 kbps OGG (players won't hear the difference over gameplay), export SFX in mono, and prefer one 60-second loop over a 4-minute track. Stream long music through an <audio> element instead of decoding it into memory, and reserve Web Audio buffers for short SFX that need low latency. A complete small game's audio can sit comfortably under 5 MB.
+
+## Generate audio with AI ​
+
+The other way to get free game audio in 2026 is to generate it. Open models cover both halves now: Stable Audio 3.0 (May 2026) ships a dedicated Small-SFX model plus Small-Music and Medium as open weights under the Stability Community License, free to use commercially below $1M in annual revenue, and ACE-Step 1.5 (February 2026) generates full songs under an MIT license. ElevenLabs is the strongest hosted option, with commercial rights on paid plans. Our open generative AI models guide compares them.
+
+One licensing note: under current US Copyright Office guidance, purely AI-generated audio isn't copyrightable on its own, so nobody can claim ownership over your generated SFX, but you also can't stop others from using identical output. What matters practically is the provider's terms, so confirm you have commercial usage rights before shipping.
+
+Cinevva has both built in, free to try. Generate sound effects from a text description (a laser zap, a door creak, a coin pickup) or generate original songs with vocals and instrumentals for your soundtrack. And if you'd rather use recorded sounds, Freesound's CC0 catalog is wired into Cinevva's asset search, so you can search and drop commercial-safe audio straight into a game.
+
+## License quick reference ​
+
+SourceLicenseAttributionCommercial-safe
+
+Kenney audioCC0No✅
+
+Pixabay MusicPixabay Content LicenseNo✅
+
+Sonniss GDCRoyalty-freeNo✅
+
+MixkitMixkit free licenseNo✅
+
+FreesoundPer-sound (CC0/CC-BY/NC)Depends✅ (check each)
+
+OpenGameArtPer-item (CC0/CC-BY/OGA-BY)Depends✅ (check each)
+
+itch.io packsPer-packDepends✅ (check each)
+
+IncompetechCC-BY 4.0Yes✅
+
+ZapSplat (free)StandardYes✅
+
+Purple Planet (free)Attribution licenseYes✅
+
+Uppbeat (free)Free tierYesLimited
+
+Free Music ArchivePer-track CCDepends⚠️ many NC tracks
+
+JamendoCC personal / paid syncn/a❌ without paid license
+
+BBC Sound EffectsRemArcn/a❌ non-commercial
+
+Internet ArchiveVariesVaries⚠️ verify each
+
+## Common Questions ​
+
+### Where can I get free sound effects for games? ​
+
+Freesound has the largest library with over 730,000 sounds (licenses vary per sound, filter for CC0), Kenney offers fully CC0 audio packs with no attribution, and the Sonniss GDC bundle gives you professional royalty-free SFX in bulk. For commercial games, prefer CC0 or clearly royalty-free sources and check each file's license.
+
+### Where can I find CC0 game sound effects? ​
+
+Three places cover most needs. Kenney's ten audio packs (Interface Sounds, Impact Sounds, RPG Audio, Sci-fi Sounds, Music Jingles and more) are entirely CC0. Freesound has about 381,000 CC0 sounds as of September 2026, reachable by ticking "Creative Commons 0" in the license filter. OpenGameArt's advanced search has a CC0 checkbox for its music and SFX. All three need no attribution, and our footstep, door, water and engine sound pages collect CC0 picks from them by category.
+
+### Are free game sound effects safe for commercial use? ​
+
+Only if the license says so, and the safe ones are easy to spot. CC0 (Kenney, the CC0 half of Freesound, CC0 items on OpenGameArt) and royalty-free bundles like Sonniss GDC can ship in a paid game with no credit. CC-BY sources (Incompetech, CC-BY sounds on Freesound) are fine with a credit line. Anything CC-BY-NC, the BBC Sound Effects archive, and Jamendo's free downloads are not commercial-safe, and "free to download" on a site never means "free to sell", so read the license before you ship, not after.
+
+### How do I filter Freesound to CC0 sounds only? ​
+
+Run your search on freesound.org, then look at the License section of the filter sidebar on the results page. It lists five options with live counts: "Approved for Free Cultural Works" (CC0 plus CC BY together), "Creative Commons 0", "Attribution", "Attribution NonCommercial", and the legacy "Sampling+". Tick "Creative Commons 0" and every result needs no credit at all, or tick "Approved for Free Cultural Works" if you're happy to add a credits line for CC BY sounds. Freesound's FAQ describes the Free Cultural Works filter as exactly that: sounds under CC-BY or CC0. The filter applies per query, so re-tick it when you start a new search.
+
+### What is the GDC Game Audio Bundle and is it still free? ​
+
+It's Sonniss's yearly giveaway timed to the Game Developers Conference: a collection of professional sound effects donated by commercial libraries, free to download with no account. The 2026 bundle is 7.47 GB of WAV files (347 files) and every bundle since 2015 is still available on the archive page. Per Sonniss, everything is "royalty-free and commercially usable" with no attribution on unlimited projects for life, you just can't repackage the sounds as standalone files or use them for AI training. It's also searchable inside Cinevva's asset library next to Freesound.
+
+### Where can I find free music assets for games? ​
+
+Pixabay Music is the easiest commercial-safe pick with no attribution. Incompetech has over 2,000 Kevin MacLeod tracks under CC-BY 4.0 with a fixed credit line, Purple Planet is free with a credit and explicitly allows games you sell, and OpenGameArt hosts loops written for games under CC0 and CC-BY. Kenney's Music Jingles pack covers stingers. If you'd rather generate a track that fits, Cinevva's music tool writes an original song from a prompt, or you can describe a game and have it scored for you.
+
+### What's the best free music for games? ​
+
+For zero-attribution music, Pixabay Music is the easiest commercial-safe pick. Incompetech offers over 2,000 tracks under CC-BY if you include the credit line, and OpenGameArt has game-specific loops under CC0. Free Music Archive has huge variety but mixed licenses, so check each track. Avoid Jamendo's free downloads for commercial games, since those are personal-use only.
+
+### Can I use Freesound audio in a commercial game? ​
+
+Yes, if the individual sound's license allows it. CC0 sounds are fully commercial-safe with no credit, CC-BY sounds are fine with attribution, and CC-BY-NC sounds are not usable in a game you sell. Freesound's search sidebar filters by license, so tick "Approved for Free Cultural Works" to see only CC0 and CC-BY results and you're clear.
+
+### Do I have to credit Kenney? ​
+
+No. All Kenney assets, including every audio pack, are CC0 public domain, so no attribution is required even in commercial games. Kenney explicitly encourages commercial use. A credit or a donation is a nice gesture, not a legal requirement.
+
+### Is Incompetech music still free? ​
+
+Yes. In 2026 Kevin MacLeod's catalog of over 2,000 tracks is still free under CC-BY 4.0 as long as you include the full credit line with his name, the site, and the license. If you can't display credits, a no-attribution license starts at $30 for one song.
+
+### Do I have to credit free game audio? ​
+
+It depends on the license. CC0, Pixabay-licensed, and Mixkit audio need no credit. CC-BY (like Incompetech), free-tier ZapSplat, and Purple Planet require attribution, usually one line on your credits screen. CC-BY-NC and the BBC RemArc license forbid commercial use entirely. Prefer CC0 to skip attribution management altogether.
+
+### What audio format should web games use? ​
+
+OGG Vorbis. It's small at good quality, it loops without gaps, and every major browser supports it now that Safari added it in version 18.4. Keep an MP3 fallback if you need to support older iOS devices, and avoid MP3 for looping music because encoder padding breaks the loop seam.
+
+### Can I use AI to generate game sound and music? ​
+
+Yes. Open models like Stable Audio 3.0 (open-weight SFX and music models under the Stability Community License) and ACE-Step 1.5 (MIT) generate audio with commercial-friendly licenses, and ElevenLabs is a strong hosted option with commercial rights on paid plans. Cinevva's free SFX and music tools generate game audio from a text prompt. Confirm the provider's output-rights terms before shipping anything commercially.
+
+Try it right nowGet music and sound baked into a game automatically
+
+The AI scores your game while it builds it.
+
+🎲 Another idea
+
+Build it free →Free, runs in your browser, nothing to install.
+
+## Related ​
+
+- Where to Find Free Game Assets: the full asset guide
+
+- Best Free 3D Model Sites for Games: the visual side
+
+- Game Asset Licenses Explained: CC0, CC-BY, royalty-free
+
+- Best Open-Source Generative AI Models for Games: AI audio generation
+
+- How to Launch a Game on itch.io: shipping with those audio packs
+
+- Tone.js game audio: playing audio in the browser
+
+- Free footstep, UI, explosion and ambient sounds: the free library, one category at a time
+
+AI 3D model generators · Web game engines · Game prompt ideas · Free 2D sprites · 2D game engines · Auto rigger · WebGL test
+Community · Q&A Forum · FAQ · AI Content · Contact · Privacy · Terms · Cookies · DMCA
+
+Copyright © 2024-present Cinevva
+
+Share

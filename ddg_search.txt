@@ -1,0 +1,209 @@
+﻿All Regions
+
+Argentina
+
+Australia
+
+Austria
+
+Belgium (fr)
+
+Belgium (nl)
+
+Brazil
+
+Bulgaria
+
+Canada (en)
+
+Canada (fr)
+
+Catalonia
+
+Chile
+
+China
+
+Colombia
+
+Croatia
+
+Czech Republic
+
+Denmark
+
+Estonia
+
+Finland
+
+France
+
+Germany
+
+Greece
+
+Hong Kong
+
+Hungary
+
+Iceland
+
+India (en)
+
+Indonesia (en)
+
+Ireland
+
+Israel (en)
+
+Italy
+
+Japan
+
+Korea
+
+Latvia
+
+Lithuania
+
+Malaysia (en)
+
+Mexico
+
+Netherlands
+
+New Zealand
+
+Norway
+
+Pakistan (en)
+
+Peru
+
+Philippines (en)
+
+Poland
+
+Portugal
+
+Romania
+
+Russia
+
+Saudi Arabia
+
+Singapore
+
+Slovakia
+
+Slovenia
+
+South Africa
+
+Spain (ca)
+
+Spain (es)
+
+Sweden
+
+Switzerland (de)
+
+Switzerland (fr)
+
+Taiwan
+
+Thailand (en)
+
+Turkey
+
+US (English)
+
+US (Spanish)
+
+Ukraine
+
+United Kingdom
+
+Vietnam (en)
+
+Any Time
+
+Past Day
+
+Past Week
+
+Past Month
+
+Past Year
+
+##
+Free Video Game Assets - Pinterest
+
+www.pinterest.com/ideas/free-video-game-assets/945541521279/
+
+Find and save ideas about free video game assets on Pinterest.
+
+##
+Best Free Game Asset Websites for Indie Developers
+
+www.soonlab.ai/blog/free-game-asset-websites/
+
+Find the best free game asset websites for indie developers, including sprites, music, sound effects, UI, backgrounds, textures, and 3D assets, plus licensing tips.
+
+##
+2d Game Assets Free - Pinterest
+
+www.pinterest.com/ideas/2d-game-assets-free/895568314645/
+
+Find and save ideas about 2d game assets free on Pinterest.
+
+##
+Free game assets - Aaron Friesen
+
+frie.dev/blog/2026/07/12/free-game-assets.html
+
+Here's a collection of free/libre game assets I recommend! I've included a ⭐ star next to sites I've personally used assets from, as of writing (to the best of my recollection). This doesn't necessarily mean they're better or worse than others. Also worth noting: most of the original assets I make for my games are freely licensed too!
+
+##
+Game Development Free Resources - GitHub
+
+github.com/teamgravitydev/gamedev-free-resources
+
+This repository offers free assets for game developers, including 2D and 3D art, sound effects, music, and more, all at no cost. - teamgravitydev/gamedev-free-resources
+
+##
+The 15 Best Free HD Game Asset Sites in 2026 - AssetHoard
+
+assethoard.com/blog/where-to-find-free-game-assets-2026
+
+The granddaddy of free game assets. OpenGameArt has been around for over a decade and hosts a massive collection of 2D art, 3D models, music, and sound effects—all under open licences like CC0, CC-BY, or GPL.
+
+##
+Top free game assets tagged 2D and 3D - itch.io
+
+itch.io/game-assets/free/tag-2d/tag-3d
+
+Low Poly 3D and Pixel 2D RPG Game Assets - Devil's Work.shop Free 3D Game Asset Pack for Commercial and Non-Commercial Use.
+
+##
+Free Game Assets — Sprites, 3D Models, Textures & More
+
+www.hackingtons.com/free-game-art
+
+What are game assets? Game assets are all the content that goes into a video game — sprites, tilesets, 3D models, textures, UI elements, icons, fonts, sound effects, and music. Free game assets are released under licenses (like CC0 or CC-BY) that let you use them in your own projects at no cost.
+
+##
+Where to Find Free Game Assets in 2026 (20+ Sources)
+
+app.cinevva.com/guides/game-assets-guide
+
+20+ sources for free game assets in 2026 - 3D models, textures, audio, sprites, animations, and shaders, with licenses explained and what each site is best for.
+
+##
+Free Game Assets: 15 Best Libraries in 2026 - egmatic.com
+
+egmatic.com/blog/free-game-asset-libraries
+
+The game-assets section of itch.io listed 53,641 free packs in late August 2026, which makes it the largest single shelf on this list. The filters do the real work: category (sprites, tilesets, characters, fonts, icons, UI, music, sound effects), resolution (16x16, 32x32), style (pixel art, 1-bit, low-poly, voxel), and license, including a ...
+
+Feedback

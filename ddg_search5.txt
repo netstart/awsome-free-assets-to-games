@@ -1,0 +1,209 @@
+﻿All Regions
+
+Argentina
+
+Australia
+
+Austria
+
+Belgium (fr)
+
+Belgium (nl)
+
+Brazil
+
+Bulgaria
+
+Canada (en)
+
+Canada (fr)
+
+Catalonia
+
+Chile
+
+China
+
+Colombia
+
+Croatia
+
+Czech Republic
+
+Denmark
+
+Estonia
+
+Finland
+
+France
+
+Germany
+
+Greece
+
+Hong Kong
+
+Hungary
+
+Iceland
+
+India (en)
+
+Indonesia (en)
+
+Ireland
+
+Israel (en)
+
+Italy
+
+Japan
+
+Korea
+
+Latvia
+
+Lithuania
+
+Malaysia (en)
+
+Mexico
+
+Netherlands
+
+New Zealand
+
+Norway
+
+Pakistan (en)
+
+Peru
+
+Philippines (en)
+
+Poland
+
+Portugal
+
+Romania
+
+Russia
+
+Saudi Arabia
+
+Singapore
+
+Slovakia
+
+Slovenia
+
+South Africa
+
+Spain (ca)
+
+Spain (es)
+
+Sweden
+
+Switzerland (de)
+
+Switzerland (fr)
+
+Taiwan
+
+Thailand (en)
+
+Turkey
+
+US (English)
+
+US (Spanish)
+
+Ukraine
+
+United Kingdom
+
+Vietnam (en)
+
+Any Time
+
+Past Day
+
+Past Week
+
+Past Month
+
+Past Year
+
+##
+CC0 resources | OpenGameArt.org
+
+opengameart.org/content/cc0-resources
+
+Gameboy Tileset 8-bit city tile set An 8-bit beat-em-up character sprite sheet NES-style tetromino game art 16x16 dark tech base tileset 16x16 Dungeon Tiles 16x16 Dungeon Tiles (NES Remake)
+
+##
+GitHub - Tiddybub/2d-assets: Curated library of free CC0 2D game assets ...
+
+github.com/Tiddybub/2d-assets
+
+A curated, ready-to-use library of 1101 free asset packs - 2D sprites, tilesets and UI. Every asset here is CC0 (public domain equivalent): free for commercial use, no attribution required, no license tracking needed. Nothing in this repo has usage restrictions. Assets are sorted into genre folders ...
+
+##
+Best Free 2D Sprites, Pixel Art and Tilesets for Games (2026)
+
+app.cinevva.com/guides/free-2d-sprites-tilesets
+
+The best free 2D sprites, pixel art and tilesets in 2026: CC0 sources like Kenney, OpenGameArt, itch.io creators and AI generators, with licenses explained.
+
+##
+Free CC0 game assets - curated catalogue - AssetHoard
+
+assethoard.com/free-game-assets
+
+Find free CC0 game assets that fit your project: sprites, tilesets, 3D models, UI, audio and PBR textures, filterable and licence-checked, with direct links.
+
+##
+Free Game Assets: 15 Best Libraries in 2026 - egmatic.com
+
+egmatic.com/blog/free-game-asset-libraries
+
+A complete 2D game can be built from free assets in 2026. Kenney supplies coherent CC0 packs, itch.io brings the scale, OpenGameArt adds community depth, CraftPix covers polished free 2D, game-icons.net fills the icon grid, Google Fonts handles type. Twelve visual and font libraries plus the three audio stops at the end cover every asset slot a small 2D project has, and most of what they host ...
+
+##
+CC0-Public-Domain-Sprites - GitHub
+
+github.com/Papyszoo/CC0-Public-Domain-Sprites
+
+A curated collection of 100% CC0 Public Domain 2D Sprites, Tilesets, Pixel Art, Characters, and UI Assets for game developers, artists, and creators. Every sprite in this repository is organized with verified provenance, clean transparency, and metadata tags ready for game engines and 2D toolchains.
+
+##
+OpenGameArt.org
+
+opengameart.org
+
+The assets don't need to be the same as your stuff on OGA, but they must be shared under one of the free licenses accepted on OGA (or be compatible with such licenses): CC0, OGA-BY, CC-BY, CC-BY-SA, WTFPL, Public Domain, et cetera.
+
+##
+Top free game assets tagged 2D and cc0 - itch.io
+
+itch.io/game-assets/free/tag-2d/tag-cc0
+
+Find game assets tagged 2D and cc0 like Tiny Texture Pack 2, Tiny Texture Pack 1, Game Icon Pack, Seamless Space Backgrounds, Isometric Tiles - Town Pack on itch.io, the indie game hosting marketplace. Uses two-dimensional "sprites", 2D images created and used on a flat plane, as opposed to the three-dimensional models o
+
+##
+Free CC0 game asset packs | FreeGameSprites
+
+freegamesprites.com/en/packs
+
+Download curated PNG collections with exact inventories, labeled previews and ZIP archives. Browse existing themes and demos.
+
+##
+Top Free 2D Game Assets in 2026 - assethoard.com
+
+assethoard.com/blog/top-free-2d-game-assets-2026
+
+Kenney - thousands of assets covering 2D sprites, tiles, and UI, plus 3D and audio, all released as CC0. Public domain, no attribution, commercial use fine. If you only ever use one source, make it this one. itch.io game assets - the biggest indie marketplace has a deep free section full of sprite packs, tilesets, and UI kits.
+
+Feedback

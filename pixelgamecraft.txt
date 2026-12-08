@@ -1,0 +1,103 @@
+﻿PixelGameCraft
+
+Blog About Contact Privacy
+
+# Free HTML5 Game Assets 2026: The Honest Source List
+
+2026-09-17 · by ruofan
+
+# Free HTML5 Game Assets 2026: The Honest Source List
+
+Honesty note: I use AI-generated art for my game (Merge Fish 2048) with a post-processing pipeline (here), but free asset libraries fill the gaps — sound effects especially. This list is what’s actually worth your time in 2026, with the license facts that matter before you ship a commercial game.
+
+## TL;DR
+
+- The license is the asset. “Free” is meaningless until you know how free: CC0 (no restrictions, commercial OK), CC-BY (free but you must credit), CC-BY-NC (no commercial use — disqualifies most indie games). Check every file, not just the site.
+
+- Kenney is the strongest free source for HTML5 games — CC0, no attribution, thousands of assets including 1,200+ sound effects, consistently sized for 2D games. The “All-in-1” pack alone covers most casual-game needs.
+
+- Split your search by category: sprites → Kenney / itch.io / OpenGameArt; sound effects → Kenney / Freesound; music → FreePD / Jamendo (check license) / AI-generated (my route, pipeline here).
+
+- Free assets have a consistency tax. Mixing packs from different artists looks incoherent; budget time for a style pass, or use free packs as fillers around your own generated/commissioned core.
+
+## The sources that matter (2026)
+
+### Sprites & 2D art
+
+SourceLicenseNotes
+
+Kenney (kenney.nl)CC0The best: thousands of 2D/3D/UI/sound assets, all CC0, no attribution. “All-in-1” pack covers casual games end-to-end
+
+OpenGameArtMixed (CC0/CC-BY/CC-BY-SA)Community library; filter by license and “top rated”; quality varies widely
+
+itch.io free games/assetsPer-itemHuge free section; sort by top-rated; many paid packs offer free samples
+
+GameDev-Resources (GitHub)MixedCurated lists of free assets with license notes (icons, tilesets, spritesheets)
+
+### Sound effects
+
+SourceLicenseNotes
+
+Kenney audio packsCC010+ audio packs, 1,200+ SFX and loops, game-ready
+
+Freesound.orgCC0 / CC-BY / CC-BY-NCEnormous library; always check each sound’s license and credit CC-BY authors; quality varies — listen first
+
+jsfxr / sfxrUnlicenseProcedural retro SFX generator — free, no licensing at all
+
+### Music
+
+SourceLicenseNotes
+
+FreePDPublic domainPublic-domain music, safe for commercial use
+
+JamendoCC (varies)CC-licensed music; filter commercial-use-allowed and credit as required
+
+AI-generated (my route)Yours (check tool terms)Generate BGM/SFX to spec, then process like any asset (my pipeline)
+
+## The license cheat sheet (what the acronyms mean for your game)
+
+LicenseCommercial useAttribution requiredVerdict for a commercial HTML5 game
+
+CC0 / Public Domain✅❌Safest — use freely, ship freely
+
+CC-BY✅✅ (credit in-game or on page)Usable — add credits to your About/credits section
+
+CC-BY-SA✅✅ + share-alike⚠️ Share-alike can infect your whole project; avoid unless you understand it
+
+CC-BY-NC❌✅❌ Not for commercial games — skip
+
+GPL⚠️varies⚠️ Usually avoid for game assets; legal exposure
+
+The rule that saves you: record each asset’s source + license in a CREDITS.md next to the asset. You’ll need it when a portal (or an ad network) asks about your assets, and it makes the legal check a 5-minute task instead of a research project.
+
+## What I actually do
+
+My stack: AI-generated art for the core (fish sprites, UI, board) processed through my asset pipeline, free CC0 assets for the gaps — particle bubbles and placeholder SFX from Kenney, a procedural generator for retro blips — and AI-generated music with the tool’s commercial-use terms checked. The result: zero paid assets so far, everything license-clean, and a CREDITS.md that says so.
+
+## Pitfalls
+
+- Assuming “free” means CC0 — itch.io and OpenGameArt mix licenses; a CC-BY-NC asset in a monetized game is a legal exposure.
+
+- Ignoring attribution — CC-BY requires credit; skip it and the license is breached even though you “paid nothing.”
+
+- Mixing art styles — free packs have distinct aesthetics; a game that uses five different packs looks like a collage. Pick one visual language.
+
+- Forgetting the file-size tax — free packs ship huge PNGs; resize and compress before loading (the size guide).
+
+- Skipping the license record — portals ask; a CREDITS.md is your proof.
+
+## Bottom line
+
+The 2026 free-asset landscape is genuinely good: Kenney alone covers most casual-game needs in CC0, and itch.io/OpenGameArt/Freesound fill the long tail — if you read the licenses. Check each file, record it, prefer CC0, and treat free assets as fillers around a coherent core (your own or AI-generated). The license discipline is what turns “free” from a trap into a budget of zero.
+
+## Related Posts
+
+- Responsive HTML5 Game Scaling: The 1.2 Ratio Rule 2026-09-30
+
+- Pixel Art Tutorial: Art That Moves in Games 2026-09-29
+
+- Phaser + Vite Setup: A Real Project Structure (2026) 2026-09-29
+
+© 2026 PixelGameCraft · Written by ruofan, an independent HTML5 game developer.
+
+Guides are based on a real game we're building and documenting. Verify platform rules before relying on them.
