@@ -1,0 +1,84 @@
+# Temporary and generated files
+*.log
+*.tmp
+*.temp
+*.cache
+
+# Chrome profile data
+tmp-chrome-profile/
+
+# Temporary HTML files
+tmp-*.html
+
+# Temporary text files
+tmp-*.txt
+
+# Itchio scraped data (raw)
+itchio_*.txt
+_itch_*.txt
+_itch_p*_snapshot.txt
+_monstros_*.txt
+
+# Verification batch files
+verify_batch_*.json
+
+# CSV data files (raw)
+*.csv
+
+# Binary/HTML temp files
+tmp-*.html
+tmp-oga.html
+
+# IDE/Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node modules
+node_modules/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Temporary PowerShell scripts (if not meant to be tracked)
+collect.ps1
+collect2.ps1
+gerar-catalogo-texturas.ps1
+verify.ps1
+
+# Temporary Chrome profile
+tmp-chrome-profile/
+
+# Build artifacts
+*.pyc
+*.pyo
+*.pyd
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Log files
+*.log
+
+# Backup files
+*.bak
+*.backup
+
+# Large data files (if not meant for repo)
+*.jsonl
+*.ndjson
+
+# Temporary verification files
+verify_batch_*.json
+verify.ps1
+collect.ps1
+collect2.ps1
+gerar-catalogo-texturas.ps1

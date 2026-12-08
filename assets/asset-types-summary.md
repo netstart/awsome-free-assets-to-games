@@ -56,7 +56,7 @@
 | Fantasia bárbara / hack 'n slash (estilo Golden Axe) | blobfishdev.itch.io, pixel-moon-studio.itch.io, helianthus-games.itch.io, hugues-laborde.itch.io, caz-bee.itch.io, kbpixelart.itch.io, the-pixel-nook.itch.io, bobkingg.itch.io, zoneework.itch.io, pitiit.itch.io, alkakrab.itch.io, ivanduch.itch.io, opengameart.org |
 | RTS nórdico / vila viking (estilo Northgard) | bobkingg.itch.io, carbonova.itch.io, mr-pixelz.itch.io, maidolee.itch.io, opengameart.org |
 | Nuvens/céu | kassjak.itch.io, silasgamedev.itch.io, garzettdev.itch.io, kekaiyo.itch.io, free-game-assets.itch.io |
-| Texturas/3D | polyhaven.com, ambientcg.com, 3dtextures.me, sketchfab.com |
+| Texturas/3D (premium PBR) | polyhaven.com, ambientcg.com, 3dtextures.me — ver assets/texturas-premium-*.md (2.133 novas texturas CC0, uso comercial) |
 | Casual / Hiper-casual (mobile) | kenney.nl, opengameart.org, freegameassets.com, craftpix.net |
 | Quebra-cabeça / Match-3 / Puzzle (mobile) | kenney.nl (puzzle-pack-1, puzzle-pack-2), opengameart.org, freegameassets.com (stylized-casual-mobile-icons), craftpix.net (quiz game asset kits) |
 | Arcade / Ação / Plataforma (mobile) | kenney.nl (platformer pack, space shooter, shooting gallery), opengameart.org, freegameassets.com |
@@ -89,3 +89,20 @@
 | Estilos visuais indie — Minimalista / abstrato | kenney.nl (1-bit-pack, abstract-platformer), lospec.com |
 | Folclore brasileiro (Saci, Curupira, etc.) | ver assets/folclore-brasileiro.md (nenhum asset encontrado nos sites catalogados em 22/10/2026) |
 | Chaves / Kiko / Seu Madruga | NÃO incluir — propriedade intelectual da Televisa/Warner Bros., sem licença livre para uso comercial |
+
+---
+
+## Texturas premium PBR (catálogo dedicado)
+
+2.133 novas texturas gratuitas, CC0 (domínio público), uso comercial permitido, sem atribuição obrigatória, divididas em 3 arquivos por fonte:
+
+| Arquivo | Fonte | Qtd. | Qualidade | Licença |
+|---------|-------|------|-----------|---------|
+| `texturas-premium-polyhaven.md` | polyhaven.com | 869 | PBR seamless até 8K/16K/32K | CC0 |
+| `texturas-premium-ambientcg.md` | ambientcg.com | 951 | PBR/materiais seamless | CC0 |
+| `texturas-premium-3dtextures.md` | 3dtextures.me | 313 | PBR seamless | CC0 |
+| **Total** | | **2.133** | | |
+
+Cada entry registra: URL direta do asset, PALAVRAS-CHAVE (domínio, categoria, tags, resolução máxima, licença, uso comercial), licença verificada na página oficial e confirmação de uso comercial. Não há duplicatas com o catálogo existente nem entre os 3 arquivos.
+
+Categorias cobertas: asfalto, tijolo, concreto, madeira, pedra, telha, metal, tecido, couro, solo, lama, grama, neve, gelo, sci-fi, plástico, borracha, vinil, papelão, cortiça, mármore, granito, travertino, telhado, cerca, tapete, papel, tecido estampado, superfície imperfeita.
