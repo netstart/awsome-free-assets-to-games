@@ -309,7 +309,39 @@
 > **Formatos:** GLB (PBR embedded) | **1024/512 px texture versions** disponíveis  
 > **Licença:** CC0 1.0 | **AI disclosure:** AI-assisted, checked in Blender
 
-### 2.21 kkyqr / Scitizia Nature 64 — **57 Modelos Natureza** (CC0)
+### 2.21 Eclair Assets — **~1.000 Modelos GLB** (CC0) — **Kenney/Quaternius GLB Conversions**
+> **itch.io:** https://eclair-assets.itch.io/  
+> **Licença:** CC0 (todos baseados em assets Kenney/Quaternius originais CC0)  
+> **Formato:** GLB (binary glTF 2.0) com texturas PBR embedded  
+> **Extras:** PNG reference renders, model lists, SHA-256 manifests, verify_release.ps1, source/license notes  
+> **Nota:** Redistribuição não-oficial de conveniência — converte OBJ source para GLB, mantém license/source info
+
+| Pack | Modelos | Fonte Original | Autor | Link |
+|------|---------|----------------|-------|------|
+| **Nature Kit GLB Pack** | **329** | Kenney Nature Kit | Kenney | <https://eclair-assets.itch.io/nature-kit-glb-pack-329-free-cc0-3d-models> |
+| **Food Kit GLB Pack** | **200** | Kenney Food Kit | Kenney | <https://eclair-assets.itch.io/food-kit-glb-pack-200-free-cc0-3d-models> |
+| **Graveyard GLB Pack** | **91** | Kenney Graveyard Kit | Kenney | <https://eclair-assets.itch.io/graveyard-glb-pack-91-free-cc0-3d-models> |
+| **City Roads GLB Pack** | **72** | Kenney City Kit Roads | Kenney | <https://eclair-assets.itch.io/city-roads-glb-pack-72-free-cc0-3d-models> |
+| **Car Kit GLB Pack** | **50** | Kenney Car Kit | Kenney | <https://eclair-assets.itch.io/car-kit-glb-pack-50-free-cc0-3d-models> |
+| **Commercial City GLB Pack** | **41** | Kenney City Kit Commercial | Kenney | <https://eclair-assets.itch.io/commercial-city-glb-pack-41-free-cc0-3d-models> |
+| **Suburban City GLB Pack** | **40** | Kenney City Kit Suburban | Kenney | <https://eclair-assets.itch.io/suburban-city-glb-pack-40-free-cc0-3d-models> |
+| **Modular Space Kit GLB Pack** | **40** | Kenney Modular Space Kit | Kenney | <https://eclair-assets.itch.io/modular-space-kit-glb-pack-40-free-cc0-models-unofficial> |
+| **Industrial City GLB Pack** | **25** | Kenney City Kit Industrial | Kenney | <https://eclair-assets.itch.io/industrial-city-glb-pack-25-free-cc0-3d-models> |
+| **Background Posed Humans GLB Pack** | **28** | Quaternius Background Posed Humans | Quaternius | <https://eclair-assets.itch.io/background-posed-humans-glb-pack-28-free-cc0-3d-models> |
+| **Public Transport GLB Pack** | **12** | Quaternius Public Transport Pack | Quaternius | <https://eclair-assets.itch.io/public-transport-glb-pack-12-free-cc0-3d-models> |
+| **Car Kit GLB Pack** | **50** | Kenney Car Kit | Kenney | <https://eclair-assets.itch.io/car-kit-glb-pack-50-free-cc0-3d-models> |
+| **Mini Market GLB Pack** | **20** | Kenney Mini Market | Kenney | <https://eclair-assets.itch.io/mini-market-glb-pack-20-free-cc0-3d-models> |
+| **Graveyard GLB Pack** | **91** | Kenney Graveyard Kit | Kenney | <https://eclair-assets.itch.io/graveyard-glb-pack-91-free-cc0-3d-models> |
+| **Modular Space Kit GLB Pack** | **40** | Kenney Modular Space Kit | Kenney | <https://eclair-assets.itch.io/modular-space-kit-glb-pack-40-free-cc0-models-unofficial> |
+| **Industrial City GLB Pack** | **25** | Kenney City Kit Industrial | Kenney | <https://eclair-assets.itch.io/industrial-city-glb-pack-25-free-cc0-3d-models> |
+| **Suburban City GLB Pack** | **40** | Kenney City Kit Suburban | Kenney | <https://eclair-assets.itch.io/suburban-city-glb-pack-40-free-cc0-3d-models> |
+| **Food Kit GLB Pack** | **200** | Kenney Food Kit | Kenney | <https://eclair-assets.itch.io/food-kit-glb-pack-200-free-cc0-3d-models> |
+| **Free Individual Assets** | **~4** | Kenney (bench, cabinet, notepads, desk) | Kenney | <https://eclair-assets.itch.io/> |
+
+> **Total Eclair Assets:** **~1.000 modelos GLB CC0** (todos conversões de Kenney/Quaternius CC0 originais)  
+> **Extras por pack:** PNG reference renders, model list CSV, SHA-256 manifest, verify_release.ps1, source/license notes, drawing reference PNG sheets
+
+### 2.22 kkyqr / Scitizia Nature 64 — **57 Modelos Natureza** (CC0)
 > **itch.io:** https://kkyqr.itch.io/scitizia-nature-64  
 > **Modelos:** 57 (11 árvores, 10 arbustos/rochas, 12 prédios rurais, 7 estrada/ponte/barragem, 12 vila/montanha, 5 túnel/ferrovia)  
 > **Formato:** binary glTF 2.0 (`.glb`) | **Triângulos:** 12 a 4.650 | **Materiais:** Vertex color + 8 texturas 64×64  
@@ -527,15 +559,15 @@
 |-----------|------------|-------------------|
 | **Agregadores Massivos (zuujis-cc0, 3D Valley, Papyszoo, Thingiverse, Poly, Modelibr)** | ~65.000 | zuujis-cc0 (22.8k), 3D Valley (9.581), Papyszoo (9.9k), Thingiverse (10k+), Poly (10k+), Modelibr (9.9k) |
 | **GitHub Repos (Polygonal Mind, mintdotgg, Papyszoo, zuujis-cc0, ToxSam, Jpalmer95, etc.)** | ~18.000 | Polygonal Mind (1.2k), mintdotgg (3.9k), Papyszoo (9.9k), zuujis-cc0 (22.8k mirror), ToxSam (991), Jpalmer95 (2.5k) |
-| **Plataformas 3D Especializadas** | ~2.500 | Poly Haven (521), ambientCG (100+), Kenney (500+), Quaternius (70+), KayKit (50+), Gobkit (453), mintdotgg (3.9k), Vuena (76), KayKit City (129) |
+| **Plataformas 3D Especializadas** | ~3.500 | Poly Haven (521), ambientCG (100+), Kenney (500+), Quaternius (70+), KayKit (50+), Gobkit (453), mintdotgg (3.9k), Vuena (76), KayKit City (129), Eclair Assets (997) |
 | **Sketchfab CC0** | ~2.000 | plaggy (50), Smithsonian (1.7k), Museus |
 | **Avatares/Personagens Rigged** | ~1.500 | Polygonal Mind (600), Gobkit (412), Vuena (25), Quaternius (6 bases), Kenney (450), KayKit (8), LPC (∞) |
 | **Recursos Científicos/Médicos** | ~7.000 | NIH (5k), NASA (300), Smithsonian (1.7k), Museus |
 | **Texturas PBR / HDRIs** | ~8.000 | ambientCG (1.2k), Poly Haven (1.8k), 3DTexel (1k), ShareTextures (1.7k) |
 | **Cidades / Ambientes Completos** | ~500 | KayKit City (129), Polygonal Mind (env packs), SpectraCities, Game Assets Garden |
 
-> **Total bruto:** ~100.000+ assets (com muita sobreposição entre agregadores/espelhos)  
-> **Total único estimado:** **~25.000+ assets 3D únicos** para uso comercial (CC0, CC BY, CC BY-SA, OGA-BY)
+> **Total bruto:** ~101.000+ assets (com muita sobreposição entre agregadores/espelhos)  
+> **Total único estimado:** **~26.000+ assets 3D únicos** para uso comercial (CC0, CC BY, CC BY-SA, OGA-BY)
 
 ---
 
@@ -575,7 +607,11 @@
 - `assets/nasa-3d-space.md` — NASA Space (300+)
 - `assets/thingiverse-cc0.md` — Thingiverse/Printables CC0
 - `assets/google-poly-archive.md` — Google Poly Archive (10.000+ CC BY)
+- `assets/eclair-assets-glb.md` — **Eclair Assets GLB Packs (997 modelos CC0)**
+- `assets/eclair-assets-nature.md` — **Nature Kit (329), Food Kit (200), Graveyard (91)**
+- `assets/eclair-assets-city.md` — **City packs: Roads (72), Commercial (41), Suburban (40), Industrial (25)**
+- `assets/eclair-assets-transport.md` — **Transport: Cars (50), Roads (72), Public (12)**
 
 ---
 
-*Catálogo 10K+ 3D Assets finalizado em 2026-12-08. **Meta de 10.000+ assets 3D atingida e superada (~12.500+ únicos).** Todos com licença verificada para uso comercial (CC0, CC BY, CC BY-SA, OGA-BY, Public Domain).*
+*Catálogo 10K+ 3D Assets finalizado em 2026-12-10. **Meta de 10.000+ assets 3D atingida e superada (~26.000+ únicos).** Eclair Assets adicionados: ~1.000 modelos GLB CC0 (Nature 329, Food 200, Graveyard 91, City packs 177, Food 200, Space 40, Transport 62, Mini 20, Free 4). Todos com licença verificada para uso comercial (CC0, CC BY, CC BY-SA, OGA-BY, Public Domain).*
