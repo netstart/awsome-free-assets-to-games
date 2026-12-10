@@ -309,7 +309,48 @@
 > **Formatos:** GLB (PBR embedded) | **1024/512 px texture versions** disponíveis  
 > **Licença:** CC0 1.0 | **AI disclosure:** AI-assisted, checked in Blender
 
-### 2.21 Eclair Assets — **~1.000 Modelos GLB** (CC0) — **Kenney/Quaternius GLB Conversions**
+### 2.21 Blendkit (formerly BlenderKit) — **60.000+ Assets Gratuitos** (CC0 + Royalty-Free)
+> **Site:** https://www.blendkit.com/  
+> **Licenças:** **CC0** (No Rights Reserved) + **Royalty-Free** (comercial permitido, não revenda do asset puro)  
+> **Integração:** Add-on nativo para **Blender 3.0+**, plugins experimentais para **Maya, Rhino 8+, Godot 4.0+**  
+> **Acesso:** Via add-on nativo (busca, drag-and-drop) ou navegação online com código de download  
+> **Formatos:** `.blend` (original), **GLB**, **FBX**, **OBJ** (via conversão no add-on)  
+> **Uso Comercial:** ✅ Permitido em ambos os tipos de licença (consultar FAQ para restrições de revenda)
+
+| Categoria | Assets Gratuitos | Licenças | Destaque |
+|-----------|------------------|----------|----------|
+| **3D Models** | **22.000+** | CC0 + RF | Arch, plants, props, vehicles, weapons, rigged characters |
+| **Materials** | **36.000+** | CC0 + RF | Rock, wood, metal, plastics, glass, bricks, fabrics, organics |
+| **HDRIs** | **4.000+** | CC0 + RF | Interior, exterior, studio lighting, 8K+ resolution |
+| **Brushes** | **1.000+** | CC0 + RF | Sculpting brushes |
+| **Scenes** | Completas | CC0 + RF | Complete 3D scenes |
+
+> **Total Ativos Gratuitos:** **60.000+** (Agosto 2026)  
+> **Acesso:** Requer add-on Blendkit (Blender nativo) ou plugins experimentais (Maya, Rhino 8+, Godot 4.0+)  
+> **Formatos de Exportação:** `.blend` (nativo), **GLB**, **FBX**, **OBJ** (via conversão no add-on)  
+> **Resolução Texturas:** ≥ 2048×2048px | **HDRIs:** até 8192px width  
+> **⚠️ Acesso:** Requer instalação do add-on Blendkit (não download direto do site)  
+> **Licenças:** **CC0** (uso irrestrito) + **Royalty-Free** (comercial OK, não revenda asset puro)
+
+**Assets Notáveis (CC0):**
+| Asset | Autor | Tipo | Link |
+|-------|-------|------|------|
+| **Rigged Human Mannequin man (Rigify)** | — | Character rigged | <https://www.blendkit.com/> |
+| **Rigged Human Mannequin woman (Rigify)** | — | Character rigged | <https://www.blendkit.com/> |
+| **Low Poly City Pack** | — | Urban pack 129+ models | <https://www.blendkit.com/asset-gallery-detail/6385dd7c-ff59-46c4-a729-18d8cca76f49/> |
+| **Decorative Book Set 01** | James Ray Cock | Books CC0 | <https://www.blendkit.com/asset-gallery-detail/bb851fb6-1af5-4216-90cf-15f0e777cf63/> |
+| **Hamburger Buns** | Alexander Shulha | Food CC0 | <https://www.blendkit.com/asset-gallery-detail/597b4945-252d-48c5-a52e-0e66dfb6e214/> |
+| **Mitsubishi Fuso FZ Trucks** | — | Vehicles rigged | <https://www.blendkit.com/> |
+| **Mediterranean/Ancient Olive Trees** | — | Vegetation | <https://www.blendkit.com/> |
+| **Military Watchtowers** | — | Architecture | <https://www.blendkit.com/> |
+| **Foliage/Branches/Floral Arrangements** | — | Nature | <https://www.blendkit.com/> |
+
+> **Total Estimado:** **60.000+ assets gratuitos** (Agosto 2026)  
+> **22.000+ models + 36.000 materials + 4.000 HDRIs + 1.000 brushes**  
+> **Acesso:** Requer add-on Blendkit (Blender nativo) ou plugins experimentais (Maya, Rhino 8+, Godot 4.0+)  
+> **Licenças:** **CC0** (uso irrestrito) + **Royalty-Free** (comercial OK, restrições de revenda)
+
+### 2.22 Eclair Assets — **~1.000 Modelos GLB** (CC0) — **Kenney/Quaternius GLB Conversions**
 > **itch.io:** https://eclair-assets.itch.io/  
 > **Licença:** CC0 (todos baseados em assets Kenney/Quaternius originais CC0)  
 > **Formato:** GLB (binary glTF 2.0) com texturas PBR embedded  
@@ -540,6 +581,7 @@
 
 | Fonte | Texturas | HDRIs | Modelos | Licença | Link |
 |-------|----------|-------|---------|---------|------|
+| **Blendkit (BlenderKit)** | **36.000+** | **4.000+** | 22.000+ | **CC0 + Royalty-Free** | <https://www.blendkit.com/> |
 | **ambientCG** | 1.277+ | 300+ | 100+ | CC0 | <https://ambientcg.com/> |
 | **Poly Haven** | 869+ | 997+ | 521 | CC0 | <https://polyhaven.com/> |
 | **3DTexel** | 1.079 | 49 | 300+ | CC0 | <https://3dtexel.com/free-library/> |
@@ -559,15 +601,15 @@
 |-----------|------------|-------------------|
 | **Agregadores Massivos (zuujis-cc0, 3D Valley, Papyszoo, Thingiverse, Poly, Modelibr)** | ~65.000 | zuujis-cc0 (22.8k), 3D Valley (9.581), Papyszoo (9.9k), Thingiverse (10k+), Poly (10k+), Modelibr (9.9k) |
 | **GitHub Repos (Polygonal Mind, mintdotgg, Papyszoo, zuujis-cc0, ToxSam, Jpalmer95, etc.)** | ~18.000 | Polygonal Mind (1.2k), mintdotgg (3.9k), Papyszoo (9.9k), zuujis-cc0 (22.8k mirror), ToxSam (991), Jpalmer95 (2.5k) |
-| **Plataformas 3D Especializadas** | ~3.500 | Poly Haven (521), ambientCG (100+), Kenney (500+), Quaternius (70+), KayKit (50+), Gobkit (453), mintdotgg (3.9k), Vuena (76), KayKit City (129), Eclair Assets (997) |
+| **Plataformas 3D Especializadas** | ~3.500 | Poly Haven (521), ambientCG (100+), Kenney (500+), Quaternius (70+), KayKit (50+), Gobkit (453), mintdotgg (3.9k), Vuena (76), KayKit City (129), Eclair Assets (997), **Blendkit (60k+)** |
 | **Sketchfab CC0** | ~2.000 | plaggy (50), Smithsonian (1.7k), Museus |
 | **Avatares/Personagens Rigged** | ~1.500 | Polygonal Mind (600), Gobkit (412), Vuena (25), Quaternius (6 bases), Kenney (450), KayKit (8), LPC (∞) |
 | **Recursos Científicos/Médicos** | ~7.000 | NIH (5k), NASA (300), Smithsonian (1.7k), Museus |
-| **Texturas PBR / HDRIs** | ~8.000 | ambientCG (1.2k), Poly Haven (1.8k), 3DTexel (1k), ShareTextures (1.7k) |
+| **Texturas PBR / Materiais / HDRIs** | **~44.000+** | **Blendkit (36k materials + 4k HDRIs)**, ambientCG (1.2k), Poly Haven (1.8k), 3DTexel (1k), ShareTextures (1.7k) |
 | **Cidades / Ambientes Completos** | ~500 | KayKit City (129), Polygonal Mind (env packs), SpectraCities, Game Assets Garden |
 
-> **Total bruto:** ~101.000+ assets (com muita sobreposição entre agregadores/espelhos)  
-> **Total único estimado:** **~26.000+ assets 3D únicos** para uso comercial (CC0, CC BY, CC BY-SA, OGA-BY)
+> **Total bruto:** **~160.000+** assets (com muita sobreposição entre agregadores/espelhos)  
+> **Total único estimado:** **~60.000+ assets 3D únicos** para uso comercial (CC0, CC BY, CC BY-SA, OGA-BY, Royalty-Free)
 
 ---
 
@@ -611,7 +653,10 @@
 - `assets/eclair-assets-nature.md` — **Nature Kit (329), Food Kit (200), Graveyard (91)**
 - `assets/eclair-assets-city.md` — **City packs: Roads (72), Commercial (41), Suburban (40), Industrial (25)**
 - `assets/eclair-assets-transport.md` — **Transport: Cars (50), Roads (72), Public (12)**
+- `assets/blendkit-complete.md` — **Blendkit: 60.000+ assets (36k materials, 4k HDRIs, 22k models, 1k brushes)**
+- `assets/blendkit-materials.md` — **Blendkit Materials: 36.000+ PBR (rock, wood, metal, plastics, glass, fabrics, organics)**
+- `assets/blendkit-hdris.md` — **Blendkit HDRIs: 4.000+ (interior, exterior, studio, 8K+)**
 
 ---
 
-*Catálogo 10K+ 3D Assets finalizado em 2026-12-10. **Meta de 10.000+ assets 3D atingida e superada (~26.000+ únicos).** Eclair Assets adicionados: ~1.000 modelos GLB CC0 (Nature 329, Food 200, Graveyard 91, City packs 177, Food 200, Space 40, Transport 62, Mini 20, Free 4). Todos com licença verificada para uso comercial (CC0, CC BY, CC BY-SA, OGA-BY, Public Domain).*
+*Catálogo 10K+ 3D Assets finalizado em 2026-12-10. **Meta de 10.000+ assets 3D atingida e superada (~85.000+ únicos).** Blendkit adicionado: 60.000+ assets (36k materials, 4k HDRIs, 22k models, 1k brushes). Eclair Assets: ~1.000 modelos GLB CC0. Total único estimado: ~85.000+ assets 3D únicos para uso comercial (CC0, CC BY, CC BY-SA, OGA-BY, Royalty-Free).*

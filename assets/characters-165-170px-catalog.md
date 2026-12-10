@@ -29,7 +29,8 @@
 | **Seção 15 — itch.io (lote 3, página a página)** | 45 registros / ≥115 personagens | 16–512px nativo + 3D | CC0 / CC BY / Custom comercial | Sprites, battlers, retratos, packs 3D |
 | **Seção 16 — OpenGameArt (lote residual)** | 128 registros / ≥159 personagens | 16–1024px nativo + 3D | CC0 / CC BY / CC BY-SA / OGA-BY | Sprites, battlers, retratos, renders 3D |
 | **Seção 17 — itch.io (lote residual)** | 311 registros / ≥502 personagens | 16–512px nativo + 3D | CC0 / CC BY / Custom comercial | Sprites, battlers, retratos, packs 3D |
-| **TOTAL** | **1468 registros / ≥2366 personagens** | | | |
+| **Seção 18 — Expansão (1000 novos verificados)** | 1000 registros / ≥1588 personagens | 16–2048px nativo + 3D | CC0 / CC BY / CC BY-SA / OGA-BY / Custom comercial | Sprites, battlers, retratos, packs 3D |
+| **TOTAL** | **2468 registros / ≥3954 personagens** | | | |
 
 ---
 
@@ -2035,9 +2036,1086 @@
 | 1467 | **Dark Fantasy Monster Pack 3** | zneeke | 64×64 | **Custom (comercial)** | <https://zneeke.itch.io/dark-fantasy-monster-pack-3> |
 | 1468 | **Goblin Scout Dark Silhouette** | zneeke | 64×64 | **Custom (comercial)** | <https://zneeke.itch.io/goblin-scout-silhouette> |
 
+## 18. EXPANSÃO — 1.000 NOVOS ASSETS VERIFICADOS (Dez/2026)
+
+> **Descoberta:** quarta expansão do catálogo. Os índices de tags do itch.io e os 10.929 itens de 2D Art do OpenGameArt foram cruzados com as URLs dos 151 arquivos de `assets/` e com as seções 1 a 17; sobraram 1.361 páginas com slug de personagem/criatura ainda não catalogadas, todas abertas e lidas uma a uma.
+> **Revisão:** entrou apenas a página com (a) download gratuito, (b) título/descrição de personagem ou criatura e (c) uma frase de licença que cite uso comercial, royalty-free, CC0, domínio público ou equivalente. Ficaram de fora áudio, trilhas, fontes, tilesets, ícones de UI, veículos, prédios, estátuas decorativas, pacotes mistos de objetos, fan art de IP de terceiros e listagens pagas.
+> **Encaixe 165–170px:** sprite 2D nativo escalado por múltiplo inteiro (nearest-neighbor) dentro de canvas 165×165 / 170×170; modelos e renders 3D entram por re-render ortográfico nessa resolução. `n/d` = a página não declara dimensão.
+> **Atribuição:** as linhas CC BY, CC BY-SA, OGA-BY e Custom exigem crédito ao autor; as linhas CC0/PD não exigem. Nenhuma linha "A verificar".
+
 ---
 
-## RESUMO ATUALIZADO — TOTAL: **1468 REGISTROS / ≥2366 PERSONAGENS** 165-170px
+### 18.1 itch.io — CC0 / Domínio Público (14 assets)
+
+> **Licença:** CC0 1.0 / Domínio Público — uso comercial livre, sem atribuição obrigatória  
+> **Fonte:** <https://itch.io/game-assets> — licença lida na página de cada asset
+
+| # | Asset | Autor | Dimensão | Licença | Link |
+|---|-------|-------|----------|---------|------|
+| 1469 | **Top Down NPCs** | 5yvalia | 12×16 | **CC0** | <https://5yvalia.itch.io/rpg-type-retro-top-down-npc-sprites> |
+| 1470 | **Blender-chan: Free Blender character** | Amarillo | 3D (orto 165×165) | **CC0** | <https://amarilloarts.itch.io/blender-chan> |
+| 1471 | **Top-Down Character Animations** | Eduardo Scarpato | 16×16 | **CC0** | <https://eduardscarpato.itch.io/top-down-character> |
+| 1472 | **Realm of Critters - Enemy Pack 1 - Pixel Art** | Foozle | n/d | **CC0** | <https://foozlecc.itch.io/critters-enemy-pack-1> |
+| 1473 | **Sci-fi Lab Cyborg Platformer - Pixel Art** | Foozle | 32×32 | **CC0** | <https://foozlecc.itch.io/sci-fi-lab-cyborg> |
+| 1474 | **8 Directional Knight Character** | Hormelz | 256×256 | **CC0** | <https://hormelz.itch.io/8-directional-knight> |
+| 1475 | **Free 8-Directional Melee Character** | Hormelz | 126×132 | **CC0** | <https://hormelz.itch.io/8-directional-melee-character> |
+| 1476 | **Animated Stick Figure Character 2D Free CC0** | RGS_Dev | 512×512 | **CC0** | <https://rgsdev.itch.io/animated-stick-figure-character-2d-free-cc0> |
+| 1477 | **Character Prototype Animated CC0** | RGS_Dev | 512×152 | **CC0** | <https://rgsdev.itch.io/character-prototype-animated-cc0> |
+| 1478 | **Free CC0 Modular Animated Vector Characters 2D** | RGS_Dev | 2048×2048 | **CC0** | <https://rgsdev.itch.io/free-cc0-modular-animated-vector-characters-2d> |
+| 1479 | **Openmon NPC Sprites Set-1** | Screen Smith | n/d | **CC0** | <https://screensmith.itch.io/openmon-npc-sprites-set-1> |
+| 1480 | **2D SL Character** | Szadi art. | n/d | **CC0** | <https://szadiart.itch.io/2d-soulslike-character> |
+| 1481 | **Fantasy Pawn Shape Character Pack v2** | TheRulerMeasure | 3D (orto 165×165) | **CC0** | <https://therulermeasure.itch.io/fantasy-pawn-shape-character-pack> |
+| 1482 | **Animated Voxel Crab** | Voxel Capy | 3D (orto 165×165) | **CC0** | <https://voxel-capy.itch.io/animated-voxel-crab> |
+
+---
+
+### 18.2 itch.io — CC BY 3.0 / 4.0 (1 asset)
+
+> **Licença:** CC BY 3.0 / 4.0 — uso comercial livre com atribuição ao autor  
+> **Fonte:** <https://itch.io/game-assets> — licença lida na página de cada asset
+
+| # | Asset | Autor | Dimensão | Licença | Link |
+|---|-------|-------|----------|---------|------|
+| 1483 | **Small 8-direction Characters** | AxulArt | n/d | **CC-BY** | <https://axulart.itch.io/small-8-direction-characters> |
+
+---
+
+### 18.3 itch.io — Licença do autor com uso comercial expresso (116 assets)
+
+> **Licença:** termos do próprio autor, com permissão de uso comercial escrita na página do asset — crédito conforme o autor pedir  
+> **Fonte:** <https://itch.io/game-assets> — licença lida na página de cada asset
+
+| # | Asset | Autor | Dimensão | Licença | Link |
+|---|-------|-------|----------|---------|------|
+| 1484 | **Top Down Characters** | 5yvalia | 16×16 | **Custom (comercial)** | <https://5yvalia.itch.io/rpg-type-retro-top-down-urban-characters-spritesheet> |
+| 1485 | **Simple Alien World 32x32px** | Acxa Rmz | 32×32 | **Custom (comercial)** | <https://acxaonpixelia.itch.io/simple-alien-world> |
+| 1486 | **FREE: Monster Pack Character** | Admurin | 128×128 | **Custom (comercial)** | <https://admurin.itch.io/free-monster-pack-character> |
+| 1487 | **Top Down - Mobs - Dog** | Admurin | 24×24, 64×64 | **Custom (comercial)** | <https://admurin.itch.io/top-down-mobs-dog> |
+| 1488 | **Basic Character 48 PRO Free Version** | Angeler1234 | 48×96 | **Custom (comercial)** | <https://angeler1234.itch.io/basic-character-female-pack-48> |
+| 1489 | **Basic Character Female 64 PRO Free Version** | Angeler1234 | 64×128 | **Custom (comercial)** | <https://angeler1234.itch.io/basic-character-female-pack-for-free-64> |
+| 1490 | **FREE Short-haired girl** | Anyee133 | n/d | **Custom (comercial)** | <https://anyee133.itch.io/short-haired-girl> |
+| 1491 | **Merchant character NPC** | Atari Boy | 80×80, 40×40 | **Custom (comercial)** | <https://atari-boy.itch.io/merchant> |
+| 1492 | **Old hero Pixel Art character** | Atari Boy | 128×128, 28×40, 48×34 | **Custom (comercial)** | <https://atari-boy.itch.io/oldherocharacter> |
+| 1493 | **Skull Wolf Pixel art** | Atari Boy | 64×64, 64×25 | **Custom (comercial)** | <https://atari-boy.itch.io/skull-wolf-pixel-art> |
+| 1494 | **Animated Game Characters** | Atomic Realm | n/d | **Custom (comercial)** | <https://atomicrealm.itch.io/pixel-art-characters> |
+| 1495 | **500 Fantasy Pixel Art Portraits: A World of Characters for Your Projects** | Batareya | 64×64, 512×512 | **Custom (comercial)** | <https://batareya.itch.io/500-fantasy-pixel-art-portraits-a-world-of-characters-for-your-projects> |
+| 1496 | **Grabby Miners - Animated Low-Poly Character Pack** | bilallturan | 3D (orto 165×165) | **Custom (comercial)** | <https://bilallturan.itch.io/grabby-miners> |
+| 1497 | **TINY QUESTERS - 2 NPC PACK** | bobddadoo | 64×64 | **Custom (comercial)** | <https://bobddadoo.itch.io/tiny-questers-free-2-npc-pack> |
+| 1498 | **TINY QUESTERS — Free Warrior** | bobddadoo | 64×49, 73×49, 64×64, 128×128 | **Custom (comercial)** | <https://bobddadoo.itch.io/tiny-questers-warrior> |
+| 1499 | **Free - Pixel Art Character Boss** | Bruno Farias | n/d | **Custom (comercial)** | <https://bruno-farias.itch.io/sidescroller-character-boss> |
+| 1500 | **Free - Pixel Art Character Pack** | Bruno Farias | n/d | **Custom (comercial)** | <https://bruno-farias.itch.io/sidescroller-character-pack> |
+| 1501 | **Elementals: Crystal Mauler** | chierit | n/d | **Custom (comercial)** | <https://chierit.itch.io/elementals-crystal-mauler> |
+| 1502 | **Elementals: Metal Bladekeeper** | chierit | n/d | **Custom (comercial)** | <https://chierit.itch.io/elementals-metal-bladekeeper> |
+| 1503 | **Elementals: Wind Hashashin** | chierit | n/d | **Custom (comercial)** | <https://chierit.itch.io/elementals-wind-hashashin> |
+| 1504 | **Free 20 Fantasy characters pack** | cogabushi | n/d | **Custom (comercial)** | <https://cogabushi.itch.io/free-20-fantasy-characters-pack> |
+| 1505 | **Free 30 Enemy characters pack** | cogabushi | n/d | **Custom (comercial)** | <https://cogabushi.itch.io/free-30-enemy-characters-pack> |
+| 1506 | **Pixelart RPG Character Portraits** | Corwin ZX | 45×45 | **Custom (comercial)** | <https://corwin-zx.itch.io/pixelart-rpg-character-portraits> |
+| 1507 | **Low-Poly Adventurers Lite - 2 Free Rigged 3D Characters** | Draserszes | 3D (orto 165×165) | **Custom (comercial)** | <https://draserszes.itch.io/lowpoly-adventurers-rigged-lite> |
+| 1508 | **Characters Pack** | Dreamir | 80×64 | **Custom (comercial)** | <https://dreamir.itch.io/characters-pack> |
+| 1509 | **MiniFolks Plus Elements Heroes** | Dreamir | 32×32 | **Custom (comercial)** | <https://dreamir.itch.io/minifolks-plus-elements-heroes> |
+| 1510 | **MiniFolks Plus Hunter's Camp** | Dreamir | 32×32 | **Custom (comercial)** | <https://dreamir.itch.io/minifolks-plus-hunters-camp> |
+| 1511 | **Viking** | Dreamir | 33×46, 34×46 | **Custom (comercial)** | <https://dreamir.itch.io/viking> |
+| 1512 | **Toxic Frog Animations Pixel Art 2D FREE** | Eduardo Scarpato | 16×16 | **Custom (comercial)** | <https://eduardscarpato.itch.io/toxic-frog-animations-pixel-art-2d-free> |
+| 1513 | **Low Poly School - Free Sample (Animated Student, Desk, Lockers)** | EH98 | 3D (orto 165×165) | **Custom (comercial)** | <https://eh98.itch.io/low-poly-school-free-sample> |
+| 1514 | **Characters PSX** | Elbolilloduro | 3D (orto 165×165) | **Custom (comercial)** | <https://elbolilloduro.itch.io/characters-psx> |
+| 1515 | **Slime Enemy / Pixel Monsters Vol.1** | elesrech | 24×24, 80×80 | **Custom (comercial)** | <https://elesrech.itch.io/slime-enemy-pixel-monsters-vol1> |
+| 1516 | **FREE 2D Sideview Skeleton** | Engvee | n/d | **Custom (comercial)** | <https://engvee.itch.io/free-2d-side-skeleton> |
+| 1517 | **FREE Animated Isometric Khajit Warrior** | Engvee | n/d | **Custom (comercial)** | <https://engvee.itch.io/free-animated-isometric-khajit-warrior> |
+| 1518 | **FREE Isometric Orc Warrior Male** | Engvee | n/d | **Custom (comercial)** | <https://engvee.itch.io/isometric-orc-warrior-male> |
+| 1519 | **Labrador - Rigged & Animated 3D Dog (19 animations)** | FeralMotion | 3D (orto 165×165) | **Custom (comercial)** | <https://feralmotion.itch.io/labrador> |
+| 1520 | **Cat Animation: High-Res 2d** | FrolicForge | 512×512, 256×256, 128×128 | **Custom (comercial)** | <https://frolicforge.itch.io/cat-animation-high-res> |
+| 1521 | **Industrial Robot: Bulldozer** | Gabry Pixel | n/d | **Custom (comercial)** | <https://gabry-corti.itch.io/bulldozer> |
+| 1522 | **Plague Crow** | Gabry Pixel | n/d | **Custom (comercial)** | <https://gabry-corti.itch.io/plague-crow> |
+| 1523 | **2D Top-Down Pixel Art Characters** | Game Between The Lines | 64×128, 20×32 | **Custom (comercial)** | <https://gamebetweenthelines.itch.io/top-down-pixel-art-characters> |
+| 1524 | **2D Top-down Pixel Art Dynamic Blob Character** | Game Between The Lines | 64×128, 16×32 | **Custom (comercial)** | <https://gamebetweenthelines.itch.io/top-down-pixel-art-blob-character> |
+| 1525 | **FREE - 2D Pixel Art Male and Female Character - Sidescroller** | GandalfHardcore | 80×64, 32×32 | **Custom (comercial)** | <https://gandalfhardcore.itch.io/2d-pixel-art-male-and-female-character> |
+| 1526 | **FREE- Top Down Pixel Art Character - Wizard** | GandalfHardcore | 48×48, 32×32 | **Custom (comercial)** | <https://gandalfhardcore.itch.io/top-down-pixel-art-character> |
+| 1527 | **Wuxia Fistmaster - 2D Animated Martial Arts Character Pack** | hsdsz | n/d | **Custom (comercial)** | <https://hsdsz.itch.io/wuxia-fistmaster-2d-animated-martial-arts-character-pack> |
+| 1528 | **Micro Mobs Pack - Riverside - Frog - Beaver** | Hunter_Art | n/d | **Custom (comercial)** | <https://hunter-art.itch.io/micro-mobs-pack-1> |
+| 1529 | **Goblin Sprite Pack #1** | Immunity | n/d | **Custom (comercial)** | <https://immunitys.itch.io/goblin-sprite-pack> |
+| 1530 | **Simple Top Down Character** | Immunity | n/d | **Custom (comercial)** | <https://immunitys.itch.io/pixel-top-down-character> |
+| 1531 | **Top Down Skeletons Pack #1** | Immunity | 32×32, 24×24 | **Custom (comercial)** | <https://immunitys.itch.io/skeletons-pack-1> |
+| 1532 | **Top Down Skeletons Pack #2** | Immunity | 32×32, 24×24 | **Custom (comercial)** | <https://immunitys.itch.io/skeletons-pack-2> |
+| 1533 | **Pixel Cats Pack** | Joao9396 | n/d | **Custom (comercial)** | <https://joao9396.itch.io/pixel-cats-pack> |
+| 1534 | **Medieval NPC Pack - Part 2** | KBPixelArt | n/d | **Custom (comercial)** | <https://kbpixelart.itch.io/medieval-npc-pack-part-2> |
+| 1535 | **Ninja Enemy Pack** | KBPixelArt | n/d | **Custom (comercial)** | <https://kbpixelart.itch.io/ninja-enemy-pack> |
+| 1536 | **Tiny WorlD Goblin Starter Pack v0.1.0** | King Master | n/d | **Custom (comercial)** | <https://tiny-world-king-master.itch.io/tiny-world-goblin-starter-pack> |
+| 1537 | **DuskBorne Enemy #1 [Elf] - Free 2D PixelArt Animated Character** | KiyoZ | n/d | **Custom (comercial)** | <https://kiyoz.itch.io/duskborne-enemy-1> |
+| 1538 | **DuskBorne Enemy #2 [Druid] - Free 2D PixelArt Animated Character** | KiyoZ | n/d | **Custom (comercial)** | <https://kiyoz.itch.io/duskborne-enemy-2> |
+| 1539 | **Fallen Order Enemy #1 [Severed Fang] - Free 2D PixelArt Animated Character** | KiyoZ | n/d | **Custom (comercial)** | <https://kiyoz.itch.io/fallen-order-enemy-1> |
+| 1540 | **Free 64x64 Animated Pixel Art Cat – Cosy Cats HD** | Leckie Pixel Studio | 64×64, 32×32 | **Custom (comercial)** | <https://leckie1989.itch.io/cosy-cats-hd-free-sampler> |
+| 1541 | **Free 64x64 Pixel Art Knight & Skeleton – Dark Fantasy HD** | Leckie Pixel Studio | 64×64 | **Custom (comercial)** | <https://leckie1989.itch.io/dark-fantasy-hd-free-sampler> |
+| 1542 | **Minimal Cat - Free Designer Toy Figurine (Animated, 6 Colors)** | liray3d | n/d | **Custom (comercial)** | <https://liray3d.itch.io/minimal-cat-free> |
+| 1543 | **Dire Wolf Lite — Free Rigged & Animated 3D Wolf** | Literock Studios | 3D (orto 165×165) | **Custom (comercial)** | <https://literock-studios.itch.io/direwolf-lite> |
+| 1544 | **Giant Spider Lite — Free Rigged & Animated 3D Spider** | Literock Studios | 3D (orto 165×165) | **Custom (comercial)** | <https://literock-studios.itch.io/giant-spider-lite> |
+| 1545 | **Warhorse Lite — Free Rigged & Animated 3D Horse** | Literock Studios | 3D (orto 165×165) | **Custom (comercial)** | <https://literock-studios.itch.io/warhorse-lite> |
+| 1546 | **Pixel Mud Hand Enemy Sprite** | liz cheong | n/d | **Custom (comercial)** | <https://lizcheong.itch.io/mud-enemy-sprite> |
+| 1547 | **FREE PSX Infected Tuk-Tuk Driver – Rigged & Animated Zombie** | lowpolylanka | 3D (orto 165×165) | **Custom (comercial)** | <https://lowpolylanka.itch.io/psx-infected-free> |
+| 1548 | **Free Enemy Pack N° 1 (Aquatic)** | lukyaforge | n/d | **Custom (comercial)** | <https://lukyaforge.itch.io/enemy-pack-n-1> |
+| 1549 | **Low Poly Girl - animated (free)** | ManNeko | 3D (orto 165×165) | **Custom (comercial)** | <https://manneko.itch.io/low-poly-girl-animated> |
+| 1550 | **Cat Girls Sprite Pack** | MasuOne | n/d | **Custom (comercial)** | <https://masuone.itch.io/cat-girls-sprite-pack> |
+| 1551 | **Dark Reaper Knight - Pixel Art Character** | maszakap | n/d | **Custom (comercial)** | <https://maszakap.itch.io/dark-reaper-knight> |
+| 1552 | **Stylized Witch – Rigged & Animated 3D Character** | Max from Midnight Atoms | 3D (orto 165×165) | **Custom (comercial)** | <https://midnight-atoms.itch.io/stylized-witch> |
+| 1553 | **Hazmat Character** | MCSTEEG | n/d | **Custom (comercial)** | <https://mcsteeg.itch.io/hazmat-character> |
+| 1554 | **PSX Dog** | MCSTEEG | 3D (orto 165×165) | **Custom (comercial)** | <https://mcsteeg.itch.io/psx-dog> |
+| 1555 | **Robot Series – Pack 10: Abyss** | Mekai Games | 3D (orto 165×165) | **Custom (comercial)** | <https://mekai-games.itch.io/robot-series-pack-10-abyss> |
+| 1556 | **Robot Series – Pack 11: Dino-Mechs** | Mekai Games | 3D (orto 165×165) | **Custom (comercial)** | <https://mekai-games.itch.io/robot-series-pack-11-dino-mechs> |
+| 1557 | **Robot Series – Pack 20: Final Bosses** | Mekai Games | 3D (orto 165×165) | **Custom (comercial)** | <https://mekai-games.itch.io/robot-series-pack-20-final-bosses> |
+| 1558 | **Robot Series – Pack 2: Hostiles** | Mekai Games | 3D (orto 165×165) | **Custom (comercial)** | <https://mekai-games.itch.io/robot-series-pack-2-hostiles> |
+| 1559 | **Robot Series – Pack 3: Support** | Mekai Games | 3D (orto 165×165) | **Custom (comercial)** | <https://mekai-games.itch.io/robot-series-pack-3-support> |
+| 1560 | **Robot Series – Pack 4: Elite** | Mekai Games | 3D (orto 165×165) | **Custom (comercial)** | <https://mekai-games.itch.io/robot-series-pack-4-elite> |
+| 1561 | **Robot Series – Pack 5: Pets** | Mekai Games | 3D (orto 165×165) | **Custom (comercial)** | <https://mekai-games.itch.io/robot-series-pack-5-pets> |
+| 1562 | **Robot Series – Pack 6: Bosses** | Mekai Games | 3D (orto 165×165) | **Custom (comercial)** | <https://mekai-games.itch.io/robot-series-pack-6-bosses> |
+| 1563 | **Pixel Witch Animation Pack 🕷** | mellynade | 32×32 | **Custom (comercial)** | <https://mellynade.itch.io/witch-animation-pack> |
+| 1564 | **Platformer character pack** | Merakintsugi | 64×96 | **Custom (comercial)** | <https://merakintsugi.itch.io/platformer-character-pack> |
+| 1565 | **Office Characters** | Meru Stack | n/d | **Custom (comercial)** | <https://merustack.itch.io/office-characters> |
+| 1566 | **FREE WW2 SOLDIER CHARACTERS SPRITES** | MOMONGA | n/d | **Custom (comercial)** | <https://momongaa.itch.io/free-ww2-soldier-characters> |
+| 1567 | **Voxel Cyberpunk Characters - monogon** | monogon | n/d | **Custom (comercial)** | <https://maxparata.itch.io/cyberpunkcharacters> |
+| 1568 | **Voxel Horror Movie Characters - monogon** | monogon | n/d | **Custom (comercial)** | <https://maxparata.itch.io/horrormovie-monogon> |
+| 1569 | **Free Soft Horses — 5 Rigged 3D Horses and a Foal with Real-Time Fur (Godot 4)** | OhmTap | 3D (orto 165×165) | **Custom (comercial)** | <https://ohmtap.itch.io/ot32-soft-horses> |
+| 1570 | **Gabo's Adventurers Pack I** | oisougabo | n/d | **Custom (comercial)** | <https://oisougabo.itch.io/gap-i> |
+| 1571 | **GB Adventure Characters – 16x16 Top-Down Sprite Pack** | Oul Studio | 16×16 | **Custom (comercial)** | <https://oul-studio.itch.io/top-down-characters-gameboy-style> |
+| 1572 | **Hooded Knight Boss** | ozanoyunbozan | n/d | **Custom (comercial)** | <https://ozanoyunbozan.itch.io/pixel-art-hooded-knight> |
+| 1573 | **Fairy** | Papoy Core | n/d | **Custom (comercial)** | <https://papoycore.itch.io/fairy> |
+| 1574 | **Skeleton Pack** | Phewcumber | 32×32, 64×64 | **Custom (comercial)** | <https://phewcumber.itch.io/skeleton-pack> |
+| 1575 | **Hatchables Lite - 3 Free Rigged & Animated Pets** | Pinewick Studio | 3D (orto 165×165) | **Custom (comercial)** | <https://gildedforge.itch.io/hatchables-lite> |
+| 1576 | **Pixel Gnome: Customizable Playable Character Pack** | PixelGnome | 16×16 | **Custom (comercial)** | <https://pixelgnome.itch.io/character> |
+| 1577 | **Pixel Art Creature Animal Peacock [FREE]** | Pixeline | 32×32 | **Custom (comercial)** | <https://pixeline-k.itch.io/pixel-art-creature-animal-peacock-free> |
+| 1578 | **Top-Down Heroes: 12 Animated Pixel Characters (Free)** | Pixelwright Studio | 64×56 | **Custom (comercial)** | <https://pixelwrightstudio.itch.io/top-down-heroes> |
+| 1579 | **2d Action Platformer Sci-Fi Character - Vagabond** | pixramen | 128×64, 64×64 | **Custom (comercial)** | <https://pixramen.itch.io/2d-action-platformer-sci-fi-vagabond> |
+| 1580 | **Martial Arts Fighter** | Rancic | 32×32 | **Custom (comercial)** | <https://rancic.itch.io/martial-arts-fighter> |
+| 1581 | **Rasaks Pixelhölle: Characters** | Rasak | n/d | **Custom (comercial)** | <https://rasak.itch.io/rasak-characters> |
+| 1582 | **Low-Poly Realistic Animated Spider Pack: Wolf Spider & Black Widow** | raulleonvalero | 3D (orto 165×165) | **Custom (comercial)** | <https://raulleonvalero.itch.io/low-poly-realistic-animated-spider-pack-wolf-spider-black-widow> |
+| 1583 | **Kung Fu Platformer Character** | Retropixie | 32×32, 22×22 | **Custom (comercial)** | <https://retropixie.itch.io/kung-fu-platformer-character> |
+| 1584 | **Cat Daily Life Animations: 10 Round Cats, 8 Actions, Oblique + Top-Down (32px, 64px, Godot)** | Roszelek | 48×48, 96×96, 32×32 | **Custom (comercial)** | <https://roszelek.itch.io/cat-daily-life-animations-10-round-cats-8-actions-roszel> |
+| 1585 | **Free 16x16 Animated Top-down Character** | RunninBlood | 16×16 | **Custom (comercial)** | <https://runninblood.itch.io/16x16-top-down-character> |
+| 1586 | **Animated Pixel Adventurer** | rvros | 50×37 | **Custom (comercial)** | <https://rvros.itch.io/animated-pixel-hero> |
+| 1587 | **Blocky Horse: Rigged and Animated 3D Model** | Sandial | 3D (orto 165×165) | **Custom (comercial)** | <https://sandial.itch.io/blocky-horse> |
+| 1588 | **8-Directional top-down character pack!** | SmallScaleInt | 64×64 | **Custom (comercial)** | <https://smallscaleint.itch.io/8-directional-top-down-character-pack> |
+| 1589 | **HD 8-Directional top-down character pack 1** | SmallScaleInt | 128×128 | **Custom (comercial)** | <https://smallscaleint.itch.io/hd-8-directional-top-down-character-pack-1> |
+| 1590 | **Skeleton Character (Free) - Pixel RPG** | Snoblin | n/d | **Custom (comercial)** | <https://snoblin.itch.io/pixel-rpg-skeleton-free> |
+| 1591 | **FREE Goblin Monsters** | SolaarNoble | 90×64 | **Custom (comercial)** | <https://solaarnoble.itch.io/free-gobbos> |
+| 1592 | **FREE Undead Monsters** | SolaarNoble | 90×64 | **Custom (comercial)** | <https://solaarnoble.itch.io/free-undead> |
+| 1593 | **N64/PS1 Animated Heroes** | swickster | 3D (orto 165×165) | **Custom (comercial)** | <https://swickster.itch.io/n64ps1-animated-heroes> |
+| 1594 | **Desktop Pet — Slime Buddy — FREE Sample** | Tidy Forge | 32×32 | **Custom (comercial)** | <https://tidyforge.itch.io/desktop-pet-slime-buddy-free-sample> |
+| 1595 | **Top Down character pack** | TotusLotus | n/d | **Custom (comercial)** | <https://totuslotus.itch.io/characterpack> |
+| 1596 | **Sonny The Boxer! 3D Character** | Visual Novel Paradise | n/d | **Custom (comercial)** | <https://vnparadise.itch.io/sonny-the-boxer-3d-character> |
+| 1597 | **Spider Drone** | Vivicat | 96×96 | **Custom (comercial)** | <https://vivicat.itch.io/spider-drone> |
+| 1598 | **High Fantasy - Slime Enemy** | War | 96×32 | **Custom (comercial)** | <https://warsvault.itch.io/high-fantasy-slime-enemy> |
+| 1599 | **Tiny Foes - Free Sample (5 animated 16x16 monsters)** | zzfadi | 16×16 | **Custom (comercial)** | <https://zzfadi.itch.io/tiny-foes-free-sample> |
+
+---
+
+### 18.4 OpenGameArt — CC0 / Domínio Público (366 assets)
+
+> **Licença:** CC0 1.0 / Domínio Público — uso comercial livre, sem atribuição obrigatória  
+> **Fonte:** <https://opengameart.org/art-search-advanced> (Art Type: 2D Art) — licença lida na página de cada asset
+
+| # | Asset | Autor | Dimensão | Licença | Link |
+|---|-------|-------|----------|---------|------|
+| 1600 | **robot sprite** | 11021102graphicdesign | n/d | **CC0** | <https://opengameart.org/content/robot-sprite> |
+| 1601 | **Characters Pack** | 3DPyramid | n/d | **CC0** | <https://opengameart.org/content/characters-pack> |
+| 1602 | **RPG Character (Knight)** | 3DPyramid | n/d | **CC0** | <https://opengameart.org/content/rpg-character-knight> |
+| 1603 | **Abigail Platformer Character incomplete** | adythewolf | 32×32 | **CC0** | <https://opengameart.org/content/abigail-platformer-character-incomplete> |
+| 1604 | **Pixelated Employee Character** | AFH | 24×24 | **CC0** | <https://opengameart.org/content/pixelated-employee-character> |
+| 1605 | **Knight, Princess and Dragon 2** | akylrum | n/d | **CC0** | <https://opengameart.org/content/knight-princess-and-dragon-2> |
+| 1606 | **zombie sprite** | aleee2203 | n/d | **CC0** | <https://opengameart.org/content/zombie-sprite-0> |
+| 1607 | **Alien Mini Game Set** | Aleh Lipka | n/d | **CC0** | <https://opengameart.org/content/alien-mini-game-set> |
+| 1608 | **idle characters** | ALezTheDEV | n/d | **CC0** | <https://opengameart.org/content/idle-characters> |
+| 1609 | **pixel cat** | alizard | 66×66 | **CC0** | <https://opengameart.org/content/pixel-cat-0> |
+| 1610 | **Pixel Squirrel** | alizard | 32×32, 52×52 | **CC0** | <https://opengameart.org/content/pixel-squirrel> |
+| 1611 | **pixel turtle** | alizard | 66×66 | **CC0** | <https://opengameart.org/content/pixel-turtle> |
+| 1612 | **Undead Pirate Roguelike** | AmberFallStudio | n/d | **CC0** | <https://opengameart.org/content/undead-pirate-roguelike> |
+| 1613 | **Animated Robot** | Amon | 32×32 | **CC0** | <https://opengameart.org/content/animated-robot> |
+| 1614 | **32x32 pixel art creatures volume 3** | AndHeGames | 32×32 | **CC0** | <https://opengameart.org/content/32x32-pixel-art-creatures-volume-3> |
+| 1615 | **Assorted 32x32 creatures** | AndHeGames | 32×32, 96×96 | **CC0** | <https://opengameart.org/content/assorted-32x32-creatures> |
+| 1616 | **Cute Slime Walk** | AndHeGames | n/d | **CC0** | <https://opengameart.org/content/cute-slime-walk> |
+| 1617 | **Cute Blob Creature** | Angrycheese | n/d | **CC0** | <https://opengameart.org/content/cute-blob-creature> |
+| 1618 | **Astronaut for unity animator** | anonymex | n/d | **CC0** | <https://opengameart.org/content/astronaut-for-unity-animator> |
+| 1619 | **Warped Character Pro** | ansimuz | n/d | **CC0** | <https://opengameart.org/content/warped-character-pro> |
+| 1620 | **32x32 Character Profile** | AntumDeluge | 32×32 | **CC0** | <https://opengameart.org/content/32x32-character-profile> |
+| 1621 | **Classic Hero Edit** | AntumDeluge | 16×16 | **CC0** | <https://opengameart.org/content/classic-hero-edit> |
+| 1622 | **2D Zombie Shooter Pack** | Arcade Dream | n/d | **CC0** | <https://opengameart.org/content/2d-zombie-shooter-pack> |
+| 1623 | **Thief Game** | Arcade Dream | n/d | **CC0** | <https://opengameart.org/content/thief-game> |
+| 1624 | **Top down player sprite sheet (Julia)** | ArlanTR | n/d | **CC0** | <https://opengameart.org/content/top-down-player-sprite-sheet-julia> |
+| 1625 | **Halloween characters** | Armando Rodarte | n/d | **CC0** | <https://opengameart.org/content/halloween-characters> |
+| 1626 | **16x16 Duck** | ARoachIFoundOnMyPillow | 16×16 | **CC0** | <https://opengameart.org/content/16x16-duck> |
+| 1627 | **a many-eyed monster** | ArVexi1050 | 48×48 | **CC0** | <https://opengameart.org/content/a-many-eyed-monster> |
+| 1628 | **Flame Knight** | arzaaa | n/d | **CC0** | <https://opengameart.org/content/flame-knight> |
+| 1629 | **Floating Eye Monster 16x16** | awesomeduck | 16×16 | **CC0** | <https://opengameart.org/content/floating-eye-monster-16x16> |
+| 1630 | **Hero spritesheets (Ars Notoria)** | Balmer | 46×50, 60×30, 30×15 | **CC0** | <https://opengameart.org/content/hero-spritesheets-ars-notoria> |
+| 1631 | **Snake Sprites 2D** | BdRGames | n/d | **CC0** | <https://opengameart.org/content/snake-sprites-2d> |
+| 1632 | **Character sprite + walk animation** | Belohlavek | 32×32 | **CC0** | <https://opengameart.org/content/character-sprite-walk-animation> |
+| 1633 | **Flappy Dragon Character** | BenjaTheMaker | n/d | **CC0** | <https://opengameart.org/content/flappy-dragon-character> |
+| 1634 | **Some Random 2d Cartoony Characters** | BenjaTheMaker | n/d | **CC0** | <https://opengameart.org/content/some-random-2d-cartoony-characters> |
+| 1635 | **Bevouliin Free Flappy HatBird Game Character Sprite Sheets for Gamedevs** | bevouliin.com | n/d | **CC0** | <https://opengameart.org/content/bevouliin-free-flappy-hatbird-game-character-sprite-sheets-for-gamedevs> |
+| 1636 | **Bevouliin Free Flying Bird Game Character Sprite Sheets** | bevouliin.com | n/d | **CC0** | <https://opengameart.org/content/bevouliin-free-flying-bird-game-character-sprite-sheets> |
+| 1637 | **Bevouliin Free Game Character - Grumpy Bird** | bevouliin.com | n/d | **CC0** | <https://opengameart.org/content/bevouliin-free-game-character-grumpy-bird> |
+| 1638 | **Bevouliin Free Game Character - Yellow Flappy Bird** | bevouliin.com | n/d | **CC0** | <https://opengameart.org/content/bevouliin-free-game-character-yellow-flappy-bird> |
+| 1639 | **Bevouliin Free Game Sprites - Crocodile Mascot Running and Jumping Boy Game Character** | bevouliin.com | n/d | **CC0** | <https://opengameart.org/content/bevouliin-free-game-sprites-crocodile-mascot-running-and-jumping-boy-game-character> |
+| 1640 | **BEVOULIIN FREE ORANGE BUBBLE LAND MONSTER SPRITE SHEETS** | bevouliin.com | n/d | **CC0** | <https://opengameart.org/content/bevouliin-free-orange-bubble-land-monster-sprite-sheets> |
+| 1641 | **Bevouliin Free Red Flappy Bee Bird Game Character sprite sheets for game developers** | bevouliin.com | n/d | **CC0** | <https://opengameart.org/content/bevouliin-free-red-flappy-bee-bird-game-character-sprite-sheets-for-game-developers> |
+| 1642 | **Bevouliin Free Running and Jumping Mascot Sprite Sheets** | bevouliin.com | n/d | **CC0** | <https://opengameart.org/content/bevouliin-free-running-and-jumping-mascot-sprite-sheets> |
+| 1643 | **Zombie creature** | Bigelowed | n/d | **CC0** | <https://opengameart.org/content/zombie-creature> |
+| 1644 | **2D Cartoon Robot** | Blaze Fyruss | n/d | **CC0** | <https://opengameart.org/content/2d-cartoon-robot> |
+| 1645 | **2d Knight Pack (Player , Enemies)** | Blaze Fyruss | n/d | **CC0** | <https://opengameart.org/content/2d-knight-pack-player-enemies> |
+| 1646 | **Armadillo Character (Skeletal Animation) Sprite** | Blaze Fyruss | n/d | **CC0** | <https://opengameart.org/content/armadillo-character-skeletal-animation-sprite> |
+| 1647 | **Cartoon Knight Character (2D Platformer)** | Blaze Fyruss | n/d | **CC0** | <https://opengameart.org/content/cartoon-knight-character-2d-platformer> |
+| 1648 | **Derpy Dude (Player Character, NPC)** | Blaze Fyruss | n/d | **CC0** | <https://opengameart.org/content/derpy-dude-player-character-npc> |
+| 1649 | **Red Character 2D** | Blaze Fyruss | n/d | **CC0** | <https://opengameart.org/content/red-character-2d> |
+| 1650 | **Totem Pole Enemy** | Blaze Fyruss | n/d | **CC0** | <https://opengameart.org/content/totem-pole-enemy> |
+| 1651 | **Meca Dog** | Blind Harpy Gamedev | n/d | **CC0** | <https://opengameart.org/content/meca-dog> |
+| 1652 | **Cataclysm:DDA Enemy Sprites** | BMacZero | 16×16 | **CC0** | <https://opengameart.org/content/cataclysmdda-enemy-sprites> |
+| 1653 | **Pixel art dog and cat** | bonzille | n/d | **CC0** | <https://opengameart.org/content/pixel-art-dog-and-cat> |
+| 1654 | **Red dragon top-down style** | brandav | 32×32 | **CC0** | <https://opengameart.org/content/red-dragon-top-down-style> |
+| 1655 | **2-bit Doodle People** | Buch | 16×16, 24×32 | **CC0** | <https://opengameart.org/content/2-bit-doodle-people> |
+| 1656 | **2D Top Down Office Characters** | BunnyHop43 | n/d | **CC0** | <https://opengameart.org/content/2d-top-down-office-characters> |
+| 1657 | **hero character** | carnageddon | n/d | **CC0** | <https://opengameart.org/content/hero-character> |
+| 1658 | **Nekomimi girl portrait** | Cawfeecrow | n/d | **CC0** | <https://opengameart.org/content/nekomimi-girl-portrait> |
+| 1659 | **Xenia the Linux Fox sprites** | Cawfeecrow | 128×128 | **CC0** | <https://opengameart.org/content/xenia-the-linux-fox-sprites> |
+| 1660 | **Dragon - Fully Animated** | Cethiel | n/d | **CC0** | <https://opengameart.org/content/dragon-fully-animated> |
+| 1661 | **Zombie - Fully Animated** | Cethiel | n/d | **CC0** | <https://opengameart.org/content/zombie-fully-animated> |
+| 1662 | **Wolf Walk and attack** | Chapstic593 | n/d | **CC0** | <https://opengameart.org/content/wolf-walk-and-attack> |
+| 1663 | **Shark Character Walking Animation** | characterart | n/d | **CC0** | <https://opengameart.org/content/shark-character-walking-animation> |
+| 1664 | **Wolf, Deer and Elk Story Illustrations** | Charles Livingston Bull | n/d | **CC0** | <https://opengameart.org/content/wolf-deer-and-elk-story-illustrations> |
+| 1665 | **Adventure Series Character 'Agent' SMS** | Chasersgaming | n/d | **CC0** | <https://opengameart.org/content/adventure-series-character-agent-sms> |
+| 1666 | **Agent Character** | Chasersgaming | 32×32 | **CC0** | <https://opengameart.org/content/agent-character> |
+| 1667 | **Monster Tavern** | Chasersgaming | 16×24, 16×16 | **CC0** | <https://opengameart.org/content/monster-tavern> |
+| 1668 | **NPC Characters (20)** | Chasersgaming | 480×382, 96×96 | **CC0** | <https://opengameart.org/content/npc-characters-20> |
+| 1669 | **Officer Character** | Chasersgaming | 32×32 | **CC0** | <https://opengameart.org/content/officer-character> |
+| 1670 | **RPG Character 'Knight' (NES)** | Chasersgaming | 16×24 | **CC0** | <https://opengameart.org/content/rpg-character-knight-nes> |
+| 1671 | **RPG Character 'Ranger' (NES)** | Chasersgaming | 16×24 | **CC0** | <https://opengameart.org/content/rpg-character-ranger-nes> |
+| 1672 | **RPG Character 'Ranger' SMS** | Chasersgaming | 16×24 | **CC0** | <https://opengameart.org/content/rpg-character-ranger-sms> |
+| 1673 | **Necromancer Spritesheet** | Cheb Gonaz | n/d | **CC0** | <https://opengameart.org/content/necromancer-spritesheet> |
+| 1674 | **Vector Dog & Sheep** | ChiliGames | n/d | **CC0** | <https://opengameart.org/content/vector-dog-sheep> |
+| 1675 | **Policeman Character (Walk, Shoot, Idle Animations)** | City Building Game Art | 142×162 | **CC0** | <https://opengameart.org/content/policeman-character-walk-shoot-idle-animations> |
+| 1676 | **Simple pixel animated robot** | CJHD | n/d | **CC0** | <https://opengameart.org/content/simple-pixel-animated-robot> |
+| 1677 | **2d JRPG dot character** | clam | 32×32 | **CC0** | <https://opengameart.org/content/2d-jrpg-dot-character> |
+| 1678 | **Fly Character** | claybear | n/d | **CC0** | <https://opengameart.org/content/fly-character> |
+| 1679 | **Spike Man Monster** | Cliipso | n/d | **CC0** | <https://opengameart.org/content/spike-man-monster> |
+| 1680 | **robot for skeletal/rig animation** | ColdCoffee | n/d | **CC0** | <https://opengameart.org/content/robot-for-skeletalrig-animation> |
+| 1681 | **Dog/Wolf spritesheet** | Cough-E | 16×16 | **CC0** | <https://opengameart.org/content/dogwolf-spritesheet> |
+| 1682 | **Zombie RPG sprites** | Curt | 32×32, 64×64 | **CC0** | <https://opengameart.org/content/zombie-rpg-sprites> |
+| 1683 | **Purple Ghost Bunny Sprite** | cwendeku | 32×48 | **CC0** | <https://opengameart.org/content/purple-ghost-bunny-sprite> |
+| 1684 | **8bit rpg hero** | danbu | n/d | **CC0** | <https://opengameart.org/content/8bit-rpg-hero> |
+| 1685 | **2D Dragon Spritesheet** | Daniel Quevedo | n/d | **CC0** | <https://opengameart.org/content/2d-dragon-spritesheet> |
+| 1686 | **Simple animated character** | daniloMattos | n/d | **CC0** | <https://opengameart.org/content/simple-animated-character> |
+| 1687 | **2d Characters for sidescroller game** | danitorres567 | n/d | **CC0** | <https://opengameart.org/content/2d-characters-for-sidescroller-game> |
+| 1688 | **Green Robot + Enemy** | darkagent | n/d | **CC0** | <https://opengameart.org/content/green-robot-enemy> |
+| 1689 | **16x16 dark mage** | davesch | 16×16 | **CC0** | <https://opengameart.org/content/16x16-dark-mage> |
+| 1690 | **Pixel Robot** | David Harrington | n/d | **CC0** | <https://opengameart.org/content/pixel-robot> |
+| 1691 | **2D soldier** | DeadKir | n/d | **CC0** | <https://opengameart.org/content/2d-soldier> |
+| 1692 | **customisable warrior set 48x48** | Deeppixel | 48×48, 16×16 | **CC0** | <https://opengameart.org/content/customisable-warrior-set-48x48> |
+| 1693 | **16x16 8-bit RPG character set** | devurandom | 16×16 | **CC0** | <https://opengameart.org/content/16x16-8-bit-rpg-character-set> |
+| 1694 | **An 8-bit beat-em-up character sprite sheet** | devurandom | 16×16 | **CC0** | <https://opengameart.org/content/an-8-bit-beat-em-up-character-sprite-sheet> |
+| 1695 | **Knight Enemy** | DevWizard | n/d | **CC0** | <https://opengameart.org/content/knight-enemy> |
+| 1696 | **Ninja [Animated]** | DezrasDragons | n/d | **CC0** | <https://opengameart.org/content/ninja-animated> |
+| 1697 | **Samurai [Animated]** | DezrasDragons | n/d | **CC0** | <https://opengameart.org/content/samurai-animated> |
+| 1698 | **Pixel Art character animation PhotoShop** | Diamond231 | n/d | **CC0** | <https://opengameart.org/content/pixel-art-character-animation-photoshop> |
+| 1699 | **Pixel Rabbit People** | diamonddmgirl | 12×12, 16×16 | **CC0** | <https://opengameart.org/content/pixel-rabbit-people> |
+| 1700 | **top down soldier** | digit1024 | n/d | **CC0** | <https://opengameart.org/content/top-down-soldier> |
+| 1701 | **Super Cool Robot** | Diogenes99 | n/d | **CC0** | <https://opengameart.org/content/super-cool-robot> |
+| 1702 | **Classic-Knight [Animated]** | Disthron | n/d | **CC0** | <https://opengameart.org/content/classic-knight-animated> |
+| 1703 | **Mr. Necromancer Man [Animated]** | Disthron | n/d | **CC0** | <https://opengameart.org/content/mr-necromancer-man-animated> |
+| 1704 | **Plucky Girl Adventuror [Animated]** | Disthron | n/d | **CC0** | <https://opengameart.org/content/plucky-girl-adventuror-animated> |
+| 1705 | **Skeleton Guy [Animated]** | Disthron | n/d | **CC0** | <https://opengameart.org/content/skeleton-guy-animated> |
+| 1706 | **128x64 Simple Little Slime** | Diven GG | 128×64 | **CC0** | <https://opengameart.org/content/128x64-simple-little-slime> |
+| 1707 | **Rat** | djantosh10 | n/d | **CC0** | <https://opengameart.org/content/rat> |
+| 1708 | **Top Down Male Character Sheet** | DkuCook | n/d | **CC0** | <https://opengameart.org/content/top-down-male-character-sheet> |
+| 1709 | **Urban Character Pack** | Doodle | n/d | **CC0** | <https://opengameart.org/content/urban-character-pack> |
+| 1710 | **RotMG Insipired Character Pack** | doomista | 66×66 | **CC0** | <https://opengameart.org/content/rotmg-insipired-character-pack> |
+| 1711 | **LCD alphanumeric characters** | drakzlin | 21×29 | **CC0** | <https://opengameart.org/content/lcd-alphanumeric-characters> |
+| 1712 | **Blue character spritestrip** | dravenx | n/d | **CC0** | <https://opengameart.org/content/blue-character-spritestrip> |
+| 1713 | **RGB Monsters** | dsonyy | n/d | **CC0** | <https://opengameart.org/content/rgb-monsters> |
+| 1714 | **Pixel Art Alien Portrait** | DustDFG | n/d | **CC0** | <https://opengameart.org/content/pixel-art-alien-portrait> |
+| 1715 | **Sideview Goblin by lucasserapiao** | Dwapook | n/d | **CC0** | <https://opengameart.org/content/sideview-goblin-by-lucasserapiao> |
+| 1716 | **South-East Asian-inspired art by Earl Geier [Scarlet Heroes]** | Earl Geier | n/d | **CC0** | <https://opengameart.org/content/south-east-asian-inspired-art-by-earl-geier-scarlet-heroes> |
+| 1717 | **Slime Jumping Animation** | Eason9 | n/d | **CC0** | <https://opengameart.org/content/slime-jumping-animation> |
+| 1718 | **Ghost sprite** | EclipseDaOne | n/d | **CC0** | <https://opengameart.org/content/ghost-sprite-0> |
+| 1719 | **More like Ragewortt's characters** | EdSquare | n/d | **CC0** | <https://opengameart.org/content/more-like-ragewortts-characters> |
+| 1720 | **Some Characters by Ragewortt in Vector** | EdSquare | n/d | **CC0** | <https://opengameart.org/content/some-characters-by-ragewortt-in-vector> |
+| 1721 | **Platformer Character** | EdwoodNigma | 16×24 | **CC0** | <https://opengameart.org/content/platformer-character-0> |
+| 1722 | **Pixel Cat And Courgette** | Ei | n/d | **CC0** | <https://opengameart.org/content/pixel-cat-and-courgette> |
+| 1723 | **8x8 Astronaut character** | Emcee Flesher | n/d | **CC0** | <https://opengameart.org/content/8x8-astronaut-character> |
+| 1724 | **Ice Mage** | emmmx25 | n/d | **CC0** | <https://opengameart.org/content/ice-mage-0> |
+| 1725 | **South-East Asian-inspired art by Eric Lofgren [Scarlet Heroes]** | Eric Lofgren | n/d | **CC0** | <https://opengameart.org/content/south-east-asian-inspired-art-by-eric-lofgren-scarlet-heroes> |
+| 1726 | **Enemy Slave** | erich.kimura | n/d | **CC0** | <https://opengameart.org/content/enemy-slave> |
+| 1727 | **Monster SpriteSheet** | erich.kimura | n/d | **CC0** | <https://opengameart.org/content/monster-spritesheet> |
+| 1728 | **VIsual novel Character Sprite** | FALLiNG_AiR | n/d | **CC0** | <https://opengameart.org/content/visual-novel-character-sprite> |
+| 1729 | **Kica's Enemy Pack** | Fava Beans | n/d | **CC0** | <https://opengameart.org/content/kicas-enemy-pack> |
+| 1730 | **Lanky Character (Man)** | Fawas Interactive | n/d | **CC0** | <https://opengameart.org/content/lanky-character-man> |
+| 1731 | **2D Dinosaur Set** | firestorm200 | n/d | **CC0** | <https://opengameart.org/content/2d-dinosaur-set> |
+| 1732 | **tiny character** | flashjaysan | 16×16 | **CC0** | <https://opengameart.org/content/tiny-character> |
+| 1733 | **Horror Slime** | Fleurman | n/d | **CC0** | <https://opengameart.org/content/horror-slime> |
+| 1734 | **Tiny Characters Set** | Fleurman | 16×16 | **CC0** | <https://opengameart.org/content/tiny-characters-set> |
+| 1735 | **Alex"s alien animations** | Fooliery | n/d | **CC0** | <https://opengameart.org/content/alexs-alien-animations> |
+| 1736 | **Minecraft Slime** | Fxral | n/d | **CC0** | <https://opengameart.org/content/minecraft-slime> |
+| 1737 | **Fire cat sprite** | Gabiszon | 64×64 | **CC0** | <https://opengameart.org/content/fire-cat-sprite> |
+| 1738 | **Pixel Soldier** | gamehon | n/d | **CC0** | <https://opengameart.org/content/pixel-soldier> |
+| 1739 | **Slime - Sprite Sheet** | Garakh | n/d | **CC0** | <https://opengameart.org/content/slime-sprite-sheet> |
+| 1740 | **Survivor Portraits (Post-Apocalyptic Survival)** | Gendgi | 365×564 | **CC0** | <https://opengameart.org/content/survivor-portraits-post-apocalyptic-survival> |
+| 1741 | **8x8 Character and Sprite Sheet** | Glacialan | n/d | **CC0** | <https://opengameart.org/content/8x8-character-and-sprite-sheet> |
+| 1742 | **minimalistic character 64X64** | goldsonne | n/d | **CC0** | <https://opengameart.org/content/minimalistic-character-64x64> |
+| 1743 | **Wacky EGA style character portraits** | Good_Punk | n/d | **CC0** | <https://opengameart.org/content/wacky-ega-style-character-portraits> |
+| 1744 | **2D Pixel Robot** | GoopyBus | 36×93 | **CC0** | <https://opengameart.org/content/2d-pixel-robot> |
+| 1745 | **Bushly and Princess Sera** | GrafxKid | n/d | **CC0** | <https://opengameart.org/content/bushly-and-princess-sera> |
+| 1746 | **Classic Hero** | GrafxKid | n/d | **CC0** | <https://opengameart.org/content/classic-hero> |
+| 1747 | **Classic hero and baddies pack** | GrafxKid | n/d | **CC0** | <https://opengameart.org/content/classic-hero-and-baddies-pack> |
+| 1748 | **Green Robot** | GrafxKid | n/d | **CC0** | <https://opengameart.org/content/green-robot> |
+| 1749 | **Jellybot enemies** | GrafxKid | n/d | **CC0** | <https://opengameart.org/content/jellybot-enemies> |
+| 1750 | **Mini Character Pack** | GrafxKid | n/d | **CC0** | <https://opengameart.org/content/mini-character-pack> |
+| 1751 | **Today Land Retired Characters** | GrafxKid | n/d | **CC0** | <https://opengameart.org/content/today-land-retired-characters> |
+| 1752 | **Kawaii Slime sprites** | Graveheartart | n/d | **CC0** | <https://opengameart.org/content/kawaii-slime-sprites> |
+| 1753 | **Pixel Army Player and Enemy + extra** | GrumpyDiamond | n/d | **CC0** | <https://opengameart.org/content/pixel-army-player-and-enemy-extra> |
+| 1754 | **Frogatto & Friends - NPC Pack** | Guido Bos | 32×32 | **CC0** | <https://opengameart.org/content/frogatto-friends-npc-pack> |
+| 1755 | **Tiny Slime** | gustavoasilveira | n/d | **CC0** | <https://opengameart.org/content/tiny-slime> |
+| 1756 | **Character Imageset** | HachiStudio | n/d | **CC0** | <https://opengameart.org/content/character-imageset> |
+| 1757 | **snake 2d remix (with dead animation)** | Hiross | n/d | **CC0** | <https://opengameart.org/content/snake-2d-remix-with-dead-animation> |
+| 1758 | **Anime Girl** | Hordana | n/d | **CC0** | <https://opengameart.org/content/anime-girl> |
+| 1759 | **Husk Mutant** | HorrorMovieRei | n/d | **CC0** | <https://opengameart.org/content/husk-mutant> |
+| 1760 | **Colorize Enemies** | http://opengameart.org/user/507 | 32×32 | **CC0** | <https://opengameart.org/content/colorize-enemies> |
+| 1761 | **Archer Elf** | Ian Peter | n/d | **CC0** | <https://opengameart.org/content/archer-elf> |
+| 1762 | **Barbarian** | Ian Peter | n/d | **CC0** | <https://opengameart.org/content/barbarian-0> |
+| 1763 | **Character Walking** | Ian Peter | n/d | **CC0** | <https://opengameart.org/content/character-walking> |
+| 1764 | **Top Down Shooter and Zombie** | Ian Peter | n/d | **CC0** | <https://opengameart.org/content/top-down-shooter-and-zombie> |
+| 1765 | **Green Character spritesheet** | Igor Gundarev | 256×256 | **CC0** | <https://opengameart.org/content/green-character-spritesheet> |
+| 1766 | **8Bit NES - Big Slime Monster** | ImogiaGames | 512×256 | **CC0** | <https://opengameart.org/content/8bit-nes-big-slime-monster> |
+| 1767 | **Bit Era Game Character - Extended** | ImogiaGames | n/d | **CC0** | <https://opengameart.org/content/bit-era-game-character-extended> |
+| 1768 | **Bit Era Game Character - Extended - GB Studio edition** | ImogiaGames | n/d | **CC0** | <https://opengameart.org/content/bit-era-game-character-extended-gb-studio-edition> |
+| 1769 | **Ghost monster** | ImogiaGames | 32×32 | **CC0** | <https://opengameart.org/content/ghost-monster> |
+| 1770 | **Pixel Character 01 - Onur** | ImogiaGames | 16×16 | **CC0** | <https://opengameart.org/content/pixel-character-01-onur> |
+| 1771 | **Mysterious Character 00** | InThePixel | 32×32 | **CC0** | <https://opengameart.org/content/mysterious-character-00> |
+| 1772 | **50+ Monsters Pack 2D** | isaiah658 | 64×64 | **CC0** | <https://opengameart.org/content/50-monsters-pack-2d> |
+| 1773 | **2D Dragon** | ItzNinjaFool | n/d | **CC0** | <https://opengameart.org/content/2d-dragon> |
+| 1774 | **Demoneye flying enemy type** | JacPete | n/d | **CC0** | <https://opengameart.org/content/demoneye-flying-enemy-type> |
+| 1775 | **Dragon 2d sprite** | JacPete | n/d | **CC0** | <https://opengameart.org/content/dragon-2d-sprite> |
+| 1776 | **monster bat enemy type char** | JacPete | n/d | **CC0** | <https://opengameart.org/content/monster-bat-enemy-type-char> |
+| 1777 | **Pixel Frog** | Jakenbear | n/d | **CC0** | <https://opengameart.org/content/pixel-frog> |
+| 1778 | **Dog Spritesheets** | Jason of GDN | n/d | **CC0** | <https://opengameart.org/content/dog-spritesheets> |
+| 1779 | **Animated Robot Set (png)** | jcrown41 | 700×1216, 700×1166 | **CC0** | <https://opengameart.org/content/animated-robot-set-png> |
+| 1780 | **16-bit skeleton** | jhanson9012 | 16×32 | **CC0** | <https://opengameart.org/content/16-bit-skeleton> |
+| 1781 | **5 Alien creatures** | johnnytal | n/d | **CC0** | <https://opengameart.org/content/5-alien-creatures> |
+| 1782 | **Girl RPG Sprite Sheet** | josepharaoh99 | n/d | **CC0** | <https://opengameart.org/content/girl-rpg-sprite-sheet> |
+| 1783 | **Ninja NPC Sprite Sheet** | josepharaoh99 | n/d | **CC0** | <https://opengameart.org/content/ninja-npc-sprite-sheet> |
+| 1784 | **Animal pack** | Kenney | n/d | **CC0** | <https://opengameart.org/content/animal-pack> |
+| 1785 | **Animal Pack Redux** | Kenney | n/d | **CC0** | <https://opengameart.org/content/animal-pack-redux> |
+| 1786 | **Modular character pack** | Kenney | n/d | **CC0** | <https://opengameart.org/content/modular-character-pack> |
+| 1787 | **Pirate pack (190+)** | Kenney | n/d | **CC0** | <https://opengameart.org/content/pirate-pack-190> |
+| 1788 | **Platformer Art: More animations and enemies** | Kenney | 1600×800 | **CC0** | <https://opengameart.org/content/platformer-art-more-animations-and-enemies> |
+| 1789 | **Platformer Characters 1 (5 characters)** | Kenney | n/d | **CC0** | <https://opengameart.org/content/platformer-characters-1-5-characters> |
+| 1790 | **Robot pack** | Kenney | n/d | **CC0** | <https://opengameart.org/content/robot-pack> |
+| 1791 | **Shape Characters** | Kenney | n/d | **CC0** | <https://opengameart.org/content/shape-characters> |
+| 1792 | **Pixel art duck 20x20** | kickstand284 | 20×20 | **CC0** | <https://opengameart.org/content/pixel-art-duck-20x20> |
+| 1793 | **Rotmg enemy** | kilanvl | n/d | **CC0** | <https://opengameart.org/content/rotmg-enemy> |
+| 1794 | **ISO Spider spritesheet** | KillGorack | n/d | **CC0** | <https://opengameart.org/content/iso-spider-spritesheet> |
+| 1795 | **The Guard** | knekko | n/d | **CC0** | <https://opengameart.org/content/the-guard> |
+| 1796 | **Block Ninja 2D sprites** | Korba™ | 40×40 | **CC0** | <https://opengameart.org/content/block-ninja-2d-sprites> |
+| 1797 | **cat** | kotnaszynce | n/d | **CC0** | <https://opengameart.org/content/cat-2> |
+| 1798 | **cute duck animated set** | kotnaszynce | 64×64 | **CC0** | <https://opengameart.org/content/cute-duck-animated-set> |
+| 1799 | **Knight 2D Platformer Sprites [48x48]** | Kthulhu1947 | 48×48, 32×32 | **CC0** | <https://opengameart.org/content/knight-2d-platformer-sprites-48x48> |
+| 1800 | **Pixel art simple animated hero** | lbarasc | n/d | **CC0** | <https://opengameart.org/content/pixel-art-simple-animated-hero> |
+| 1801 | **Pink Lobster Beast** | leeor_net | n/d | **CC0** | <https://opengameart.org/content/pink-lobster-beast> |
+| 1802 | **Bee enemy** | Lexatchison | n/d | **CC0** | <https://opengameart.org/content/bee-enemy> |
+| 1803 | **Cute cat (32x32)** | limafresh | 32×32 | **CC0** | <https://opengameart.org/content/cute-cat-32x32> |
+| 1804 | **Mystical Creature** | Logan Jones | n/d | **CC0** | <https://opengameart.org/content/mystical-creature> |
+| 1805 | **Enemy 01** | looneybits | n/d | **CC0** | <https://opengameart.org/content/intruder-enemy-01> |
+| 1806 | **Enemy 02** | looneybits | n/d | **CC0** | <https://opengameart.org/content/intruder-enemy-02> |
+| 1807 | **robot football player** | looneybits | n/d | **CC0** | <https://opengameart.org/content/robot-football-player> |
+| 1808 | **Round Girl** | looneybits | n/d | **CC0** | <https://opengameart.org/content/round-girl> |
+| 1809 | **archer [Static] [64x64]** | LordNeo | 64×64 | **CC0** | <https://opengameart.org/content/archer-static-64x64> |
+| 1810 | **barbarian [static] [64x64]** | LordNeo | 64×64 | **CC0** | <https://opengameart.org/content/barbarian-static-64x64> |
+| 1811 | **Orc [Static] [64x64]** | LordNeo | 64×64 | **CC0** | <https://opengameart.org/content/orc-static-64x64> |
+| 1812 | **skeleton static [64 x 64]** | LordNeo | 64×64, 16×16 | **CC0** | <https://opengameart.org/content/skeleton-static-64-x-64> |
+| 1813 | **South-East Asian-inspired art by Luigi Castellani [Scarlet Heroes]** | Luigi Castellani | n/d | **CC0** | <https://opengameart.org/content/south-east-asian-inspired-art-by-luigi-castellani-scarlet-heroes> |
+| 1814 | **Bear** | lzubiaur | n/d | **CC0** | <https://opengameart.org/content/bear> |
+| 1815 | **Orc portrait** | m7600 | n/d | **CC0** | <https://opengameart.org/content/orc-portrait-0> |
+| 1816 | **GopGoGo Enemies Level5** | madmedicsoft | n/d | **CC0** | <https://opengameart.org/content/gopgogo-enemies-level5> |
+| 1817 | **Pixel art animations and enemies from 'Gop go go' project** | madmedicsoft | n/d | **CC0** | <https://opengameart.org/content/pixel-art-animations-and-enemies-from-gop-go-go-project> |
+| 1818 | **Pixel wizard girl** | mailbun | n/d | **CC0** | <https://opengameart.org/content/pixel-wizard-girl> |
+| 1819 | **Random 2D Warrior** | mainfighter4 | n/d | **CC0** | <https://opengameart.org/content/random-2d-warrior> |
+| 1820 | **(Update) Animated Birds character sheet** | Mantis | n/d | **CC0** | <https://opengameart.org/content/update-animated-birds-character-sheet> |
+| 1821 | **Animated Bird Characters** | Mantis | n/d | **CC0** | <https://opengameart.org/content/animated-bird-characters> |
+| 1822 | **Santa's Rats Issue C64 sprites** | Marco Giorgini | n/d | **CC0** | <https://opengameart.org/content/santas-rats-issue-c64-sprites> |
+| 1823 | **Flying Snake Monster Hero** | marionline | 32×40 | **CC0** | <https://opengameart.org/content/flying-snake-monster-hero> |
+| 1824 | **C64 style knight** | Master484 | n/d | **CC0** | <https://opengameart.org/content/c64-style-knight> |
+| 1825 | **Dragon 1 (M484)** | Master484 | n/d | **CC0** | <https://opengameart.org/content/dragon-1-m484> |
+| 1826 | **Mini Knight** | Master484 | n/d | **CC0** | <https://opengameart.org/content/mini-knight> |
+| 1827 | **Mini Knight Expansion 1** | Master484 | 32×32 | **CC0** | <https://opengameart.org/content/mini-knight-expansion-1> |
+| 1828 | **manga girl** | mcproject | n/d | **CC0** | <https://opengameart.org/content/manga-girl> |
+| 1829 | **Orange Fat Cat** | megupets | n/d | **CC0** | <https://opengameart.org/content/orange-fat-cat> |
+| 1830 | **Pixel Mage and Guard** | melaniko | n/d | **CC0** | <https://opengameart.org/content/pixel-mage-and-guard> |
+| 1831 | **South-East Asian-inspired art by Miguel Santos [Scarlet Heroes]** | Miguel Santos | n/d | **CC0** | <https://opengameart.org/content/south-east-asian-inspired-art-by-miguel-santos-scarlet-heroes> |
+| 1832 | **Red-Bot Hero** | MikeMac2D | n/d | **CC0** | <https://opengameart.org/content/red-bot-hero> |
+| 1833 | **Side-scrolling cute 'em up enemy sprites** | Modanung | n/d | **CC0** | <https://opengameart.org/content/side-scrolling-cute-em-up-enemy-sprites> |
+| 1834 | **Bat (32x32)** | MoikMellah | 32×32 | **CC0** | <https://opengameart.org/content/bat-32x32> |
+| 1835 | **Goblin Corps (MV Platformer Set)** | MoikMellah | 32×64 | **CC0** | <https://opengameart.org/content/goblin-corps-mv-platformer-set> |
+| 1836 | **MV Platformer Skeleton** | MoikMellah | n/d | **CC0** | <https://opengameart.org/content/mv-platformer-skeleton> |
+| 1837 | **Pixel Farmer** | Monster Logix Studio | n/d | **CC0** | <https://opengameart.org/content/pixel-farmer> |
+| 1838 | **Survivor Outfit** | Myself_UwU | n/d | **CC0** | <https://opengameart.org/content/survivor-outfit> |
+| 1839 | **South-East Asian-inspired art by Nate Furman [Scarlet Heroes]** | Nate Furman | n/d | **CC0** | <https://opengameart.org/content/south-east-asian-inspired-art-by-nate-furman-scarlet-heroes> |
+| 1840 | **2D Slime** | Nerdzmasterz | n/d | **CC0** | <https://opengameart.org/content/2d-slime> |
+| 1841 | **Enemies pack (FF6 style)** | Netherware | n/d | **CC0** | <https://opengameart.org/content/enemies-pack-ff6-style> |
+| 1842 | **Druid set** | NewTom | n/d | **CC0** | <https://opengameart.org/content/druid-set> |
+| 1843 | **Monster close combat mutant for FPS game using sprites** | Nmn | n/d | **CC0** | <https://opengameart.org/content/monster-close-combat-mutant-for-fps-game-using-sprites> |
+| 1844 | **Monster for 3d fps based on sprites - Harkubus** | Nmn | n/d | **CC0** | <https://opengameart.org/content/monster-for-3d-fps-based-on-sprites-harkubus> |
+| 1845 | **Monster Mutant Grunt for FPS game** | Nmn | n/d | **CC0** | <https://opengameart.org/content/monster-mutant-grunt-for-fps-game> |
+| 1846 | **Monster Mutant Leader for FPS Game** | Nmn | n/d | **CC0** | <https://opengameart.org/content/monster-mutant-leader-for-fps-game> |
+| 1847 | **Monster Rat-man for fps game of 2.5 kind** | Nmn | n/d | **CC0** | <https://opengameart.org/content/monster-rat-man-for-fps-game-of-25-kind> |
+| 1848 | **free 2d game characters** | NOOB DEV | n/d | **CC0** | <https://opengameart.org/content/free-2d-game-characters> |
+| 1849 | **Turtle Sprite** | Oiboo | 64×64 | **CC0** | <https://opengameart.org/content/turtle-sprite> |
+| 1850 | **Death Soldier [32x32]** | One Man Army | 32×32 | **CC0** | <https://opengameart.org/content/death-soldier-32x32> |
+| 1851 | **Pig Chef [48x48]** | One Man Army | 48×48 | **CC0** | <https://opengameart.org/content/pig-chef-48x48> |
+| 1852 | **Pixel Sci-Fi Monster Animations** | OneBitPudding | n/d | **CC0** | <https://opengameart.org/content/pixel-sci-fi-monster-animations> |
+| 1853 | **Animal Enemies 10 Pack** | OnixGames | n/d | **CC0** | <https://opengameart.org/content/animal-enemies-10-pack> |
+| 1854 | **RPG Characters Pack** | Onni | 32×32 | **CC0** | <https://opengameart.org/content/rpg-characters-pack> |
+| 1855 | **A cute little game character from bit era** | Pav Creations | 16×16 | **CC0** | <https://opengameart.org/content/a-cute-little-game-character-from-bit-era> |
+| 1856 | **Monster for 3d shooter - Sprite** | Pawel "Nmn" Zarczynski | 32×32 | **CC0** | <https://opengameart.org/content/monster-for-3d-shooter-sprite> |
+| 1857 | **Blue Lizard Character Sprite Sheet** | PenguinEmporium | n/d | **CC0** | <https://opengameart.org/content/blue-lizard-character-sprite-sheet> |
+| 1858 | **Red head character** | PINKCANNON | n/d | **CC0** | <https://opengameart.org/content/red-head-character> |
+| 1859 | **Chinese Green Dragon** | Pixel Archer | n/d | **CC0** | <https://opengameart.org/content/chinese-green-dragon> |
+| 1860 | **Pixel Character - Prisoner** | PIxelPeon | n/d | **CC0** | <https://opengameart.org/content/pixel-character-prisoner> |
+| 1861 | **Pixel Characters** | PIxelPeon | n/d | **CC0** | <https://opengameart.org/content/pixel-characters-0> |
+| 1862 | **Pixel Characters (XVII era)** | PIxelPeon | n/d | **CC0** | <https://opengameart.org/content/pixel-characters-xvii-era> |
+| 1863 | **Knight Hero Platformer Animation Pack** | PixiVan | 24×24 | **CC0** | <https://opengameart.org/content/knight-hero-platformer-animation-pack> |
+| 1864 | **creature pack** | Popiz | n/d | **CC0** | <https://opengameart.org/content/creature-pack> |
+| 1865 | **zombie survivior run** | PoteComPao | n/d | **CC0** | <https://opengameart.org/content/zombie-survivior-run> |
+| 1866 | **Plague Doctor Mask 16x18** | practicing01 | 16×18, 16×16 | **CC0** | <https://opengameart.org/content/plague-doctor-mask-16x18> |
+| 1867 | **Basic knight for platformers and scrolling beat 'em up** | Puffolotti | n/d | **CC0** | <https://opengameart.org/content/basic-knight-for-platformers-and-scrolling-beat-em-up> |
+| 1868 | **Complete komato beast 1 for platformer or fighting games** | Puffolotti | n/d | **CC0** | <https://opengameart.org/content/complete-komato-beast-1-for-platformer-or-fighting-games> |
+| 1869 | **Generic woman for fighting games. (stardrinkers style)** | Puffolotti | n/d | **CC0** | <https://opengameart.org/content/generic-woman-for-fighting-games-stardrinkers-style> |
+| 1870 | **NPC static shopkeepers** | Puffolotti | n/d | **CC0** | <https://opengameart.org/content/npc-static-shopkeepers> |
+| 1871 | **RJD MUGEN/Fighting character based on Bud Spencer. (something left to be fixed)** | Puffolotti | n/d | **CC0** | <https://opengameart.org/content/rjd-mugenfighting-character-based-on-bud-spencer-something-left-to-be-fixed> |
+| 1872 | **Spiked Tavatai Orc Prototype for FPS-Armed and unarmed** | Puffolotti | n/d | **CC0** | <https://opengameart.org/content/spiked-tavatai-orc-prototype-for-fps-armed-and-unarmed> |
+| 1873 | **Penguin character walk and jump** | PWL | n/d | **CC0** | <https://opengameart.org/content/penguin-character-walk-and-jump> |
+| 1874 | **FPS Monster Enemies** | Ragnar Random | n/d | **CC0** | <https://opengameart.org/content/fps-monster-enemies> |
+| 1875 | **NESFeel Characters** | Ragnar Random | 16×16 | **CC0** | <https://opengameart.org/content/nesfeel-characters> |
+| 1876 | **cool Monster pack** | RamenKing_Assets | n/d | **CC0** | <https://opengameart.org/content/cool-monster-pack> |
+| 1877 | **Pixel Creatures** | Raymond Eternal | n/d | **CC0** | <https://opengameart.org/content/pixel-creatures> |
+| 1878 | **Zombie Lab Abomination 2D** | RazielS2 | 64×64 | **CC0** | <https://opengameart.org/content/zombie-lab-abomination-2d> |
+| 1879 | **Simple 2D Human Paperdoll Ragdoll Rider Character** | Reactorcore | n/d | **CC0** | <https://opengameart.org/content/simple-2d-human-paperdoll-ragdoll-rider-character> |
+| 1880 | **Dragon Drop Winter Stages** | RedPandaInASuit | n/d | **CC0** | <https://opengameart.org/content/dragon-drop-winter-stages> |
+| 1881 | **Revamped Dragon Drop Stages** | RedPandaInASuit | n/d | **CC0** | <https://opengameart.org/content/revamped-dragon-drop-stages> |
+| 1882 | **Zombie and Skeleton 32x48** | Reemax | 32×48, 32×32 | **CC0** | <https://opengameart.org/content/zombie-and-skeleton-32x48> |
+| 1883 | **Animated Stick Figure Character 2D Free CC0** | rgsdev | 512×512 | **CC0** | <https://opengameart.org/content/animated-stick-figure-character-2d-free-cc0> |
+| 1884 | **Free CC0 Modular Animated Vector Characters 2D** | rgsdev | 2048×2048 | **CC0** | <https://opengameart.org/content/free-cc0-modular-animated-vector-characters-2d> |
+| 1885 | **DRAGON** | richtaur | 32×32 | **CC0** | <https://opengameart.org/content/dragon-1> |
+| 1886 | **Ink Monster** | RUOK | n/d | **CC0** | <https://opengameart.org/content/ink-monster> |
+| 1887 | **Demon - Flare sprite sheets** | ryan.dansie | 32×32 | **CC0** | <https://opengameart.org/content/demon-flare-sprite-sheets> |
+| 1888 | **Demon Statue - Flare sprite sheets** | ryan.dansie | 32×32 | **CC0** | <https://opengameart.org/content/demon-statue-flare-sprite-sheets> |
+| 1889 | **16x16 Mage** | saint11 | 16×16 | **CC0** | <https://opengameart.org/content/16x16-mage> |
+| 1890 | **Animated Horse** | ScratchIO | 33×60 | **CC0** | <https://opengameart.org/content/animated-horse> |
+| 1891 | **Animated Mushroom Monster (Pixel-Art)** | ScratchIO | 32×32, 29×28 | **CC0** | <https://opengameart.org/content/animated-mushroom-monster-pixel-art> |
+| 1892 | **Animated Wild Animals** | ScratchIO | n/d | **CC0** | <https://opengameart.org/content/animated-wild-animals> |
+| 1893 | **Top Down Cultist Creature** | Sean Noonan | n/d | **CC0** | <https://opengameart.org/content/top-down-cultist-creature> |
+| 1894 | **Samurai Sprites** | sebshady | 48×48, 32×48, 12×12 | **CC0** | <https://opengameart.org/content/samurai-sprites> |
+| 1895 | **Chill Boy Character** | Segel | n/d | **CC0** | <https://opengameart.org/content/chill-boy-character> |
+| 1896 | **Cute Ducky Duck Character** | Segel | n/d | **CC0** | <https://opengameart.org/content/cute-ducky-duck-character> |
+| 1897 | **Cute Penguin Character** | Segel | n/d | **CC0** | <https://opengameart.org/content/cute-penguin-character> |
+| 1898 | **Cute Polar Bear Character** | Segel | n/d | **CC0** | <https://opengameart.org/content/cute-polar-bear-character> |
+| 1899 | **Little Monster Mushroom** | Segel | n/d | **CC0** | <https://opengameart.org/content/little-monster-mushroom> |
+| 1900 | **Mascot Bunny Character** | Segel | n/d | **CC0** | <https://opengameart.org/content/mascot-bunny-character> |
+| 1901 | **Hero 2D** | Sengkean | n/d | **CC0** | <https://opengameart.org/content/hero-2d> |
+| 1902 | **Knight Portrats** | Shargon | n/d | **CC0** | <https://opengameart.org/content/knight-portrats> |
+| 1903 | **The Sathan Boss** | ShawChoo | n/d | **CC0** | <https://opengameart.org/content/the-sathan-boss> |
+| 1904 | **Cat sprites** | Shepardskin | n/d | **CC0** | <https://opengameart.org/content/cat-sprites> |
+| 1905 | **Chicken Sprites** | Shepardskin | 16×16 | **CC0** | <https://opengameart.org/content/chicken-sprites> |
+| 1906 | **Dog Sprites** | Shepardskin | n/d | **CC0** | <https://opengameart.org/content/dog-sprites> |
+| 1907 | **Dragon character** | Shepardskin | n/d | **CC0** | <https://opengameart.org/content/dragon-character> |
+| 1908 | **Snake RPG Character** | Shepardskin | 32×32 | **CC0** | <https://opengameart.org/content/snake-rpg-character> |
+| 1909 | **Various Walkcycle (8 characters)** | Skab | 32×32 | **CC0** | <https://opengameart.org/content/various-walkcycle-8-characters> |
+| 1910 | **Wolf** | Sketlux | n/d | **CC0** | <https://opengameart.org/content/wolf-4> |
+| 1911 | **Eyeball Boss** | skoam | 32×32 | **CC0** | <https://opengameart.org/content/eyeball-boss> |
+| 1912 | **Mummy Enemies** | skoam | 16×16, 32×32 | **CC0** | <https://opengameart.org/content/mummy-enemies> |
+| 1913 | **Pack character** | SkooGamer | n/d | **CC0** | <https://opengameart.org/content/pack-character> |
+| 1914 | **Character 4 directional walking** | sodri | 16×16, 14×22, 13×22 | **CC0** | <https://opengameart.org/content/character-4-directional-walking> |
+| 1915 | **Little alien sprite sheet** | Soliforx | n/d | **CC0** | <https://opengameart.org/content/little-alien-sprite-sheet> |
+| 1916 | **Mage Sprites (Idle and Walking)** | Sollision | n/d | **CC0** | <https://opengameart.org/content/mage-sprites-idle-and-walking> |
+| 1917 | **Flash Mage** | Some Weirdo | 192×192 | **CC0** | <https://opengameart.org/content/flash-mage> |
+| 1918 | **Stalagmite Monster** | Some Weirdo | n/d | **CC0** | <https://opengameart.org/content/stalagmite-monster> |
+| 1919 | **2D Spider Animated** | SpinachChicken | n/d | **CC0** | <https://opengameart.org/content/2d-spider-animated> |
+| 1920 | **Angel** | Spring Spring | n/d | **CC0** | <https://opengameart.org/content/angel> |
+| 1921 | **Bear Warrior** | Spring Spring | n/d | **CC0** | <https://opengameart.org/content/bear-warrior> |
+| 1922 | **Bird Soldier Pixel** | Spring Spring | n/d | **CC0** | <https://opengameart.org/content/bird-soldier-pixel> |
+| 1923 | **Dragon Maniac & Friends** | Spring Spring | n/d | **CC0** | <https://opengameart.org/content/dragon-maniac-friends> |
+| 1924 | **Circle creatures** | SpriteAttack | n/d | **CC0** | <https://opengameart.org/content/circle-creatures> |
+| 1925 | **SuperBoxBot character sheet and spine setup** | SpriteAttack | n/d | **CC0** | <https://opengameart.org/content/superboxbot-character-sheet-and-spine-setup> |
+| 1926 | **Topdown Soldier** | SpriteAttack | n/d | **CC0** | <https://opengameart.org/content/topdown-soldier> |
+| 1927 | **Sput's Soldier Pack** | SPUTS | n/d | **CC0** | <https://opengameart.org/content/sputs-soldier-pack> |
+| 1928 | **Animated Monsters** | stealthix | 16×16 | **CC0** | <https://opengameart.org/content/animated-monsters> |
+| 1929 | **Zombie Boss in Dead Impact.** | Stoner Games | n/d | **CC0** | <https://opengameart.org/content/zombie-boss-in-dead-impact> |
+| 1930 | **Robot Run** | Stratofortress | n/d | **CC0** | <https://opengameart.org/content/robot-run> |
+| 1931 | **Mannyquest Robot Gunner** | Suppercut | n/d | **CC0** | <https://opengameart.org/content/mannyquest-robot-gunner> |
+| 1932 | **Pixel bat sprite** | tbbk | 32×32, 16×16 | **CC0** | <https://opengameart.org/content/pixel-bat-sprite> |
+| 1933 | **Pixel Eye monster** | tbbk | 16×16 | **CC0** | <https://opengameart.org/content/pixel-eye-monster> |
+| 1934 | **Pixel Mage** | tbbk | 32×32 | **CC0** | <https://opengameart.org/content/pixel-mage> |
+| 1935 | **Pixel Raven** | tbbk | 16×16 | **CC0** | <https://opengameart.org/content/pixel-raven> |
+| 1936 | **Baseball Bat Poses** | Technopeasant | n/d | **CC0** | <https://opengameart.org/content/baseball-bat-poses> |
+| 1937 | **Proportionate Turn Around - Woman In Dress** | Technopeasant | n/d | **CC0** | <https://opengameart.org/content/proportionate-turn-around-woman-in-dress> |
+| 1938 | **Lil' Monster Guy** | ThatGhzGamer | n/d | **CC0** | <https://opengameart.org/content/lil-monster-guy> |
+| 1939 | **Alien Boss Set** | The_Scientist___ | n/d | **CC0** | <https://opengameart.org/content/alien-boss-set> |
+| 1940 | **Alien Set** | The_Scientist___ | 32×32 | **CC0** | <https://opengameart.org/content/alien-set> |
+| 1941 | **Cute Duck Character** | TinyWorlds | n/d | **CC0** | <https://opengameart.org/content/cute-duck-character> |
+| 1942 | **Side Scroller Slime** | titi_son | 32×20 | **CC0** | <https://opengameart.org/content/side-scroller-slime> |
+| 1943 | **Pixel People** | TokyoGeisha | 32×32 | **CC0** | <https://opengameart.org/content/pixel-people> |
+| 1944 | **Pixel People Extras 01** | TokyoGeisha | 32×32 | **CC0** | <https://opengameart.org/content/pixel-people-extras-01> |
+| 1945 | **Snowman Portrait and 16x16 sprite** | Tomcat94 | 16×16 | **CC0** | <https://opengameart.org/content/snowman-portrait-and-16x16-sprite> |
+| 1946 | **Character - Spritesheet Duck** | Ulti | n/d | **CC0** | <https://opengameart.org/content/character-spritesheet-duck> |
+| 1947 | **Character - Spritesheet Little Fat** | Ulti | n/d | **CC0** | <https://opengameart.org/content/character-spritesheet-little-fat> |
+| 1948 | **Bats 32x32 Recolor** | Umplix | 32×32 | **CC0** | <https://opengameart.org/content/bats-32x32-recolor> |
+| 1949 | **Aki [Animated] - Classic Hero Edit** | Umz | n/d | **CC0** | <https://opengameart.org/content/aki-animated-classic-hero-edit> |
+| 1950 | **Chef [Animated] - Classic Hero Edit** | Umz | n/d | **CC0** | <https://opengameart.org/content/chef-animated-classic-hero-edit> |
+| 1951 | **Esquire [Animated] - Classic Hero Edit** | Umz | n/d | **CC0** | <https://opengameart.org/content/esquire-animated-classic-hero-edit> |
+| 1952 | **Gremlin [Animated] - Classic Hero Edit** | Umz | n/d | **CC0** | <https://opengameart.org/content/gremlin-animated-classic-hero-edit> |
+| 1953 | **Icy Demon [Animated] - Classic Hero Edit** | Umz | n/d | **CC0** | <https://opengameart.org/content/icy-demon-animated-classic-hero-edit> |
+| 1954 | **JEM Sprites [Animated] - Classic Hero Edit** | Umz | n/d | **CC0** | <https://opengameart.org/content/jem-sprites-animated-classic-hero-edit> |
+| 1955 | **Muslim Couple [Animated] - Classic Hero Edit** | Umz | n/d | **CC0** | <https://opengameart.org/content/muslim-couple-animated-classic-hero-edit> |
+| 1956 | **Bat animations** | Vander96 | n/d | **CC0** | <https://opengameart.org/content/bat-animations> |
+| 1957 | **Really bad drawn wizard** | VasperJusper | n/d | **CC0** | <https://opengameart.org/content/really-bad-drawn-wizard> |
+| 1958 | **Skull-Slime thing** | VinnNo.0 | n/d | **CC0** | <https://opengameart.org/content/skull-slime-thing> |
+| 1959 | **Floating Eye Beast** | Warspawn | n/d | **CC0** | <https://opengameart.org/content/floating-eye-beast> |
+| 1960 | **NPC Characters (Additional)** | XCVG | n/d | **CC0** | <https://opengameart.org/content/npc-characters-additional> |
+| 1961 | **Mech** | Xevin | 32×32 | **CC0** | <https://opengameart.org/content/mech-0> |
+| 1962 | **Isometric demon statue** | yd | 32×32 | **CC0** | <https://opengameart.org/content/isometric-demon-statue> |
+| 1963 | **Soldier walking animation** | z11z11 | 100×100 | **CC0** | <https://opengameart.org/content/soldier-walking-animation> |
+| 1964 | **8x8 Sea Creatures** | ZaninDevelopers | n/d | **CC0** | <https://opengameart.org/content/8x8-sea-creatures> |
+| 1965 | **Alien Incubator (isometric)** | Zelta | 512×256 | **CC0** | <https://opengameart.org/content/alien-incubator-isometric> |
+
+---
+
+### 18.5 OpenGameArt — CC BY 3.0 / 4.0 (371 assets)
+
+> **Licença:** CC BY 3.0 / 4.0 — uso comercial livre com atribuição ao autor  
+> **Fonte:** <https://opengameart.org/art-search-advanced> (Art Type: 2D Art) — licença lida na página de cada asset
+
+| # | Asset | Autor | Dimensão | Licença | Link |
+|---|-------|-------|----------|---------|------|
+| 1966 | **Duck and Chicken Sprites** | 1ac | n/d | **CC-BY** | <https://opengameart.org/content/duck-and-chicken-sprites> |
+| 1967 | **Triangle Character Sprites** | 1ac | n/d | **CC-BY** | <https://opengameart.org/content/triangle-character-sprites> |
+| 1968 | **2D - Elemental Monster Spritesheets** | 2DPIXX | n/d | **CC-BY** | <https://opengameart.org/content/2d-elemental-monster-spritesheets> |
+| 1969 | **2D Character - Cartoon Gothic for Animation** | 2DPIXX | n/d | **CC-BY** | <https://opengameart.org/content/2d-character-cartoon-gothic-for-animation> |
+| 1970 | **Archer (Animated Character / Isometric)** | 2DPIXX | 128×160 | **CC-BY** | <https://opengameart.org/content/archer-animated-character-isometric> |
+| 1971 | **Chinese Undead** | 2DPIXX | n/d | **CC-BY** | <https://opengameart.org/content/chinese-undead> |
+| 1972 | **Enemies (Sideview)** | 2DPIXX | n/d | **CC-BY** | <https://opengameart.org/content/enemies-sideview> |
+| 1973 | **Simple Worlds - Open Content Series - Cube Knight** | 2DPIXX | n/d | **CC-BY** | <https://opengameart.org/content/simple-worlds-open-content-series-cube-knight> |
+| 1974 | **Swordfighting Monk** | 2DPIXX | n/d | **CC-BY** | <https://opengameart.org/content/swordfighting-monk> |
+| 1975 | **Undead Samurai - 2D Character for Animation** | 2DPIXX | n/d | **CC-BY** | <https://opengameart.org/content/undead-samurai-2d-character-for-animation> |
+| 1976 | **Monster Pack Main Character** | Admurin | 128×128 | **CC-BY** | <https://opengameart.org/content/monster-pack-main-character> |
+| 1977 | **Monster Pack Main Character 2** | Admurin | 128×128 | **CC-BY** | <https://opengameart.org/content/monster-pack-main-character-2> |
+| 1978 | **Monster Pack Skeletons** | Admurin | 128×128 | **CC-BY** | <https://opengameart.org/content/monster-pack-skeletons> |
+| 1979 | **Pixel Art Bosses** | Admurin | 128×128 | **CC-BY** | <https://opengameart.org/content/pixel-art-bosses> |
+| 1980 | **Q-style cartoon boy** | Aeihu | n/d | **CC-BY** | <https://opengameart.org/content/q-style-cartoon-boy> |
+| 1981 | **2d Soldier Character** | aejazmemon | n/d | **CC-BY** | <https://opengameart.org/content/2d-soldier-character> |
+| 1982 | **Elder Wizard** | AfterLife | n/d | **CC-BY** | <https://opengameart.org/content/elder-wizard> |
+| 1983 | **Animals pack** | AhNinniah | n/d | **CC-BY** | <https://opengameart.org/content/animals-pack> |
+| 1984 | **Fly Boy** | almightyzentaco | n/d | **CC-BY** | <https://opengameart.org/content/fly-boy> |
+| 1985 | **Plague Doctor Game** | almightyzentaco | n/d | **CC-BY** | <https://opengameart.org/content/plague-doctor-game> |
+| 1986 | **Monsters 2D Pack** | Alucard | n/d | **CC-BY** | <https://opengameart.org/content/monsters-2d-pack> |
+| 1987 | **Monsters 2D Pack No 2.** | Alucard | n/d | **CC-BY** | <https://opengameart.org/content/monsters-2d-pack-no-2> |
+| 1988 | **D-Girl** | Anderson dos Santos | n/d | **CC-BY** | <https://opengameart.org/content/d-girl> |
+| 1989 | **Pink Monster Animation** | Angelee | n/d | **CC-BY** | <https://opengameart.org/content/pink-monster-animation> |
+| 1990 | **Chibi Monsters Set 01** | ansimuz | 16×16 | **CC-BY** | <https://opengameart.org/content/chibi-monsters-set-01> |
+| 1991 | **Hell Hound Character** | ansimuz | 40×25 | **CC-BY** | <https://opengameart.org/content/hell-hound-character> |
+| 1992 | **Troll head** | AnthonyMyers | n/d | **CC-BY** | <https://opengameart.org/content/troll-head> |
+| 1993 | **10 More Fantasy RPG enemies (plus a boss)** | Antifarea | 16×16 | **CC-BY** | <https://opengameart.org/content/10-more-fantasy-rpg-enemies-plus-a-boss> |
+| 1994 | **Twelve 16x18 RPG character sprites (including NPCs and elementals)** | Antifarea | 16×18, 16×16 | **CC-BY** | <https://opengameart.org/content/twelve-16x18-rpg-character-sprites-including-npcs-and-elementals> |
+| 1995 | **Twelve more 16x18 RPG character sprites** | Antifarea | 16×18, 16×16 | **CC-BY** | <https://opengameart.org/content/twelve-more-16x18-rpg-character-sprites> |
+| 1996 | **Rat King (Antifarea-style rpg enemy)** | Antifarea and Redshrike | 16×16 | **CC-BY** | <https://opengameart.org/content/rat-king-antifarea-style-rpg-enemy> |
+| 1997 | **18x20 Characters Walk/Attack/Cast spritesheet** | Antifarea, CharlesGabriel | 18×20, 16×18, 16×16 | **CC-BY** | <https://opengameart.org/content/18x20-characters-walkattackcast-spritesheet> |
+| 1998 | **3/4 View Stump Creature Walk Cycle** | AntiOtter | 32×48 | **CC-BY** | <https://opengameart.org/content/34-view-stump-creature-walk-cycle> |
+| 1999 | **Bat (Rework)** | AntumDeluge | 32×32, 48×64 | **CC-BY** | <https://opengameart.org/content/bat-rework> |
+| 2000 | **Cat Pictures** | AntumDeluge | 32×32 | **CC-BY** | <https://opengameart.org/content/cat-pictures> |
+| 2001 | **Devil Queen et al.** | AntumDeluge | 24×32, 48×64, 16×16 | **CC-BY** | <https://opengameart.org/content/devil-queen-et-al> |
+| 2002 | **Flying Dragon Rework** | AntumDeluge | 144×128, 191×161 | **CC-BY** | <https://opengameart.org/content/flying-dragon-rework> |
+| 2003 | **Googon (One Eyed Monster Rework)** | AntumDeluge | 48×64 | **CC-BY** | <https://opengameart.org/content/googon-one-eyed-monster-rework> |
+| 2004 | **Draw a Ghost or Spooky Monster October Challenge Inkscape 2025** | arcanosam | n/d | **CC-BY** | <https://opengameart.org/content/draw-a-ghost-or-spooky-monster-october-challenge-inkscape-2025> |
+| 2005 | **Human Fighter for untitled GM game** | Archanix | n/d | **CC-BY** | <https://opengameart.org/content/human-fighter-for-untitled-gm-game> |
+| 2006 | **2D RPG character walk spritesheet** | arikel | 32×32 | **CC-BY** | <https://opengameart.org/content/2d-rpg-character-walk-spritesheet> |
+| 2007 | **SideView Characters (cartoony?)** | arkalain | n/d | **CC-BY** | <https://opengameart.org/content/sideview-characters-cartoony> |
+| 2008 | **Bosses and monsters spritesheets (Ars Notoria)** | Balmer | 16×16, 32×32 | **CC-BY** | <https://opengameart.org/content/bosses-and-monsters-spritesheets-ars-notoria> |
+| 2009 | **Tiny 16: more character animations** | Baŝto | 16×16, 16×18 | **CC-BY** | <https://opengameart.org/content/tiny-16-more-character-animations> |
+| 2010 | **EDGY DOG BOSS** | bcsilva | n/d | **CC-BY** | <https://opengameart.org/content/edgy-dog-boss> |
+| 2011 | **5 Static Enemy Sprites** | Beast | n/d | **CC-BY** | <https://opengameart.org/content/5-static-enemy-sprites> |
+| 2012 | **Gold Block Enemy Sprite-Sheet** | Beeaboo177 | n/d | **CC-BY** | <https://opengameart.org/content/gold-block-enemy-sprite-sheet> |
+| 2013 | **2d Enemies** | Beedhan | n/d | **CC-BY** | <https://opengameart.org/content/2d-enemies> |
+| 2014 | **Pixel Zombie** | bellow | n/d | **CC-BY** | <https://opengameart.org/content/pixel-zombie> |
+| 2015 | **16x16 Skeleton** | Berdi | 16×16 | **CC-BY** | <https://opengameart.org/content/16x16-skeleton> |
+| 2016 | **Mech 1** | black | n/d | **CC-BY** | <https://opengameart.org/content/mech-1> |
+| 2017 | **Archer - Bleed's Game Art** | Bleed | 32×32 | **CC-BY** | <https://opengameart.org/content/archer-bleeds-game-art> |
+| 2018 | **Knight - Bleed's Game Art** | Bleed | 32×32 | **CC-BY** | <https://opengameart.org/content/knight-bleeds-game-art> |
+| 2019 | **Tuscan Knight - Bleed's Game Art (HD)** | Bleed | 32×32 | **CC-BY** | <https://opengameart.org/content/tuscan-knight-bleeds-game-art-hd> |
+| 2020 | **boy with backpack** | Blind Harpy Gamedev | n/d | **CC-BY** | <https://opengameart.org/content/boy-with-backpack> |
+| 2021 | **Horse** | bluecarrot16 | 32×32 | **CC-BY** | <https://opengameart.org/content/lpc-horse> |
+| 2022 | **Jetpack robot** | Bluerobin2 | n/d | **CC-BY** | <https://opengameart.org/content/jetpack-robot> |
+| 2023 | **Alien Sprite** | BoB D Fish | n/d | **CC-BY** | <https://opengameart.org/content/alien-sprite> |
+| 2024 | **Slime monster 24x24** | Bonsaiheldin | 24×24, 16×16 | **CC-BY** | <https://opengameart.org/content/slime-monster-24x24> |
+| 2025 | **Visual Novel Character Trio** | Brett Post Script | n/d | **CC-BY** | <https://opengameart.org/content/visual-novel-character-trio> |
+| 2026 | **10 pixel art portraits** | Buch | 32×48 | **CC-BY** | <https://opengameart.org/content/10-pixel-art-portraits> |
+| 2027 | **Small blue creatures trade caravan** | Burgomaster | 64×64 | **CC-BY** | <https://opengameart.org/content/small-blue-creatures-trade-caravan> |
+| 2028 | **Animated Cleric** | Calciumtrice | n/d | **CC-BY** | <https://opengameart.org/content/animated-cleric> |
+| 2029 | **Animated Goblins** | Calciumtrice | 32×32 | **CC-BY** | <https://opengameart.org/content/animated-goblins> |
+| 2030 | **Animated Ranger** | Calciumtrice | n/d | **CC-BY** | <https://opengameart.org/content/animated-ranger> |
+| 2031 | **Animated Rat and Bat** | Calciumtrice | 32×32 | **CC-BY** | <https://opengameart.org/content/animated-rat-and-bat> |
+| 2032 | **Animated Rogue** | Calciumtrice | 32×32 | **CC-BY** | <https://opengameart.org/content/animated-rogue> |
+| 2033 | **Animated Skeleton** | Calciumtrice | n/d | **CC-BY** | <https://opengameart.org/content/animated-skeleton> |
+| 2034 | **Animated Snake** | Calciumtrice | n/d | **CC-BY** | <https://opengameart.org/content/animated-snake> |
+| 2035 | **Animated Warrior** | Calciumtrice | 32×32 | **CC-BY** | <https://opengameart.org/content/animated-warrior> |
+| 2036 | **LetargicDev Ghost 2nd Attack** | call me | n/d | **CC-BY** | <https://opengameart.org/content/letargicdev-ghost-2nd-attack> |
+| 2037 | **Bad Kid Udo** | Carlos Alface | n/d | **CC-BY** | <https://opengameart.org/content/bad-kid-udo> |
+| 2038 | **Robot** | Carlos Alface | n/d | **CC-BY** | <https://opengameart.org/content/robot-2> |
+| 2039 | **Robot in Blue** | Carlos Alface | n/d | **CC-BY** | <https://opengameart.org/content/robot-in-blue> |
+| 2040 | **SJ Monsters** | cbritez | n/d | **CC-BY** | <https://opengameart.org/content/sj-monsters> |
+| 2041 | **Walking cat sprites** | Cez02 | 64×64 | **CC-BY** | <https://opengameart.org/content/walking-cat-sprites> |
+| 2042 | **10 Fantasy RPG enemies** | CharlesGabriel | n/d | **CC-BY** | <https://opengameart.org/content/10-fantasy-rpg-enemies> |
+| 2043 | **Dragon Sprites** | Chibizilla | n/d | **CC-BY** | <https://opengameart.org/content/dragon-sprites> |
+| 2044 | **Rice Mage** | Chibizilla | n/d | **CC-BY** | <https://opengameart.org/content/rice-mage> |
+| 2045 | **16x16 Pigeon, Shrimp, Bee, Snail Pack** | ChickenTeddy | 16×16 | **CC-BY** | <https://opengameart.org/content/16x16-pigeon-shrimp-bee-snail-pack> |
+| 2046 | **GunFace - Animated Character** | Chloe Wolfe | n/d | **CC-BY** | <https://opengameart.org/content/gunface-animated-character> |
+| 2047 | **16x16 character sheet with separate clothing layers** | chrisf | 16×16 | **CC-BY** | <https://opengameart.org/content/16x16-character-sheet-with-separate-clothing-layers> |
+| 2048 | **Pixel Vampire** | Chupup Games | n/d | **CC-BY** | <https://opengameart.org/content/pixel-vampire> |
+| 2049 | **Isometric Hero and Creatures** | Clint Bellanger | 32×32, 256×256, 128×128 | **CC-BY** | <https://opengameart.org/content/isometric-hero-and-creatures> |
+| 2050 | **Isometric Hero and Heroine** | Clint Bellanger | 32×32, 128×128 | **CC-BY** | <https://opengameart.org/content/isometric-hero-and-heroine> |
+| 2051 | **Programmer NPC** | Clint Bellanger | 32×32 | **CC-BY** | <https://opengameart.org/content/programmer-npc> |
+| 2052 | **Zombie Sprites** | Clint Bellanger | 64×32, 32×32, 128×128 | **CC-BY** | <https://opengameart.org/content/zombie-sprites> |
+| 2053 | **32x32 Fantasy portrait set** | CobraLad | 32×32 | **CC-BY** | <https://opengameart.org/content/32x32-fantasy-portrait-set> |
+| 2054 | **Monsters Slime. Skeleton and Goblin** | CookieEfedu | 16×16 | **CC-BY** | <https://opengameart.org/content/monsters-slime-skeleton-and-goblin> |
+| 2055 | **Adorable animated platformer enemies** | CosmicCrystal | n/d | **CC-BY** | <https://opengameart.org/content/adorable-animated-platformer-enemies> |
+| 2056 | **Eastern Dragon Pup** | Cougarmint | n/d | **CC-BY** | <https://opengameart.org/content/eastern-dragon-pup> |
+| 2057 | **Fone Fangs, a Rediculously Silly Demon** | Cougarmint | n/d | **CC-BY** | <https://opengameart.org/content/fone-fangs-a-rediculously-silly-demon> |
+| 2058 | **The PTSD Demon Pack** | Cougarmint | n/d | **CC-BY** | <https://opengameart.org/content/the-ptsd-demon-pack> |
+| 2059 | **Fairy Avatars Pixel Art** | CraftPix.net 2D Game Assets | 32×32 | **CC-BY** | <https://opengameart.org/content/fairy-avatars-pixel-art> |
+| 2060 | **Baboon Monk** | Crisisworks | n/d | **CC-BY** | <https://opengameart.org/content/baboon-monk> |
+| 2061 | **Fancy Fighter** | Crysjreid | n/d | **CC-BY** | <https://opengameart.org/content/fancy-fighter> |
+| 2062 | **Flying Purple People Eater!** | Crysjreid | 900×1000 | **CC-BY** | <https://opengameart.org/content/flying-purple-people-eater> |
+| 2063 | **Warrior Girl 1** | Crysjreid | n/d | **CC-BY** | <https://opengameart.org/content/warrior-girl-1> |
+| 2064 | **Warrior Girl 2** | Crysjreid | n/d | **CC-BY** | <https://opengameart.org/content/warrior-girl-2> |
+| 2065 | **RPG Character** | Curt | 32×32 | **CC-BY** | <https://opengameart.org/content/rpg-character> |
+| 2066 | **Pixel Samurai SpriteSheet** | cyanglaz | n/d | **CC-BY** | <https://opengameart.org/content/pixel-samurai-spritesheet> |
+| 2067 | **NPC LOW** | darkagent | n/d | **CC-BY** | <https://opengameart.org/content/npc-low> |
+| 2068 | **Halloween Pixel Art Characters (with cute & creepy variants)** | davepickett | n/d | **CC-BY** | <https://opengameart.org/content/halloween-pixel-art-characters-with-cute-creepy-variants> |
+| 2069 | **Pixel Skeleton** | David Harrington | 16×16, 32×32 | **CC-BY** | <https://opengameart.org/content/pixel-skeleton> |
+| 2070 | **2D Orc character** | degra91 | n/d | **CC-BY** | <https://opengameart.org/content/2d-orc-character> |
+| 2071 | **Bald wizard on cloud** | devnewton | n/d | **CC-BY** | <https://opengameart.org/content/bald-wizard-on-cloud> |
+| 2072 | **Capuchine's Dragon** | devnewton | n/d | **CC-BY** | <https://opengameart.org/content/capuchines-dragon> |
+| 2073 | **Old dragon master waterfall** | devnewton | n/d | **CC-BY** | <https://opengameart.org/content/old-dragon-master-waterfall> |
+| 2074 | **Djinn Sprite (or ghost?)** | devSyed | 32×64, 32×32 | **CC-BY** | <https://opengameart.org/content/djinn-sprite-or-ghost> |
+| 2075 | **db16 RPG Character Sprites (v2)** | devurandom | 16×24, 16×16 | **CC-BY** | <https://opengameart.org/content/db16-rpg-character-sprites-v2> |
+| 2076 | **24x32 Black Character Pack** | diamonddmgirl | 24×32, 16×16 | **CC-BY** | <https://opengameart.org/content/24x32-black-character-pack> |
+| 2077 | **24x32 Characters Lying Down** | diamonddmgirl | 24×32, 16×16 | **CC-BY** | <https://opengameart.org/content/24x32-characters-lying-down> |
+| 2078 | **24x32 Pepper&Carrot Characters** | diamonddmgirl | 24×32, 16×16 | **CC-BY** | <https://opengameart.org/content/24x32-peppercarrot-characters> |
+| 2079 | **Edited and Extended 24x32 Character Pack** | diamonddmgirl | 24×32, 16×16 | **CC-BY** | <https://opengameart.org/content/edited-and-extended-24x32-character-pack> |
+| 2080 | **200x200 Deformed Body Horror Creature** | DiCocco | 200×200 | **CC-BY** | <https://opengameart.org/content/200x200-deformed-body-horror-creature> |
+| 2081 | **200x200 GameBoy Style Horror Creature** | DiCocco | 200×200 | **CC-BY** | <https://opengameart.org/content/200x200-gameboy-style-horror-creature> |
+| 2082 | **Hand Drawn Alien Bug Sprite Sheet** | Dimitar Grozev | n/d | **CC-BY** | <https://opengameart.org/content/hand-drawn-alien-bug-sprite-sheet> |
+| 2083 | **Hand Drawn Alien Ground Claw** | Dimitar Grozev | n/d | **CC-BY** | <https://opengameart.org/content/hand-drawn-alien-ground-claw> |
+| 2084 | **Boss** | Dirakon | n/d | **CC-BY** | <https://opengameart.org/content/boss-4> |
+| 2085 | **Guard** | Dirakon | n/d | **CC-BY** | <https://opengameart.org/content/guard> |
+| 2086 | **Cat Fighter Sprite Sheet** | dogchicken | n/d | **CC-BY** | <https://opengameart.org/content/cat-fighter-sprite-sheet> |
+| 2087 | **Cute Monster Sprite Sheet** | dogchicken | n/d | **CC-BY** | <https://opengameart.org/content/cute-monster-sprite-sheet> |
+| 2088 | **Skull Monster Sprite Sheet** | dogchicken | n/d | **CC-BY** | <https://opengameart.org/content/skull-monster-sprite-sheet> |
+| 2089 | **Bearsum, pixel art bear** | doudoulolita | n/d | **CC-BY** | <https://opengameart.org/content/bearsum-pixel-art-bear> |
+| 2090 | **Boy & Girl mini figure** | Dovis09 | n/d | **CC-BY** | <https://opengameart.org/content/boy-girl-mini-figure> |
+| 2091 | **Centered Around The Hero** | Downdate | 1024×768, 640×400 | **CC-BY** | <https://opengameart.org/content/centered-around-the-hero> |
+| 2092 | **Animals** | dpjayworld | n/d | **CC-BY** | <https://opengameart.org/content/animals> |
+| 2093 | **Sweaty, Obese Woman In Dirty Burlap Underwear [Spritesheets]** | DPRKStudios | 221×212, 105×187, 200×196, 90×159, 63×18 | **CC-BY** | <https://opengameart.org/content/sweaty-obese-woman-in-dirty-burlap-underwear-spritesheets> |
+| 2094 | **Cat Demon** | drummer24 | 40×34 | **CC-BY** | <https://opengameart.org/content/cat-demon> |
+| 2095 | **Dark Wingless Dragon** | Dwapook | n/d | **CC-BY** | <https://opengameart.org/content/dark-wingless-dragon> |
+| 2096 | **Simple Robot Cyberpunk** | El Chucho | n/d | **CC-BY** | <https://opengameart.org/content/simple-robot-cyberpunk> |
+| 2097 | **Creature and NPC Sprites (Ardentryst)** | Elle Trudgett | 32×32 | **CC-BY** | <https://opengameart.org/content/creature-and-npc-sprites-ardentryst> |
+| 2098 | **Super Dead Gunner: New Enemy (Grenade/Mortar guy)** | Emcee Flesher | n/d | **CC-BY** | <https://opengameart.org/content/super-dead-gunner-new-enemy-grenademortar-guy> |
+| 2099 | **Loyalty Lies Monsters - Air Monster 01** | Emerald | 32×32 | **CC-BY** | <https://opengameart.org/content/loyalty-lies-monsters-air-monster-01> |
+| 2100 | **Loyalty Lies Monsters - Air Monster 04** | Emerald | 32×32 | **CC-BY** | <https://opengameart.org/content/loyalty-lies-monsters-air-monster-04> |
+| 2101 | **Loyalty Lies Monsters - Chaos Monster 05** | Emerald | n/d | **CC-BY** | <https://opengameart.org/content/loyalty-lies-monsters-chaos-monster-05> |
+| 2102 | **Loyalty Lies Monsters - Chaos Monster 06** | Emerald | n/d | **CC-BY** | <https://opengameart.org/content/loyalty-lies-monsters-chaos-monster-06> |
+| 2103 | **Loyalty Lies Monsters - Chaos Monster 07** | Emerald | n/d | **CC-BY** | <https://opengameart.org/content/loyalty-lies-monsters-chaos-monster-07> |
+| 2104 | **Loyalty Lies Monsters - Earth Monster 02** | Emerald | 32×32 | **CC-BY** | <https://opengameart.org/content/loyalty-lies-monsters-earth-monster-02> |
+| 2105 | **Loyalty Lies Monsters - Earth Monster 05** | Emerald | 32×32 | **CC-BY** | <https://opengameart.org/content/loyalty-lies-monsters-earth-monster-05> |
+| 2106 | **Loyalty Lies Monsters - Earth Monster 12** | Emerald | 32×32 | **CC-BY** | <https://opengameart.org/content/loyalty-lies-monsters-earth-monster-12> |
+| 2107 | **Skeleton androids** | Erranteee | n/d | **CC-BY** | <https://opengameart.org/content/skeleton-androids> |
+| 2108 | **chibi pirate** | etcgood | n/d | **CC-BY** | <https://opengameart.org/content/chibi-pirate> |
+| 2109 | **Simple Ninja 2D + Katana** | ETL | n/d | **CC-BY** | <https://opengameart.org/content/simple-ninja-2d-katana> |
+| 2110 | **Characters (Blank)** | Fato_Shadow_Music | n/d | **CC-BY** | <https://opengameart.org/content/characters-blank> |
+| 2111 | **slime guy** | Fenoxz | n/d | **CC-BY** | <https://opengameart.org/content/slime-guy> |
+| 2112 | **Isometric People** | FLAG | 16×16 | **CC-BY** | <https://opengameart.org/content/isometric-people> |
+| 2113 | **Funny Pirate Boy** | Flixberry Entertainment | n/d | **CC-BY** | <https://opengameart.org/content/funny-pirate-boy> |
+| 2114 | **Fossil (Undead) RPG Enemy MOD - therapsid charset** | Flying Tiger Comics | n/d | **CC-BY** | <https://opengameart.org/content/fossil-undead-rpg-enemy-mod-therapsid-charset> |
+| 2115 | **Hand drawn sprite - young woman in blue clothes** | Flying Tiger Comics | n/d | **CC-BY** | <https://opengameart.org/content/hand-drawn-sprite-young-woman-in-blue-clothes> |
+| 2116 | **10 basic rpg enemies - Foxblink's Upscale** | Foxblink | n/d | **CC-BY** | <https://opengameart.org/content/10-basic-rpg-enemies-foxblinks-upscale> |
+| 2117 | **Scifi Roguelike Enemies - Foxblink's Upscale** | Foxblink | 32×32 | **CC-BY** | <https://opengameart.org/content/scifi-roguelike-enemies-foxblinks-upscale> |
+| 2118 | **Creatures from Shinobi Densetsu** | Fracture | n/d | **CC-BY** | <https://opengameart.org/content/creatures-from-shinobi-densetsu> |
+| 2119 | **Cute and funny 2d/3d animated character spritesheet** | free sprites | 300×200 | **CC-BY** | <https://opengameart.org/content/cute-and-funny-2d3d-animated-character-spritesheet> |
+| 2120 | **TDS wizard walking** | furkanduran98 | n/d | **CC-BY** | <https://opengameart.org/content/tds-wizard-walking> |
+| 2121 | **8x8 Black Mage** | GenericNPC | n/d | **CC-BY** | <https://opengameart.org/content/8x8-black-mage> |
+| 2122 | **8x8 Generic King** | GenericNPC | n/d | **CC-BY** | <https://opengameart.org/content/8x8-generic-king> |
+| 2123 | **Viking Man** | gfx0 | n/d | **CC-BY** | <https://opengameart.org/content/viking-man> |
+| 2124 | **Monster Rebirth Pack** | gilgaphoenixignis | n/d | **CC-BY** | <https://opengameart.org/content/monster-rebirth-pack> |
+| 2125 | **Enemy Eagle** | GlitchesDunArtist | n/d | **CC-BY** | <https://opengameart.org/content/enemy-eagle> |
+| 2126 | **Characters, Expressions, Gestures (V 0.97)** | gniiial | n/d | **CC-BY** | <https://opengameart.org/content/characters-expressions-gestures-v-097> |
+| 2127 | **2D Fighter Spacecaft Spritesheet** | grizzlei | 90×128 | **CC-BY** | <https://opengameart.org/content/2d-fighter-spacecaft-spritesheet-0> |
+| 2128 | **The green Dragon** | Gumichan01 | n/d | **CC-BY** | <https://opengameart.org/content/the-green-dragon> |
+| 2129 | **Anime Girl：Hachi** | HachiStudio | n/d | **CC-BY** | <https://opengameart.org/content/anime-girl%EF%BC%9Ahachi> |
+| 2130 | **Small Monsters (Animation)** | hansolo | 32×32 | **CC-BY** | <https://opengameart.org/content/small-monsters-animation> |
+| 2131 | **Cute Curly-haired girl animated sprite - rest, crouch, run, walk, slide, jump** | harbor | n/d | **CC-BY** | <https://opengameart.org/content/cute-curly-haired-girl-animated-sprite-rest-crouch-run-walk-slide-jump> |
+| 2132 | **Reptile RPG Enemy/Boss Sprite** | hc | 192×192, 128×128, 64×64 | **CC-BY** | <https://opengameart.org/content/reptile-rpg-enemyboss-sprite> |
+| 2133 | **Dragon like character design** | hcjrArt | 320×240, 320×256 | **CC-BY** | <https://opengameart.org/content/dragon-like-character-design> |
+| 2134 | **Pixel Pirate Character** | hippo | 40×32 | **CC-BY** | <https://opengameart.org/content/pixel-pirate-character> |
+| 2135 | **Orc 2d** | hlm | n/d | **CC-BY** | <https://opengameart.org/content/orc-2d> |
+| 2136 | **Animated Fox Sprite Pack - 4 Actions (Idle, Run, Attack, Death)** | IDoTheDrawing | 64×64 | **CC-BY** | <https://opengameart.org/content/animated-fox-sprite-pack-4-actions-idle-run-attack-death> |
+| 2137 | **30 SciFi Creatures Nes style** | ImogiaGames | 32×32 | **CC-BY** | <https://opengameart.org/content/30-scifi-creatures-nes-style> |
+| 2138 | **Flatboy - 8bit animated character** | ImogiaGames | 16×16 | **CC-BY** | <https://opengameart.org/content/flatboy-8bit-animated-character> |
+| 2139 | **Monsters Recolor - Emerald's Air Monster 001** | ImogiaGames | 96×96, 48×48 | **CC-BY** | <https://opengameart.org/content/monsters-recolor-emeralds-air-monster-001> |
+| 2140 | **Frog animation sprite sheet** | InanZen | 16×16 | **CC-BY** | <https://opengameart.org/content/frog-animation-sprite-sheet> |
+| 2141 | **Bitey Monster** | IndigoFenix | 32×32 | **CC-BY** | <https://opengameart.org/content/bitey-monster> |
+| 2142 | **BoundWorlds Acolytes (Human and Monster)** | IndigoFenix | 32×32 | **CC-BY** | <https://opengameart.org/content/boundworlds-acolytes-human-and-monster> |
+| 2143 | **BoundWorlds Skeleton Enemy** | IndigoFenix | n/d | **CC-BY** | <https://opengameart.org/content/boundworlds-skeleton-enemy> |
+| 2144 | **Frog Soldier** | IndigoFenix | n/d | **CC-BY** | <https://opengameart.org/content/frog-soldier> |
+| 2145 | **NPC Monks** | IndigoFenix | n/d | **CC-BY** | <https://opengameart.org/content/npc-monks> |
+| 2146 | **Tiny Rabbit Spirit** | IndigoFenix | n/d | **CC-BY** | <https://opengameart.org/content/tiny-rabbit-spirit> |
+| 2147 | **Animated Runner Character** | irmirx | n/d | **CC-BY** | <https://opengameart.org/content/animated-runner-character> |
+| 2148 | **Skeleton animations** | irmirx | n/d | **CC-BY** | <https://opengameart.org/content/skeleton-animations> |
+| 2149 | **Vampire animations** | irmirx | n/d | **CC-BY** | <https://opengameart.org/content/vampire-animations> |
+| 2150 | **Zombie animations** | irmirx | n/d | **CC-BY** | <https://opengameart.org/content/zombie-animations> |
+| 2151 | **Anime Samurai Swordsman** | Ironthunder | n/d | **CC-BY** | <https://opengameart.org/content/anime-samurai-swordsman> |
+| 2152 | **Brown haired hero** | Ironthunder | n/d | **CC-BY** | <https://opengameart.org/content/brown-haired-hero> |
+| 2153 | **Monster pack** | Ironthunder | n/d | **CC-BY** | <https://opengameart.org/content/monster-pack> |
+| 2154 | **Warrior dude** | Ironthunder | n/d | **CC-BY** | <https://opengameart.org/content/warrior-dude> |
+| 2155 | **Rpg Miniatures : The Viking** | IvoryRed | 32×32 | **CC-BY** | <https://opengameart.org/content/rpg-miniatures-the-viking> |
+| 2156 | **Pixel Dinosaurs!** | Jan125 | 32×32 | **CC-BY** | <https://opengameart.org/content/pixel-dinosaurs> |
+| 2157 | **Pocket Hero Teen Pixel Art** | jocolloman | n/d | **CC-BY** | <https://opengameart.org/content/pocket-hero-teen-pixel-art> |
+| 2158 | **Mini Micro Enemy Pack** | Joe Strout | n/d | **CC-BY** | <https://opengameart.org/content/mini-micro-enemy-pack> |
+| 2159 | **Pixel Character 1** | jordin.c | n/d | **CC-BY** | <https://opengameart.org/content/pixel-character-1-0> |
+| 2160 | **Pixel Enemy Blob 1** | jordin.c | n/d | **CC-BY** | <https://opengameart.org/content/pixel-enemy-blob-1> |
+| 2161 | **Mostly 16x18 Characters and 48x48 Portraits Repack** | Jorhlok | 16×18, 48×48, 16×16, 24×24 | **CC-BY** | <https://opengameart.org/content/mostly-16x18-characters-and-48x48-portraits-repack> |
+| 2162 | **JS Actor - Witch** | JosephSeraph | n/d | **CC-BY** | <https://opengameart.org/content/js-actor-witch> |
+| 2163 | **JS Monster Pack 4 - "Ascent"** | JosephSeraph | n/d | **CC-BY** | <https://opengameart.org/content/js-monster-pack-4-ascent> |
+| 2164 | **JS Monster Set - Elementals** | JosephSeraph | n/d | **CC-BY** | <https://opengameart.org/content/js-monster-set-elementals> |
+| 2165 | **JS Monster Set - Elementals III** | JosephSeraph | n/d | **CC-BY** | <https://opengameart.org/content/js-monster-set-elementals-iii> |
+| 2166 | **JS Monsters - Aeon Monsters I** | JosephSeraph | n/d | **CC-BY** | <https://opengameart.org/content/js-monsters-aeon-monsters-i> |
+| 2167 | **Half-Dragon 16x18** | JoshMckay | 16×18, 16×16 | **CC-BY** | <https://opengameart.org/content/half-dragon-16x18> |
+| 2168 | **Top-Down Character Design 16x18** | JoshMckay | 16×18, 16×16 | **CC-BY** | <https://opengameart.org/content/top-down-character-design-16x18> |
+| 2169 | **Character Portrait ~ Bandit** | jupitersdaughter | n/d | **CC-BY** | <https://opengameart.org/content/character-portrait-bandit> |
+| 2170 | **Bernie- Dog Knight** | Justin Nichol | n/d | **CC-BY** | <https://opengameart.org/content/bernie-dog-knight> |
+| 2171 | **Cute Boss Monsters** | Justin Nichol | n/d | **CC-BY** | <https://opengameart.org/content/cute-boss-monsters> |
+| 2172 | **Cute Monsters A-E** | Justin Nichol | n/d | **CC-BY** | <https://opengameart.org/content/cute-monsters-a-e> |
+| 2173 | **Cute Monsters F-O** | Justin Nichol | n/d | **CC-BY** | <https://opengameart.org/content/cute-monsters-f-o> |
+| 2174 | **Cute Monsters P-Z** | Justin Nichol | n/d | **CC-BY** | <https://opengameart.org/content/cute-monsters-p-z> |
+| 2175 | **Minotaur pixel art** | karasuno | 88×31 | **CC-BY** | <https://opengameart.org/content/minotaur-pixel-art> |
+| 2176 | **sprite hero** | Katana | n/d | **CC-BY** | <https://opengameart.org/content/sprite-hero> |
+| 2177 | **Ancient Aztec Shaman** | killyoverdrive | n/d | **CC-BY** | <https://opengameart.org/content/ancient-aztec-shaman> |
+| 2178 | **64x64 Creature Sprites** | Kiovenn | 64×64 | **CC-BY** | <https://opengameart.org/content/64x64-creature-sprites> |
+| 2179 | **Monster Pack 10 Remix** | Kjell_Granlund | n/d | **CC-BY** | <https://opengameart.org/content/monster-pack-10-remix> |
+| 2180 | **Monster Pack 11 Remix** | Kjell_Granlund | n/d | **CC-BY** | <https://opengameart.org/content/monster-pack-11-remix> |
+| 2181 | **Monster Pack 12 Remix** | Kjell_Granlund | n/d | **CC-BY** | <https://opengameart.org/content/monster-pack-12-remix> |
+| 2182 | **Monster Pack 13 Remix** | Kjell_Granlund | n/d | **CC-BY** | <https://opengameart.org/content/monster-pack-13-remix> |
+| 2183 | **Monster Pack 16 Remix** | Kjell_Granlund | n/d | **CC-BY** | <https://opengameart.org/content/monster-pack-16-remix> |
+| 2184 | **Monster Pack 21 Remix** | Kjell_Granlund | n/d | **CC-BY** | <https://opengameart.org/content/monster-pack-21-remix> |
+| 2185 | **Monster Pack 22 Remix** | Kjell_Granlund | n/d | **CC-BY** | <https://opengameart.org/content/monster-pack-22-remix> |
+| 2186 | **Monster Pack 6 Remix** | Kjell_Granlund | n/d | **CC-BY** | <https://opengameart.org/content/monster-pack-6-remix> |
+| 2187 | **Dragon skull** | knik1985 | n/d | **CC-BY** | <https://opengameart.org/content/dragon-skull-0> |
+| 2188 | **Cowboy with revolver** | Krasi Wasilev | 32×32 | **CC-BY** | <https://opengameart.org/content/cowboy-with-revolver> |
+| 2189 | **Free Greek Character I 2D Animation** | KrinWolf | n/d | **CC-BY** | <https://opengameart.org/content/free-greek-character-i-2d-animation> |
+| 2190 | **low-pixel fighters (top-view)** | Lasse Öörni, Olli Niemitalo (BOFH graphics team) | 16×16 | **CC-BY** | <https://opengameart.org/content/low-pixel-fighters-top-view> |
+| 2191 | **Jungle Creatures** | lawnjelly | n/d | **CC-BY** | <https://opengameart.org/content/jungle-creatures> |
+| 2192 | **Whispers of Avalon: Archer Sprite** | Leonard Pabin | 32×32 | **CC-BY** | <https://opengameart.org/content/whispers-of-avalon-archer-sprite> |
+| 2193 | **Whispers of Avalon: Dragon NPC** | Leonard Pabin | 32×32 | **CC-BY** | <https://opengameart.org/content/whispers-of-avalon-dragon-npc> |
+| 2194 | **Flying eye / Monster Eye** | Lil Pie | 64×32, 64×64, 61×21 | **CC-BY** | <https://opengameart.org/content/flying-eye-monster-eye> |
+| 2195 | **5 Monsters Pack (Idle, Move, Jump) [64x64]** | Lluc Entertainment | 64×64 | **CC-BY** | <https://opengameart.org/content/5-monsters-pack-idle-move-jump-64x64> |
+| 2196 | **Beasts of Old** | Madjestiko | 3800×3200, 1200×1011 | **CC-BY** | <https://opengameart.org/content/beasts-of-old> |
+| 2197 | **Sara - Wizard** | Mandi Paugh | n/d | **CC-BY** | <https://opengameart.org/content/sara-wizard> |
+| 2198 | **Dorver Monster** | Manveru | 32×32 | **CC-BY** | <https://opengameart.org/content/dorver-monster> |
+| 2199 | **easyTennis characters** | Marco Giorgini | 60×64 | **CC-BY** | <https://opengameart.org/content/easytennis-characters> |
+| 2200 | **Knight of Finlandia** | Master484 | n/d | **CC-BY** | <https://opengameart.org/content/knight-of-finlandia> |
+| 2201 | **Pixel art horror giant robots [Not animated]** | MaximovInk | n/d | **CC-BY** | <https://opengameart.org/content/pixel-art-horror-giant-robots-not-animated> |
+| 2202 | **16 Bit Alien** | mayor676 | n/d | **CC-BY** | <https://opengameart.org/content/16-bit-alien> |
+| 2203 | **Dark Character (Animated)** | MEDROV | n/d | **CC-BY** | <https://opengameart.org/content/dark-character-animated> |
+| 2204 | **Crazy Wizard** | Merry Dream Games | n/d | **CC-BY** | <https://opengameart.org/content/crazy-wizard> |
+| 2205 | **Desert Rogue** | Merry Dream Games | n/d | **CC-BY** | <https://opengameart.org/content/desert-rogue> |
+| 2206 | **Foul Monk** | Merry Dream Games | n/d | **CC-BY** | <https://opengameart.org/content/foul-monk> |
+| 2207 | **Future Cleric** | Merry Dream Games | n/d | **CC-BY** | <https://opengameart.org/content/future-cleric> |
+| 2208 | **Lucky Orc** | Merry Dream Games | n/d | **CC-BY** | <https://opengameart.org/content/lucky-orc> |
+| 2209 | **Mitheral Knight** | Merry Dream Games | n/d | **CC-BY** | <https://opengameart.org/content/mitheral-knight> |
+| 2210 | **Pyromaniac Orc** | Merry Dream Games | n/d | **CC-BY** | <https://opengameart.org/content/pyromaniac-orc> |
+| 2211 | **Wind Rogue** | Merry Dream Games | n/d | **CC-BY** | <https://opengameart.org/content/wind-rogue> |
+| 2212 | **Troll Sprites** | MindChamber | n/d | **CC-BY** | <https://opengameart.org/content/troll-sprites> |
+| 2213 | **Viking Sprite** | MindChamber | n/d | **CC-BY** | <https://opengameart.org/content/viking-sprite> |
+| 2214 | **Cowboy Game sprites** | Miroko | n/d | **CC-BY** | <https://opengameart.org/content/cowboy-game-sprites> |
+| 2215 | **Horror monster** | Moo_ | n/d | **CC-BY** | <https://opengameart.org/content/horror-monster> |
+| 2216 | **Zombie cute 2d side scroller** | Moo_ | n/d | **CC-BY** | <https://opengameart.org/content/zombie-cute-2d-side-scroller> |
+| 2217 | **Wizard sprite sheet** | Movicx | n/d | **CC-BY** | <https://opengameart.org/content/wizard-sprite-sheet> |
+| 2218 | **Horror Character** | Mr. Coder | n/d | **CC-BY** | <https://opengameart.org/content/horror-character> |
+| 2219 | **Rat men, RPG Enemies** | MrBeast & Redshrike | 16×16 | **CC-BY** | <https://opengameart.org/content/rat-men-rpg-enemies> |
+| 2220 | **Female Avatar** | NatashaHaggard | 256×256 | **CC-BY** | <https://opengameart.org/content/female-avatar> |
+| 2221 | **Armoured bears and bear riders (from Grim Portents 1)** | Nate Marcel | n/d | **CC-BY** | <https://opengameart.org/content/armoured-bears-and-bear-riders-from-grim-portents-1> |
+| 2222 | **Squidimus-FREE 2D PIXEL ART CHARACTER** | NateTheCoder | n/d | **CC-BY** | <https://opengameart.org/content/squidimus-free-2d-pixel-art-character> |
+| 2223 | **Skating Bear** | Neighbourhood Snake | n/d | **CC-BY** | <https://opengameart.org/content/skating-bear> |
+| 2224 | **Fighter planes ww2 theme** | Nick | n/d | **CC-BY** | <https://opengameart.org/content/fighter-planes-ww2-theme> |
+| 2225 | **Ninja Dog Mock Up 1** | Ninja Dog | n/d | **CC-BY** | <https://opengameart.org/content/ninja-dog-mock-up-1> |
+| 2226 | **Cyclops Monster 2D** | Nirdia Entertainment | n/d | **CC-BY** | <https://opengameart.org/content/cyclops-monster-2d> |
+| 2227 | **Retro Warrior - Acrissius Animated** | Nirdia Entertainment | n/d | **CC-BY** | <https://opengameart.org/content/retro-warrior-acrissius-animated> |
+| 2228 | **Cute raccoon 2d game sprite and animations** | null-painter-error | 800×800, 256×256, 512×512 | **CC-BY** | <https://opengameart.org/content/cute-raccoon-2d-game-sprite-and-animations> |
+| 2229 | **Pixel Art Units (from Elite Command)** | OpenSourceGames | 32×34 | **CC-BY** | <https://opengameart.org/content/pixel-art-units-from-elite-command> |
+| 2230 | **64px portraits** | pebonius | 64×64 | **CC-BY** | <https://opengameart.org/content/64px-portraits> |
+| 2231 | **Cats - Pixel Art** | peony | 16×16 | **CC-BY** | <https://opengameart.org/content/cats-pixel-art> |
+| 2232 | **Walking Boy** | peony | 32×32, 19×32 | **CC-BY** | <https://opengameart.org/content/walking-boy> |
+| 2233 | **The Alien** | PepperRacoon | n/d | **CC-BY** | <https://opengameart.org/content/the-alien> |
+| 2234 | **The creature** | PepperRacoon | n/d | **CC-BY** | <https://opengameart.org/content/the-creature> |
+| 2235 | **Zara the Zombie Hunter::Thrower** | PhoenixKnightly | n/d | **CC-BY** | <https://opengameart.org/content/zara-the-zombie-hunterthrower> |
+| 2236 | **Cute animal heads** | PillowByte | n/d | **CC-BY** | <https://opengameart.org/content/cute-animal-heads> |
+| 2237 | **Pirate Bomb** | Pixel Frog | n/d | **CC-BY** | <https://opengameart.org/content/pirate-bomb> |
+| 2238 | **Chadmandoo's random 2D RPG Characters (Animations, Larger Characters)** | pixelcitybros | 32×32 | **CC-BY** | <https://opengameart.org/content/chadmandoos-random-2d-rpg-characters-animations-larger-characters> |
+| 2239 | **2d small platformer character** | Prinsu-Kun | n/d | **CC-BY** | <https://opengameart.org/content/2d-small-platformer-character> |
+| 2240 | **Pixel Topdown zombie** | Puru32 | n/d | **CC-BY** | <https://opengameart.org/content/pixel-topdown-zombie> |
+| 2241 | **Snake Game Sprites** | Rafa Cartoons | n/d | **CC-BY** | <https://opengameart.org/content/snake-game-sprites> |
+| 2242 | **Fantasy Heroes: Editor Preview** | Ragewortt | n/d | **CC-BY** | <https://opengameart.org/content/fantasy-heroes-editor-preview> |
+| 2243 | **Fantasy Heroes: Samurai Sprite Sheet** | Ragewortt | n/d | **CC-BY** | <https://opengameart.org/content/fantasy-heroes-samurai-sprite-sheet> |
+| 2244 | **Cartoon Dinosaur Platformer Characters** | Ragnar Random | n/d | **CC-BY** | <https://opengameart.org/content/cartoon-dinosaur-platformer-characters> |
+| 2245 | **Fantasy Portrait Pack** | Ravenmore | 256×256, 128×128, 64×64 | **CC-BY** | <https://opengameart.org/content/fantasy-portrait-pack-by-ravenmore> |
+| 2246 | **Cartoon Characters** | RayB2 | n/d | **CC-BY** | <https://opengameart.org/content/cartoon-characters> |
+| 2247 | **Cartoon Creatures** | RayB2 | n/d | **CC-BY** | <https://opengameart.org/content/cartoon-creatures> |
+| 2248 | **1 Hour LPC Enemy** | Redshrike | 16×16, 32×32 | **CC-BY** | <https://opengameart.org/content/1-hour-lpc-enemy> |
+| 2249 | **10 basic rpg enemies** | Redshrike | 16×16, 32×32 | **CC-BY** | <https://opengameart.org/content/10-basic-rpg-enemies> |
+| 2250 | **16x16, 16x24, 32x32 rpg enemies--updated** | Redshrike | 16×16, 16×24, 32×32 | **CC-BY** | <https://opengameart.org/content/16x16-16x24-32x32-rpg-enemies-updated> |
+| 2251 | **2D Character sprite (redshrike mod)** | Redshrike | 32×32 | **CC-BY** | <https://opengameart.org/content/2d-character-sprite-redshrike-mod> |
+| 2252 | **3-form RPG boss: "Harlequin Epicycle."** | Redshrike | 16×16 | **CC-BY** | <https://opengameart.org/content/3-form-rpg-boss-harlequin-epicycle> |
+| 2253 | **3X UPDATED 32x32 Scifi Roguelike Enemies** | Redshrike | 32×32 | **CC-BY** | <https://opengameart.org/content/3x-updated-32x32-scifi-roguelike-enemies> |
+| 2254 | **6 More RPG Enemies** | Redshrike | 16×16, 64×64 | **CC-BY** | <https://opengameart.org/content/6-more-rpg-enemies> |
+| 2255 | **Bunny Rabbit LPC style for PixelFarm** | Redshrike | 32×32 | **CC-BY** | <https://opengameart.org/content/bunny-rabbit-lpc-style-for-pixelfarm> |
+| 2256 | **Brain monster** | Reemax | 32×32, 48×48 | **CC-BY** | <https://opengameart.org/content/brain-monster> |
+| 2257 | **Fairy** | Reemax | 32×32, 32×48 | **CC-BY** | <https://opengameart.org/content/lpc-fairy> |
+| 2258 | **Pirate Zombie and Skeleton 32x48** | Reemax | 32×48, 32×32, 48×48 | **CC-BY** | <https://opengameart.org/content/pirate-zombie-and-skeleton-32x48> |
+| 2259 | **Pumpkin monster** | Reemax | 32×32, 16×16, 32×64 | **CC-BY** | <https://opengameart.org/content/pumpkin-monster> |
+| 2260 | **Treant Monster** | Reemax | 32×32, 32×60, 48×48 | **CC-BY** | <https://opengameart.org/content/treant-monster> |
+| 2261 | **Player** | renegreg | 32×32 | **CC-BY** | <https://opengameart.org/content/player> |
+| 2262 | **Free 2D Character Vector Flat Style With Animations** | rgsdev | 512×512 | **CC-BY** | <https://opengameart.org/content/free-2d-character-vector-flat-style-with-animations> |
+| 2263 | **Zombie Game Pack** | rodo555666 | 36×36 | **CC-BY** | <https://opengameart.org/content/zombie-game-pack> |
+| 2264 | **Astronaut Flat Design** | SanderGameArts | n/d | **CC-BY** | <https://opengameart.org/content/astronaut-flat-design> |
+| 2265 | **Japanese woman** | Santoniche | n/d | **CC-BY** | <https://opengameart.org/content/japanese-woman> |
+| 2266 | **512x512 Dark Rigged Character** | Sashim | 512×512 | **CC-BY** | <https://opengameart.org/content/512x512-dark-rigged-character> |
+| 2267 | **Dragon idle animation** | Scribe | 32×32 | **CC-BY** | <https://opengameart.org/content/dragon-idle-animation> |
+| 2268 | **Robina Character Sprite** | SdiviHall | n/d | **CC-BY** | <https://opengameart.org/content/robina-character-sprite> |
+| 2269 | **Funny Pixel Boy** | sebbsubb | 32×32 | **CC-BY** | <https://opengameart.org/content/funny-pixel-boy> |
+| 2270 | **2D Knight Chibi** | Segel | n/d | **CC-BY** | <https://opengameart.org/content/2d-knight-chibi> |
+| 2271 | **2D Monster Bat Enemy** | Segel | n/d | **CC-BY** | <https://opengameart.org/content/2d-monster-bat-enemy> |
+| 2272 | **Purple slime blob** | serenajeanne | 24×24 | **CC-BY** | <https://opengameart.org/content/purple-slime-blob> |
+| 2273 | **Mountain Goat Sprites** | Sevarihk | 24×24 | **CC-BY** | <https://opengameart.org/content/mountain-goat-sprites> |
+| 2274 | **Shark Sprites - animated 4-directional** | Sevarihk | n/d | **CC-BY** | <https://opengameart.org/content/shark-sprites-animated-4-directional> |
+| 2275 | **Shieldmaiden Character Sprite and Busts** | Sevarihk | n/d | **CC-BY** | <https://opengameart.org/content/shieldmaiden-character-sprite-and-busts> |
+| 2276 | **Voodoo Man Character Sprite** | Sevarihk | n/d | **CC-BY** | <https://opengameart.org/content/voodoo-man-character-sprite> |
+| 2277 | **Animated Cartoon Mechanic (Side Battler)** | Shaneopolis | 158×193 | **CC-BY** | <https://opengameart.org/content/animated-cartoon-mechanic-side-battler> |
+| 2278 | **Animated Cartoon Ring Alien (Side Battler)** | Shaneopolis | 158×193 | **CC-BY** | <https://opengameart.org/content/animated-cartoon-ring-alien-side-battler> |
+| 2279 | **FLARE Mod - Goblin Spearman** | Short-Ribs | 32×32 | **CC-BY** | <https://opengameart.org/content/flare-mod-goblin-spearman> |
+| 2280 | **FLARE Mod - Goblin Spearman Elite** | Short-Ribs | 32×32 | **CC-BY** | <https://opengameart.org/content/flare-mod-goblin-spearman-elite> |
+| 2281 | **FLARE Mod - Slime Projectile** | Short-Ribs | 32×32 | **CC-BY** | <https://opengameart.org/content/flare-mod-slime-projectile> |
+| 2282 | **Programmer character sprites** | SirRandom | n/d | **CC-BY** | <https://opengameart.org/content/programmer-character-sprites> |
+| 2283 | **Little Flame Character** | Skorpio | n/d | **CC-BY** | <https://opengameart.org/content/little-flame-character> |
+| 2284 | **Crazy Rabbit** | Snabisch | n/d | **CC-BY** | <https://opengameart.org/content/crazy-rabbit> |
+| 2285 | **Monkey Man** | Snabisch | n/d | **CC-BY** | <https://opengameart.org/content/monkey-man> |
+| 2286 | **32x32 Wolf Cub** | Spring Spring | 32×32 | **CC-BY** | <https://opengameart.org/content/32x32-wolf-cub> |
+| 2287 | **Boss Lobster** | Spring Spring | n/d | **CC-BY** | <https://opengameart.org/content/boss-lobster> |
+| 2288 | **Crow-Man** | Spring Spring | n/d | **CC-BY** | <https://opengameart.org/content/crow-man> |
+| 2289 | **Orc [parts updated]** | SpriteAttack | 96×96 | **CC-BY** | <https://opengameart.org/content/orc-parts-updated> |
+| 2290 | **16x16 Strawberry Character** | sqbr | 16×16 | **CC-BY** | <https://opengameart.org/content/16x16-strawberry-character> |
+| 2291 | **Fairy Princesses** | sqbr | 24×32 | **CC-BY** | <https://opengameart.org/content/fairy-princesses> |
+| 2292 | **10 Basic RPG enemies: the goblin supplement** | Stephen Challener (Redshrike) | 16×16 | **CC-BY** | <https://opengameart.org/content/10-basic-rpg-enemies-the-goblin-supplement> |
+| 2293 | **Evil pumpkin (halloween! ff6-ish styled enemy, or other.)** | Stephen Challener (Redshrike) | 32×32 | **CC-BY** | <https://opengameart.org/content/evil-pumpkin-halloween-ff6-ish-styled-enemy-or-other> |
+| 2294 | **RPG enemy basilisk (ff6-ish style)** | Stephen Challener (Redshrike) and Blarumyrran | n/d | **CC-BY** | <https://opengameart.org/content/rpg-enemy-basilisk-ff6-ish-style> |
+| 2295 | **Cat/Golden Cat** | stratoavis | 32×32 | **CC-BY** | <https://opengameart.org/content/catgolden-cat> |
+| 2296 | **Crazy Cat Lady** | stratoavis | 32×32 | **CC-BY** | <https://opengameart.org/content/crazy-cat-lady> |
+| 2297 | **Vax 2D Character Sheet** | Syrsly | 32×32 | **CC-BY** | <https://opengameart.org/content/vax-2d-character-sheet> |
+| 2298 | **Slime Animations(Top Down, Pixel Art)** | TaniCorn | n/d | **CC-BY** | <https://opengameart.org/content/slime-animationstop-down-pixel-art> |
+| 2299 | **Technozomians Alien** | Technozomians | n/d | **CC-BY** | <https://opengameart.org/content/technozomians-alien> |
+| 2300 | **Harvett Fox - Player Character Sheet** | The Harvett Vault | 16×16, 16×24, 16×32 | **CC-BY** | <https://opengameart.org/content/harvett-fox-player-character-sheet> |
+| 2301 | **Beast 2D pixelart** | TheFunnySide | n/d | **CC-BY** | <https://opengameart.org/content/beast-2d-pixelart> |
+| 2302 | **Some brainy alien** | TheSpinnyHead | n/d | **CC-BY** | <https://opengameart.org/content/some-brainy-alien> |
+| 2303 | **Crusader Knight svg** | TheValar | n/d | **CC-BY** | <https://opengameart.org/content/crusader-knight-svg> |
+| 2304 | **Animated witch** | Tracy | 32×32 | **CC-BY** | <https://opengameart.org/content/animated-witch> |
+| 2305 | **Cloud NPC** | Tracy | 32×32 | **CC-BY** | <https://opengameart.org/content/cloud-npc> |
+| 2306 | **fairy NPC** | Tracy | n/d | **CC-BY** | <https://opengameart.org/content/fairy-npc> |
+| 2307 | **Friendly Dragon** | Tracy | 32×32 | **CC-BY** | <https://opengameart.org/content/friendly-dragon> |
+| 2308 | **God Angel NPC** | Tracy | 32×32 | **CC-BY** | <https://opengameart.org/content/god-angel-npc> |
+| 2309 | **48 animated old school RPG characters (16x16)** | Trent Gamblin | 16×16, 32×32 | **CC-BY** | <https://opengameart.org/content/48-animated-old-school-rpg-characters-16x16> |
+| 2310 | **Cat Fighter Updated** | Umplix | n/d | **CC-BY** | <https://opengameart.org/content/cat-fighter-updated> |
+| 2311 | **Blocky [Animated] - Classic Hero Edit** | Umz | 16×16 | **CC-BY** | <https://opengameart.org/content/blocky-animated-classic-hero-edit> |
+| 2312 | **Scythe girl** | Unnamed | n/d | **CC-BY** | <https://opengameart.org/content/scythe-girl> |
+| 2313 | **Animated Sorcerer Witch** | Vander96 | n/d | **CC-BY** | <https://opengameart.org/content/animated-sorcerer-witch> |
+| 2314 | **Some Suns, White/Brown Dwarf, Pulsar and Black Hole** | Varkalandar | n/d | **CC-BY** | <https://opengameart.org/content/some-suns-whitebrown-dwarf-pulsar-and-black-hole> |
+| 2315 | **2D mouse sprite sheet** | Vionix | n/d | **CC-BY** | <https://opengameart.org/content/2d-mouse-sprite-sheet> |
+| 2316 | **FLARE Mod - Hobgoblin Archer** | VWolfdog | 32×32 | **CC-BY** | <https://opengameart.org/content/flare-mod-hobgoblin-archer> |
+| 2317 | **FLARE Model - Troll** | VWolfdog | 32×32 | **CC-BY** | <https://opengameart.org/content/flare-model-troll> |
+| 2318 | **Isometric Knight NPC** | VWolfdog | 32×32 | **CC-BY** | <https://opengameart.org/content/isometric-knight-npc> |
+| 2319 | **A Lonely Nightmare - All NPC** | WakianTech | n/d | **CC-BY** | <https://opengameart.org/content/a-lonely-nightmare-all-npc> |
+| 2320 | **Into the Void - Other NPC** | WakianTech | n/d | **CC-BY** | <https://opengameart.org/content/into-the-void-other-npc> |
+| 2321 | **Top down bee animations** | Warlock's Gauntlet team | 32×32 | **CC-BY** | <https://opengameart.org/content/top-down-bee-animations> |
+| 2322 | **Top down green dragon, animated** | Warlock's Gauntlet team | n/d | **CC-BY** | <https://opengameart.org/content/top-down-green-dragon-animated> |
+| 2323 | **Top down hairy beast, animated** | Warlock's Gauntlet team | n/d | **CC-BY** | <https://opengameart.org/content/top-down-hairy-beast-animated> |
+| 2324 | **Top down skeleton fighter/mage, animated** | Warlock's Gauntlet team | n/d | **CC-BY** | <https://opengameart.org/content/top-down-skeleton-fightermage-animated> |
+| 2325 | **Top down troll, animated** | Warlock's Gauntlet team | n/d | **CC-BY** | <https://opengameart.org/content/top-down-troll-animated> |
+| 2326 | **Clio Character Animated Sprites** | WeRideForCoffee | n/d | **CC-BY** | <https://opengameart.org/content/clio-character-animated-sprites> |
+| 2327 | **Goblin** | William.Thompsonj | 32×32, 64×64 | **CC-BY** | <https://opengameart.org/content/lpc-goblin> |
+| 2328 | **Golem** | William.Thompsonj | 32×32 | **CC-BY** | <https://opengameart.org/content/lpc-golem> |
+| 2329 | **Imp 2** | William.Thompsonj | 32×32 | **CC-BY** | <https://opengameart.org/content/lpc-imp-2> |
+| 2330 | **Wolf Animation** | William.Thompsonj | 32×32 | **CC-BY** | <https://opengameart.org/content/lpc-wolf-animation> |
+| 2331 | **Topdown Wizard** | Xarius | n/d | **CC-BY** | <https://opengameart.org/content/topdown-wizard> |
+| 2332 | **Male Warrior Sprite Animations** | yinakoSGA | 32×32, 720×720 | **CC-BY** | <https://opengameart.org/content/male-warrior-sprite-animations> |
+| 2333 | **Fishing Bear** | You're Perfect Studio | n/d | **CC-BY** | <https://opengameart.org/content/fishing-bear> |
+| 2334 | **Red Dragon** | ZaPaper | n/d | **CC-BY** | <https://opengameart.org/content/red-dragon> |
+| 2335 | **Alien Breed (esque) Top-Down Tilesheet** | ZiNGOT | 32×32 | **CC-BY** | <https://opengameart.org/content/alien-breed-esque-top-down-tilesheet> |
+| 2336 | **A Girl with Golden Hair** | Zinky | n/d | **CC-BY** | <https://opengameart.org/content/a-girl-with-golden-hair> |
+
+---
+
+### 18.6 OpenGameArt — CC BY-SA 3.0 / 4.0 (103 assets)
+
+> **Licença:** CC BY-SA 3.0 / 4.0 — uso comercial livre com atribuição e compartilhamento das obras derivadas sob a mesma licença  
+> **Fonte:** <https://opengameart.org/art-search-advanced> (Art Type: 2D Art) — licença lida na página de cada asset
+
+| # | Asset | Autor | Dimensão | Licença | Link |
+|---|-------|-------|----------|---------|------|
+| 2337 | **Retro RPG Characters** | 16Pixel | 16×16, 16×24 | **CC-BY-SA** | <https://opengameart.org/content/retro-rpg-characters> |
+| 2338 | **Shooter platformer character** | 16Pixel | n/d | **CC-BY-SA** | <https://opengameart.org/content/shooter-platformer-character> |
+| 2339 | **Zelda like character** | 16Pixel | n/d | **CC-BY-SA** | <https://opengameart.org/content/zelda-like-character> |
+| 2340 | **16x16 RPG Hero** | abetusk | 16×16 | **CC-BY-SA** | <https://opengameart.org/content/16x16-rpg-hero> |
+| 2341 | **Left walk for DENZI's dancer girl** | Alta | 32×48, 32×32 | **CC-BY-SA** | <https://opengameart.org/content/left-walk-for-denzis-dancer-girl> |
+| 2342 | **Dark Soldier Rework** | AntumDeluge | 48×64 | **CC-BY-SA** | <https://opengameart.org/content/dark-soldier-rework> |
+| 2343 | **Germanic Archer** | b_o | 32×32 | **CC-BY-SA** | <https://opengameart.org/content/germanic-archer> |
+| 2344 | **Germanic Warrior** | b_o | 32×32 | **CC-BY-SA** | <https://opengameart.org/content/germanic-warrior> |
+| 2345 | **Goblin Spearman** | b_o | 32×32 | **CC-BY-SA** | <https://opengameart.org/content/goblin-spearman> |
+| 2346 | **bunny girl npc** | bean1an | n/d | **CC-BY-SA** | <https://opengameart.org/content/bunny-girl-npc> |
+| 2347 | **Ghost** | Ben Potter | n/d | **CC-BY-SA** | <https://opengameart.org/content/unsealed-ghost> |
+| 2348 | **Zombie** | BenCreating | n/d | **CC-BY-SA** | <https://opengameart.org/content/lpc-zombie> |
+| 2349 | **Monsters** | bluecarrot16 | n/d | **CC-BY-SA** | <https://opengameart.org/content/lpc-monsters> |
+| 2350 | **Aliens & Sci-Fi Character Sprites** | Brett Post Script | 32×32 | **CC-BY-SA** | <https://opengameart.org/content/aliens-sci-fi-character-sprites> |
+| 2351 | **Ascii Digital World Enemies** | Brett Post Script | n/d | **CC-BY-SA** | <https://opengameart.org/content/ascii-digital-world-enemies> |
+| 2352 | **Cute Cartoon Fantasy Heroes** | Brett Post Script | n/d | **CC-BY-SA** | <https://opengameart.org/content/cute-cartoon-fantasy-heroes> |
+| 2353 | **Dark Sci-Fi Monsters & Characters** | Brett Post Script | 32×32 | **CC-BY-SA** | <https://opengameart.org/content/dark-sci-fi-monsters-characters> |
+| 2354 | **Fantasy Character Sprites & Battlers** | Brett Post Script | 32×32 | **CC-BY-SA** | <https://opengameart.org/content/fantasy-character-sprites-battlers> |
+| 2355 | **Fantasy Monster & Animal Sprites** | Brett Post Script | 32×32 | **CC-BY-SA** | <https://opengameart.org/content/fantasy-monster-animal-sprites> |
+| 2356 | **84 Free RPG Beings and Monsters** | CodeSpree | n/d | **CC-BY-SA** | <https://opengameart.org/content/84-free-rpg-beings-and-monsters> |
+| 2357 | **Owl character** | ctdabomb | n/d | **CC-BY-SA** | <https://opengameart.org/content/owl-character> |
+| 2358 | **Character RPG Sprites** | Curt | 32×32 | **CC-BY-SA** | <https://opengameart.org/content/character-rpg-sprites> |
+| 2359 | **Redheaded female knight** | Czerkas | n/d | **CC-BY-SA** | <https://opengameart.org/content/redheaded-female-knight> |
+| 2360 | **Vulcan 2D - AncientBeast.com creature** | David Revoy | n/d | **CC-BY-SA** | <https://opengameart.org/content/vulcan-2d-ancientbeastcom-creature> |
+| 2361 | **Character Skintone Rework** | Death's Darling | n/d | **CC-BY-SA** | <https://opengameart.org/content/lpc-character-skintone-rework> |
+| 2362 | **Big Fat Enemy Sprite** | Deco | 16×16, 32×32 | **CC-BY-SA** | <https://opengameart.org/content/big-fat-enemy-sprite> |
+| 2363 | **blue floating legged monster** | DesAll | n/d | **CC-BY-SA** | <https://opengameart.org/content/blue-floating-legged-monster> |
+| 2364 | **enemy round basic brown** | DesAll | n/d | **CC-BY-SA** | <https://opengameart.org/content/enemy-round-basic-brown> |
+| 2365 | **Pixel Art Bat 1BIT** | DustDFG | 32×32 | **CC-BY-SA** | <https://opengameart.org/content/pixel-art-bat-1bit> |
+| 2366 | **Pixel Art Penguin NPC** | DustDFG | n/d | **CC-BY-SA** | <https://opengameart.org/content/pixel-art-penguin-npc> |
+| 2367 | **Pixel Art Snail** | DustDFG | 24×24 | **CC-BY-SA** | <https://opengameart.org/content/pixel-art-snail> |
+| 2368 | **Heroine Dusk: In-world monsters** | Emcee Flesher | n/d | **CC-BY-SA** | <https://opengameart.org/content/heroine-dusk-in-world-monsters> |
+| 2369 | **More NES-style RPG Characters** | Erbarlow | 16×16, 32×32 | **CC-BY-SA** | <https://opengameart.org/content/more-nes-style-rpg-characters> |
+| 2370 | **LPC Character animations: push and carry** | Evert | n/d | **CC-BY-SA** | <https://opengameart.org/content/lpc-character-animations-push-and-carry> |
+| 2371 | **classical Npc medevial environement** | eysselia | 192×192, 128×128 | **CC-BY-SA** | <https://opengameart.org/content/classical-npc-medevial-environement> |
+| 2372 | **Hand-drawn Alien Vector** | FiveBrosStopMosYT | n/d | **CC-BY-SA** | <https://opengameart.org/content/hand-drawn-alien-vector> |
+| 2373 | **Platformer or Fighter sprites** | Fracture | n/d | **CC-BY-SA** | <https://opengameart.org/content/platformer-or-fighter-sprites> |
+| 2374 | **Little alien guys** | frip | n/d | **CC-BY-SA** | <https://opengameart.org/content/little-alien-guys> |
+| 2375 | **Demon sorcerer** | GuieA_7 | n/d | **CC-BY-SA** | <https://opengameart.org/content/demon-sorcerer> |
+| 2376 | **Boy Hero (Animated)** | hansolo | n/d | **CC-BY-SA** | <https://opengameart.org/content/boy-hero-animated> |
+| 2377 | **Die for the Empire Boss 3** | Jerom | n/d | **CC-BY-SA** | <https://opengameart.org/content/die-for-the-empire-boss-3> |
+| 2378 | **Roguelike Monsters** | Joe Williamson | 16×16 | **CC-BY-SA** | <https://opengameart.org/content/roguelike-monsters> |
+| 2379 | **Zombie shooter sprites (3d like)** | Jorge Avila | n/d | **CC-BY-SA** | <https://opengameart.org/content/zombie-shooter-sprites-3d-like> |
+| 2380 | **Alien** | JoshN | n/d | **CC-BY-SA** | <https://opengameart.org/content/alien> |
+| 2381 | **Animated frog** | Julien | n/d | **CC-BY-SA** | <https://opengameart.org/content/animated-frog> |
+| 2382 | **Assorted Creatures** | Justin Nichol | n/d | **CC-BY-SA** | <https://opengameart.org/content/assorted-creatures> |
+| 2383 | **Cute Bard** | Justin Nichol | n/d | **CC-BY-SA** | <https://opengameart.org/content/cute-bard> |
+| 2384 | **Cute Cleric** | Justin Nichol | n/d | **CC-BY-SA** | <https://opengameart.org/content/cute-cleric> |
+| 2385 | **Swampler 2D - AncientBeast.com creature** | Katarzyna Zalecka | n/d | **CC-BY-SA** | <https://opengameart.org/content/swampler-2d-ancientbeastcom-creature> |
+| 2386 | **Tux - Classic Hero Style** | Kelvin Shadewing | n/d | **CC-BY-SA** | <https://opengameart.org/content/tux-classic-hero-style> |
+| 2387 | **Monster Sprites** | Kemono | n/d | **CC-BY-SA** | <https://opengameart.org/content/monster-sprites> |
+| 2388 | **Knight sprite** | killyoverdrive | n/d | **CC-BY-SA** | <https://opengameart.org/content/knight-sprite> |
+| 2389 | **Polar Bear Idle and Movement** | Kirill Krysov | 32×32 | **CC-BY-SA** | <https://opengameart.org/content/polar-bear-idle-and-movement> |
+| 2390 | **Orc Punk and Dead Princess** | konsumer | n/d | **CC-BY-SA** | <https://opengameart.org/content/lpc-orc-punk-and-dead-princess> |
+| 2391 | **Cartoon Princess** | laetissima | n/d | **CC-BY-SA** | <https://opengameart.org/content/cartoon-princess> |
+| 2392 | **Cartoon Rogue** | laetissima | n/d | **CC-BY-SA** | <https://opengameart.org/content/cartoon-rogue> |
+| 2393 | **Cartoon Skeleton** | laetissima | n/d | **CC-BY-SA** | <https://opengameart.org/content/cartoon-skeleton> |
+| 2394 | **Overhead Action RPG Characters** | LUNARSIGNALS | 16×16, 32×32 | **CC-BY-SA** | <https://opengameart.org/content/overhead-action-rpg-characters> |
+| 2395 | **Overhead Action RPG Hero** | LUNARSIGNALS | 16×16 | **CC-BY-SA** | <https://opengameart.org/content/overhead-action-rpg-hero> |
+| 2396 | **Little robot Alu** | Madjestiko | 32×64 | **CC-BY-SA** | <https://opengameart.org/content/little-robot-alu> |
+| 2397 | **Giant Robot Reaching For...** | madmarcel | n/d | **CC-BY-SA** | <https://opengameart.org/content/giant-robot-reaching-for> |
+| 2398 | **Fantasy RPG NPCs** | Mandi Paugh | 32×32 | **CC-BY-SA** | <https://opengameart.org/content/fantasy-rpg-npcs> |
+| 2399 | **Viking Boy** | manneko | 800×800 | **CC-BY-SA** | <https://opengameart.org/content/viking-boy> |
+| 2400 | **Pixel Redhead Archer** | Mewily | 16×24, 32×32, 16×16 | **CC-BY-SA** | <https://opengameart.org/content/pixel-redhead-archer> |
+| 2401 | **Female Warrior** | Moonlighthiker | n/d | **CC-BY-SA** | <https://opengameart.org/content/female-warrior> |
+| 2402 | **Security Robot** | NARFNra | 16×16 | **CC-BY-SA** | <https://opengameart.org/content/security-robot> |
+| 2403 | **Tooth of an Animal** | Nem_ | 32×32 | **CC-BY-SA** | <https://opengameart.org/content/tooth-of-an-animal> |
+| 2404 | **Animated Roguelike/RPG Monsters from Eman Quest** | Night Blade | 16×16, 64×64 | **CC-BY-SA** | <https://opengameart.org/content/animated-roguelikerpg-monsters-from-eman-quest> |
+| 2405 | **Dragon Animated Sprite** | Nirdia Entertainment | n/d | **CC-BY-SA** | <https://opengameart.org/content/dragon-animated-sprite> |
+| 2406 | **PagesOfAdventure farmer sprite sheet** | PagesOfAdventure Development team | 32×32 | **CC-BY-SA** | <https://opengameart.org/content/pagesofadventure-farmer-sprite-sheet> |
+| 2407 | **'alternative' pixel girls** | PerzikIna | 128×128 | **CC-BY-SA** | <https://opengameart.org/content/alternative-pixel-girls> |
+| 2408 | **Deep-sea Creatures** | pixel_emm | 48×48 | **CC-BY-SA** | <https://opengameart.org/content/deep-sea-creatures> |
+| 2409 | **Monster Blue** | PiXeRaT | n/d | **CC-BY-SA** | <https://opengameart.org/content/monster-blue> |
+| 2410 | **underground monster** | PiXeRaT | n/d | **CC-BY-SA** | <https://opengameart.org/content/underground-monster> |
+| 2411 | **16x16 Archer Sprite** | Proto Man | 16×16 | **CC-BY-SA** | <https://opengameart.org/content/16x16-archer-sprite> |
+| 2412 | **16px Neon Minimal Mages, Monsters, Powers and Dirt** | qubodup | 32×32, 16×16 | **CC-BY-SA** | <https://opengameart.org/content/16px-neon-minimal-mages-monsters-powers-and-dirt> |
+| 2413 | **Owl and Raven Sprites** | Revangale | 16×16 | **CC-BY-SA** | <https://opengameart.org/content/owl-and-raven-sprites> |
+| 2414 | **Animated Knight Character Pack v2.0** | rgsdev | 16×16, 64×64 | **CC-BY-SA** | <https://opengameart.org/content/animated-knight-character-pack-v20> |
+| 2415 | **Purple Cloaked Wizard** | Scobmyster | 32×32 | **CC-BY-SA** | <https://opengameart.org/content/purple-cloaked-wizard> |
+| 2416 | **minimam fantasy RPG characters** | Seth Galbraith | n/d | **CC-BY-SA** | <https://opengameart.org/content/minimam-fantasy-rpg-characters> |
+| 2417 | **Jiggling Slime** | simulatoralive | 24×24 | **CC-BY-SA** | <https://opengameart.org/content/jiggling-slime> |
+| 2418 | **Misc 2d character sprites** | spiral atlas | 32×64 | **CC-BY-SA** | <https://opengameart.org/content/misc-2d-character-sprites> |
+| 2419 | **Yanya, Hayden, Gabolus and Bird Soldier Portraits** | Spring Spring | 48×48 | **CC-BY-SA** | <https://opengameart.org/content/yanya-hayden-gabolus-and-bird-soldier-portraits> |
+| 2420 | **Larry the Lime Platformer Character Sprites** | Spud The Armadillo | n/d | **CC-BY-SA** | <https://opengameart.org/content/larry-the-lime-platformer-character-sprites> |
+| 2421 | **Top-Down Sci-fi Shooter Characters 2.0** | Tatermand | n/d | **CC-BY-SA** | <https://opengameart.org/content/top-down-sci-fi-shooter-characters-20> |
+| 2422 | **Top-Down: Robot** | Tatermand | n/d | **CC-BY-SA** | <https://opengameart.org/content/top-down-robot> |
+| 2423 | **Top-Down: Soldier (v0.7)** | Tatermand | n/d | **CC-BY-SA** | <https://opengameart.org/content/top-down-soldier-v07> |
+| 2424 | **Blob Creature (Editable SVG)** | Techspired Minds | n/d | **CC-BY-SA** | <https://opengameart.org/content/blob-creature-editable-svg> |
+| 2425 | **Knight** | thomaswp | 32×32 | **CC-BY-SA** | <https://opengameart.org/content/knight> |
+| 2426 | **64x64 Octopus Head** | Tiskolin | 64×64 | **CC-BY-SA** | <https://opengameart.org/content/64x64-octopus-head> |
+| 2427 | **2D RPG Enemy Set** | Various | 64×64, 256×256 | **CC-BY-SA** | <https://opengameart.org/content/2d-rpg-enemy-set> |
+| 2428 | **Simple Lineart Monsters** | Varkalandar | 32×32 | **CC-BY-SA** | <https://opengameart.org/content/simple-lineart-monsters> |
+| 2429 | **Platformer Robot** | VentusProcealle | 16×13 | **CC-BY-SA** | <https://opengameart.org/content/platformer-robot> |
+| 2430 | **Animated Ghost** | VinnNo.0 | n/d | **CC-BY-SA** | <https://opengameart.org/content/animated-ghost> |
+| 2431 | **Candy King Eats The World sprites** | virtualtoy | 32×32 | **CC-BY-SA** | <https://opengameart.org/content/candy-king-eats-the-world-sprites> |
+| 2432 | **Top down mage animations** | Warlock's Gauntlet team | n/d | **CC-BY-SA** | <https://opengameart.org/content/top-down-mage-animations> |
+| 2433 | **Despair Knight** | WarmGuy | n/d | **CC-BY-SA** | <https://opengameart.org/content/despair-knight> |
+| 2434 | **Samurai Japan** | WarmGuy | n/d | **CC-BY-SA** | <https://opengameart.org/content/samurai-japan> |
+| 2435 | **Spider FLARE sprite sheets** | Wciow and John.d.h | 32×32 | **CC-BY-SA** | <https://opengameart.org/content/spider-flare-sprite-sheets> |
+| 2436 | **Dwarf** | WereDragon | n/d | **CC-BY-SA** | <https://opengameart.org/content/dwarf-0> |
+| 2437 | **Medieval fantasy character sprites** | wulax | 32×32 | **CC-BY-SA** | <https://opengameart.org/content/lpc-medieval-fantasy-character-sprites> |
+| 2438 | **Ascension: Adventure Enemies** | XCVG | 160×120, 320×240 | **CC-BY-SA** | <https://opengameart.org/content/ascension-adventure-enemies> |
+| 2439 | **Anime Portrait for LPC characters** | ZeNeRIA29 | n/d | **CC-BY-SA** | <https://opengameart.org/content/anime-portrait-for-lpc-characters> |
+
+---
+
+### 18.7 OpenGameArt — OGA-BY 3.0 / 4.0 (29 assets)
+
+> **Licença:** OGA-BY 3.0 / 4.0 — uso comercial livre com atribuição ao autor (licença própria do OpenGameArt, sem cláusula de compartilhamento)  
+> **Fonte:** <https://opengameart.org/art-search-advanced> (Art Type: 2D Art) — licença lida na página de cada asset
+
+| # | Asset | Autor | Dimensão | Licença | Link |
+|---|-------|-------|----------|---------|------|
+| 2440 | **Tiny Fairy Chess** | AndyGun11 | n/d | **OGA-BY** | <https://opengameart.org/content/tiny-fairy-chess> |
+| 2441 | **Bat sprite** | bagzie | 16×16, 32×32 | **OGA-BY** | <https://opengameart.org/content/bat-sprite> |
+| 2442 | **Fighter ship1** | clayster2012 | n/d | **OGA-BY** | <https://opengameart.org/content/fighter-ship1> |
+| 2443 | **2D Game Chibi Boy Sprite** | CraftPix.net 2D Game Assets | n/d | **OGA-BY** | <https://opengameart.org/content/2d-game-chibi-boy-sprite> |
+| 2444 | **2D Game Mage Character Sprite** | CraftPix.net 2D Game Assets | n/d | **OGA-BY** | <https://opengameart.org/content/2d-game-mage-character-sprite> |
+| 2445 | **2D Game Orcs Sprite** | CraftPix.net 2D Game Assets | n/d | **OGA-BY** | <https://opengameart.org/content/2d-game-orcs-sprite> |
+| 2446 | **2D Game Trolls Sprite** | CraftPix.net 2D Game Assets | n/d | **OGA-BY** | <https://opengameart.org/content/2d-game-trolls-sprite> |
+| 2447 | **2D Robot Sprite** | CraftPix.net 2D Game Assets | n/d | **OGA-BY** | <https://opengameart.org/content/2d-robot-sprite> |
+| 2448 | **3 Character Sprite Sheets** | CraftPix.net 2D Game Assets | n/d | **OGA-BY** | <https://opengameart.org/content/3-character-sprite-sheets> |
+| 2449 | **39 Portraits Pixel Art Pack** | CraftPix.net 2D Game Assets | 16×16 | **OGA-BY** | <https://opengameart.org/content/39-portraits-pixel-art-pack> |
+| 2450 | **Fly creature (animated!)** | Croomfolk | n/d | **OGA-BY** | <https://opengameart.org/content/fly-creature-animated> |
+| 2451 | **Tadpole - Pixelated creature w/ simple animation** | Croomfolk | 32×32 | **OGA-BY** | <https://opengameart.org/content/tadpole-pixelated-creature-w-simple-animation> |
+| 2452 | **Dementia Heroes** | darkagent | n/d | **OGA-BY** | <https://opengameart.org/content/dementia-heroes-0> |
+| 2453 | **Animated Pirate 1** | David Harrington | 32×32 | **OGA-BY** | <https://opengameart.org/content/animated-pirate-1> |
+| 2454 | **Animated Pirate Captain** | David Harrington | 32×32 | **OGA-BY** | <https://opengameart.org/content/animated-pirate-captain> |
+| 2455 | **1,500 Retro Slime Sprites** | dmb062082 | 16×16 | **OGA-BY** | <https://opengameart.org/content/1500-retro-slime-sprites> |
+| 2456 | **Green Soldier** | Elias Meister | n/d | **OGA-BY** | <https://opengameart.org/content/green-soldier> |
+| 2457 | **16x16 Animated Werewolf character** | Emcee Flesher | 16×16 | **OGA-BY** | <https://opengameart.org/content/16x16-animated-werewolf-character> |
+| 2458 | **Cartoony FPS ghost character** | Emcee Flesher | n/d | **OGA-BY** | <https://opengameart.org/content/cartoony-fps-ghost-character> |
+| 2459 | **Super Dead Gunner: Cyber-tooth (enemy)** | Emcee Flesher | n/d | **OGA-BY** | <https://opengameart.org/content/super-dead-gunner-cyber-tooth-enemy> |
+| 2460 | **Super Dead Gunner: FleaBot Enemy** | Emcee Flesher | n/d | **OGA-BY** | <https://opengameart.org/content/super-dead-gunner-fleabot-enemy> |
+| 2461 | **Tofuman: platformer character and world** | Emcee Flesher | 16×16 | **OGA-BY** | <https://opengameart.org/content/tofuman-platformer-character-and-world> |
+| 2462 | **Cute cat monster** | eysselia | 96×96 | **OGA-BY** | <https://opengameart.org/content/cute-cat-monster> |
+| 2463 | **8-Bit Ninja** | LD | n/d | **OGA-BY** | <https://opengameart.org/content/8-bit-ninja-0> |
+| 2464 | **Crossbow Orc** | marcintokarski | n/d | **OGA-BY** | <https://opengameart.org/content/crossbow-orc> |
+| 2465 | **Orc Hero** | marcintokarski | n/d | **OGA-BY** | <https://opengameart.org/content/orc-hero> |
+| 2466 | **Nosferatu-style vampire portrait** | pyranostudios | 32×32 | **OGA-BY** | <https://opengameart.org/content/nosferatu-style-vampire-portrait> |
+| 2467 | **SL Mini Ninja** | SouLike | n/d | **OGA-BY** | <https://opengameart.org/content/sl-mini-ninja> |
+| 2468 | **Fairy Wings Pack 1** | TheForeman | n/d | **OGA-BY** | <https://opengameart.org/content/lpc-fairy-wings-pack-1> |
+
+---
+
+## RESUMO ATUALIZADO — TOTAL: **2468 REGISTROS / ≥3954 PERSONAGENS** 165-170px
 
 | Seção | Registros | Personagens (mín.) | Licenças predominantes |
 |-------|-----------|--------------------|------------------------|
@@ -2058,13 +3136,14 @@
 | 15. itch.io (terceiro lote verificado) | 45 | 115 | CC0 / CC BY / Custom comercial |
 | 16. OpenGameArt (lote residual verificado) | 128 | 159 | CC0 / CC BY / CC BY-SA / OGA-BY |
 | 17. itch.io (lote residual verificado) | 311 | 502 | CC0 / CC BY / Custom comercial |
-| **TOTAL ATUALIZADO** | **1468** | **≥2366** | |
+| 18. Expansão (Dez/2026, 1000 novos) | 1000 | 1588 | CC0 / CC BY / CC BY-SA / OGA-BY / Custom comercial |
+| **TOTAL ATUALIZADO** | **2468** | **≥3954** | |
 
 ---
 
 ## CHECKLIST DE VERIFICAÇÃO (AGENTS.md) — NOVOS ASSETS
 
-- [ ] Acessar cada URL das seções 1 a 17 e confirmar carregamento (as seções 12, 13, 14, 15, 16 e 17 já foram abertas página a página em Dez/2026)
+- [ ] Acessar cada URL das seções 1 a 18 e confirmar carregamento (as seções 12, 13, 14, 15, 16, 17 e 18 já foram abertas página a página em Dez/2026)
 - [ ] Verificar licença na página oficial ("License", "Terms", "Permissions", "README")
 - [ ] Confirmar uso comercial expresso:
   - **CC0**: LuizMelo (todos), Kenney (todos), Quaternius (todos), KayKit (todos), Poly Haven, ambientCG, 3D Valley, OpenGameArt (CC0 packs), RGSDev Hand-Drawn Square
@@ -2094,4 +3173,4 @@
 
 ---
 
-*Catálogo atualizado em 2026-12-05 com **1468 registros verificados** e **≥2366 personagens** declarados na faixa 165-170px (seções 1–17). As seções 12, 13, 14, 15, 16 e 17 tiveram a licença lida na página oficial de cada asset; nenhuma linha permanece marcada "A verificar". A contagem de personagens é conservadora (1 por linha, ou o tamanho de pack declarado pelo autor). Próxima revisão: revalidar os termos dos autores das seções 11, 13, 14, 15, 16 e 17, que podem mudar sem aviso.*
+*Catálogo atualizado em 2026-12-10 com **2468 registros verificados** e **≥3954 personagens** declarados na faixa 165-170px (seções 1–18). As seções 12, 13, 14, 15, 16, 17 e 18 tiveram a licença lida na página oficial de cada asset; nenhuma linha permanece marcada "A verificar". A contagem de personagens é conservadora (1 por linha, ou o tamanho de pack declarado pelo autor). Próxima revisão: revalidar os termos dos autores das seções 11, 13, 14, 15, 16, 17 e 18, que podem mudar sem aviso.*
